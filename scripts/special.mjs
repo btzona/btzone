@@ -1,7 +1,8 @@
 /**
  * Side lists for J-Rod Core, Lenny's Stoner Corner, Deutschrap, and Mzansi Drill & Trap,
- * plus the Jamaica Top 40 chart. Stored apart from data/catalog.json.
+ * plus the Jamaica Top 40 chart and the Baroque AF page. Stored apart from data/catalog.json.
  * The week lists are one object per week slug. The chart is one current snapshot.
+ * Baroque AF is one rolling six-month file, not a week list.
  */
 
 import { readFileSync, writeFileSync } from "node:fs";
@@ -71,6 +72,15 @@ export const CHARTS = [
     description: "Current Top 40 dancehall and reggae in Jamaica, updated weekly.",
   },
 ];
+
+export const BAROQUE = {
+  id: "baroque",
+  file: "special-baroque-af.json",
+  page: "baroque-af.html",
+  title: "Baroque AF",
+  tagline: "New Baroque recordings, filed by composer, plus the odd stuff.",
+  description: "New Baroque recordings, filed by composer, plus the odd stuff.",
+};
 
 export function listPath(list) {
   return join(root, "data", list.file);
@@ -391,6 +401,473 @@ ${attributions(`<a href="index.html">All weeks</a>`)}`;
   });
 }
 
+const PINNED_NAMES = ["Biber", "Locatelli", "Geminiani", "Veracini", "Walther"];
+const CANON_NAMES = {
+  biber: "Biber",
+  locatelli: "Locatelli",
+  geminiani: "Geminiani",
+  veracini: "Veracini",
+  walther: "Walther",
+  telemann: "Telemann",
+  handel: "Handel",
+  collections: "Collections",
+};
+
+function isRealDate(value) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const [year, month, day] = value.split("-").map(Number);
+  const date = new Date(Date.UTC(year, month - 1, day));
+  return date.getUTCFullYear() === year && date.getUTCMonth() === month - 1 && date.getUTCDate() === day;
+}
+
+function shiftMonths(iso, months) {
+  const [year, month, day] = iso.split("-").map(Number);
+  const anchor = new Date(Date.UTC(year, month - 1 + months, 1));
+  const last = new Date(Date.UTC(anchor.getUTCFullYear(), anchor.getUTCMonth() + 1, 0)).getUTCDate();
+  const shifted = new Date(Date.UTC(anchor.getUTCFullYear(), anchor.getUTCMonth(), Math.min(day, last)));
+  const y = shifted.getUTCFullYear();
+  const m = String(shifted.getUTCMonth() + 1).padStart(2, "0");
+  const d = String(shifted.getUTCDate()).padStart(2, "0");
+  return `${y}-${m}-${d}`;
+}
+
+function canonName(name) {
+  const trimmed = String(name || "").trim();
+  return CANON_NAMES[trimmed.toLocaleLowerCase("en")] || trimmed;
+}
+
+function nameKey(name) {
+  return canonName(name).toLocaleLowerCase("en");
+}
+
+function releaseKey(release) {
+  return `${release.artist} ${release.album}`.toLowerCase().replace(/\s+/g, " ").trim();
+}
+
+function forcedPinned(name) {
+  return PINNED_NAMES.includes(canonName(name));
+}
+
+function isProtectedComposer(card) {
+  const name = canonName(card.name);
+  if (PINNED_NAMES.includes(name)) return true;
+  if (name === "Telemann" || name === "Handel" || name === "Collections") return true;
+  return Boolean(card.pinned);
+}
+
+function composerGroup(card) {
+  const name = canonName(card.name);
+  const pin = PINNED_NAMES.indexOf(name);
+  if (pin !== -1) return { group: 0, index: pin };
+  if (name === "Telemann") return { group: 1, index: 0 };
+  if (name === "Handel") return { group: 1, index: 1 };
+  if (name === "Collections") return { group: 3, index: 0 };
+  if (card.pinned) return { group: 0, index: PINNED_NAMES.length };
+  return { group: 2, index: 0 };
+}
+
+function compareComposers(a, b) {
+  const left = composerGroup(a);
+  const right = composerGroup(b);
+  if (left.group !== right.group) return left.group - right.group;
+  if (left.index !== right.index) return left.index - right.index;
+  return a.name.localeCompare(b.name, "en", { sensitivity: "base" });
+}
+
+function byNewest(a, b) {
+  if (a.date === b.date) return 0;
+  return a.date < b.date ? 1 : -1;
+}
+
+function copyRelease(release) {
+  const row = {
+    artist: release.artist,
+    album: release.album,
+    date: release.date,
+    form: release.form || "",
+    country: release.country || "",
+    label: release.label || "",
+    spotify: release.spotify || null,
+    bandcamp: release.bandcamp || null,
+    youtube: release.youtube || null,
+  };
+  if (Array.isArray(release.composers) && release.composers.length) row.composers = [...release.composers];
+  return row;
+}
+
+function assignRelease(existing, incoming) {
+  let changed = false;
+  for (const key of ["date", "form", "country", "label"]) {
+    if ((existing[key] || "") !== (incoming[key] || "")) {
+      existing[key] = incoming[key] || "";
+      changed = true;
+    }
+  }
+  for (const key of ["spotify", "bandcamp", "youtube"]) {
+    if (!existing[key] && incoming[key]) {
+      existing[key] = incoming[key];
+      changed = true;
+    }
+  }
+  if (incoming.composers && incoming.composers.length) {
+    const prev = existing.composers || [];
+    if (prev.join("\n") !== incoming.composers.join("\n")) {
+      existing.composers = [...incoming.composers];
+      changed = true;
+    }
+  }
+  return changed;
+}
+
+function normalizeWindow(window) {
+  if (window == null) return null;
+  if (typeof window !== "object" || Array.isArray(window)) {
+    throw new Error("window must be an object with from and to");
+  }
+  const from = String(window.from || "").trim();
+  const to = String(window.to || "").trim();
+  if (!isRealDate(from) || !isRealDate(to)) {
+    throw new Error("window.from and window.to must be real dates (YYYY-MM-DD)");
+  }
+  if (from > to) throw new Error("window.from must be on or before window.to");
+  return { from, to };
+}
+
+function normalizeBaroqueRelease(raw, where) {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) {
+    throw new Error(`${where} must be an object`);
+  }
+  const artist = String(raw.artist || raw.band || "").trim();
+  const album = String(raw.album || raw.title || "").trim();
+  if (!artist || !album) throw new Error(`${where} needs an artist and an album`);
+  const date = String(raw.date || "").trim();
+  const who = `${artist} - ${album}`;
+  if (!isRealDate(date)) {
+    throw new Error(`${who} needs a real date (YYYY-MM-DD), got ${raw.date == null ? "" : raw.date}`);
+  }
+  const spotify = cleanUrl(raw.spotify, "spotify");
+  const bandcamp = cleanUrl(raw.bandcamp, "bandcamp");
+  const youtube = cleanUrl(raw.youtube, "youtube");
+  if (spotify === undefined) console.error(`Dropped a Spotify URL that is not an album or track page: ${who}`);
+  if (bandcamp === undefined) console.error(`Dropped a Bandcamp URL that is not an album page: ${who}`);
+  if (youtube === undefined) console.error(`Dropped a YouTube URL that is not a video page: ${who}`);
+  const release = {
+    artist,
+    album,
+    date,
+    form: String(raw.form || "").trim(),
+    country: String(raw.country || "").trim(),
+    label: String(raw.label == null ? "" : raw.label).trim(),
+    spotify: spotify || null,
+    bandcamp: bandcamp || null,
+    youtube: youtube || null,
+  };
+  if (raw.composers != null) {
+    if (!Array.isArray(raw.composers)) throw new Error(`${who} composers must be an array`);
+    const names = raw.composers.map((name) => String(name || "").trim()).filter(Boolean);
+    if (names.length) release.composers = names;
+  }
+  return release;
+}
+
+function normalizeComposerCard(raw, index) {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) {
+    throw new Error(`Composer ${index + 1} must be an object`);
+  }
+  const name = canonName(raw.name);
+  if (!name) throw new Error(`Composer ${index + 1} needs a name`);
+  if (!Array.isArray(raw.releases)) throw new Error(`${name} releases must be an array`);
+  const dates = raw.dates == null || !String(raw.dates).trim() ? null : String(raw.dates).trim();
+  return {
+    name,
+    dates,
+    pinned: forcedPinned(name) || Boolean(raw.pinned),
+    releases: raw.releases.map((row, rowIndex) => normalizeBaroqueRelease(row, `${name} release ${rowIndex + 1}`)),
+  };
+}
+
+export function normalizeBaroque(raw) {
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) {
+    throw new Error("Baroque JSON must be an object with composers and curiosities");
+  }
+  if (!Array.isArray(raw.composers)) throw new Error("composers must be an array");
+  if (!Array.isArray(raw.curiosities)) throw new Error("curiosities must be an array");
+  const asOf = String(raw.as_of || "").trim();
+  if (asOf && !isRealDate(asOf)) {
+    throw new Error(`as_of must look like 2026-12-01, got ${raw.as_of}`);
+  }
+  const byName = new Map();
+  raw.composers.map(normalizeComposerCard).forEach((card) => {
+    const key = nameKey(card.name);
+    const prior = byName.get(key);
+    if (!prior) {
+      byName.set(key, card);
+      return;
+    }
+    if (card.dates) prior.dates = card.dates;
+    prior.pinned = prior.pinned || card.pinned;
+    prior.releases.push(...card.releases);
+  });
+  return {
+    title: String(raw.title || "").trim(),
+    as_of: asOf,
+    window: normalizeWindow(raw.window),
+    composers: [...byName.values()],
+    curiosities: raw.curiosities.map((row, index) => normalizeBaroqueRelease(row, `Curiosity ${index + 1}`)),
+  };
+}
+
+export function readBaroque() {
+  try {
+    const data = JSON.parse(readFileSync(listPath(BAROQUE), "utf8"));
+    if (!data || typeof data !== "object" || Array.isArray(data)) {
+      throw new Error(`${BAROQUE.file} must be an object`);
+    }
+    if (data.composers != null && !Array.isArray(data.composers)) {
+      throw new Error(`${BAROQUE.file} composers must be an array`);
+    }
+    if (data.curiosities != null && !Array.isArray(data.curiosities)) {
+      throw new Error(`${BAROQUE.file} curiosities must be an array`);
+    }
+    return {
+      title: String(data.title || BAROQUE.title),
+      as_of: String(data.as_of || ""),
+      window: data.window && typeof data.window === "object" ? data.window : null,
+      composers: Array.isArray(data.composers) ? data.composers : [],
+      curiosities: Array.isArray(data.curiosities) ? data.curiosities : [],
+    };
+  } catch (err) {
+    if (err.code === "ENOENT") {
+      return { title: BAROQUE.title, as_of: "", window: null, composers: [], curiosities: [] };
+    }
+    throw err;
+  }
+}
+
+function usableWindow(window) {
+  if (!window || typeof window !== "object" || Array.isArray(window)) return null;
+  const from = String(window.from || "").trim();
+  const to = String(window.to || "").trim();
+  if (!isRealDate(from) || !isRealDate(to) || from > to) return null;
+  return { from, to };
+}
+
+function mergeReleaseList(releases, incoming, asOf, cutoff, addedSet, updatedSet) {
+  let pruned = 0;
+  const seen = new Map(releases.map((release) => [releaseKey(release), release]));
+  for (const release of incoming) {
+    const key = releaseKey(release);
+    const prior = seen.get(key);
+    if (release.date > asOf) {
+      console.error(
+        `Skipped a release dated after ${asOf}: ${release.artist} - ${release.album} (${release.date})`
+      );
+      continue;
+    }
+    if (prior) {
+      if (assignRelease(prior, release) && !addedSet.has(prior)) updatedSet.add(prior);
+      continue;
+    }
+    if (release.date < cutoff) {
+      pruned += 1;
+      continue;
+    }
+    const row = copyRelease(release);
+    seen.set(key, row);
+    releases.push(row);
+    addedSet.add(row);
+  }
+  return pruned;
+}
+
+function sweepOld(releases, cutoff) {
+  const kept = [];
+  let pruned = 0;
+  for (const release of releases) {
+    if (release.date < cutoff) {
+      pruned += 1;
+      continue;
+    }
+    kept.push(release);
+  }
+  kept.sort(byNewest);
+  return { kept, pruned };
+}
+
+/**
+ * Merge one Baroque AF payload into data/special-baroque-af.json.
+ * as_of is the payload value when it is set, otherwise `today` (YYYY-MM-DD, UTC).
+ * A repeated artist + album keeps its row. Null links are filled. A non-null
+ * link is never replaced with null. Releases older than six calendar months
+ * before as_of are dropped. Releases after as_of are skipped.
+ */
+export function mergeBaroque(payload, today) {
+  const incoming = normalizeBaroque(payload);
+  const asOf = incoming.as_of || String(today || "").trim();
+  if (!isRealDate(asOf)) {
+    throw new Error(`as_of must look like 2026-12-01${asOf ? `, got ${asOf}` : ""}`);
+  }
+  const cutoff = shiftMonths(asOf, -6);
+  const existing = readBaroque();
+  const composers = (existing.composers || []).map((card) => ({
+    name: canonName(card.name),
+    dates: card.dates == null || !String(card.dates).trim() ? null : String(card.dates).trim(),
+    pinned: forcedPinned(card.name) || Boolean(card.pinned),
+    releases: (card.releases || []).map((release) => copyRelease(normalizeBaroqueRelease(release, card.name || "Release"))),
+  }));
+  const composerIndex = new Map(composers.map((card, index) => [nameKey(card.name), index]));
+  const curiosities = (existing.curiosities || []).map((release) =>
+    copyRelease(normalizeBaroqueRelease(release, "Curiosity"))
+  );
+  const addedSet = new Set();
+  const updatedSet = new Set();
+  let pruned = 0;
+
+  for (const card of incoming.composers) {
+    let slot = composerIndex.get(nameKey(card.name));
+    if (slot == null) {
+      composers.push({
+        name: card.name,
+        dates: card.dates,
+        pinned: card.pinned,
+        releases: [],
+      });
+      slot = composers.length - 1;
+      composerIndex.set(nameKey(card.name), slot);
+    } else {
+      if (card.dates) composers[slot].dates = card.dates;
+      else if (card.name === "Collections") composers[slot].dates = null;
+      composers[slot].pinned = forcedPinned(composers[slot].name) || card.pinned;
+    }
+    pruned += mergeReleaseList(composers[slot].releases, card.releases, asOf, cutoff, addedSet, updatedSet);
+  }
+  pruned += mergeReleaseList(curiosities, incoming.curiosities, asOf, cutoff, addedSet, updatedSet);
+
+  let added = 0;
+  let updated = 0;
+  const keptComposers = [];
+  for (const card of composers) {
+    const swept = sweepOld(card.releases, cutoff);
+    pruned += swept.pruned;
+    card.releases = swept.kept;
+    if (!isProtectedComposer(card) && !card.releases.length) continue;
+    keptComposers.push(card);
+  }
+  keptComposers.sort(compareComposers);
+  const sweptOdd = sweepOld(curiosities, cutoff);
+  pruned += sweptOdd.pruned;
+  const keptOdd = sweptOdd.kept;
+  for (const release of [...keptComposers.flatMap((card) => card.releases), ...keptOdd]) {
+    if (addedSet.has(release)) added += 1;
+    else if (updatedSet.has(release)) updated += 1;
+  }
+
+  const window = incoming.window || usableWindow(existing.window);
+  const stored = {
+    title: incoming.title || existing.title || BAROQUE.title,
+    as_of: asOf,
+  };
+  if (window) stored.window = window;
+  stored.composers = keptComposers.map((card) => ({
+    name: card.name,
+    dates: card.dates || null,
+    pinned: Boolean(card.pinned),
+    releases: card.releases.map(copyRelease),
+  }));
+  stored.curiosities = keptOdd.map(copyRelease);
+  writeFileSync(listPath(BAROQUE), JSON.stringify(stored, null, 2) + "\n");
+  const composerReleases = stored.composers.reduce((sum, card) => sum + card.releases.length, 0);
+  return {
+    added,
+    updated,
+    pruned,
+    as_of: asOf,
+    cutoff,
+    composerCards: stored.composers.length,
+    composerReleases,
+    curiosities: stored.curiosities.length,
+  };
+}
+
+function formatMd(iso) {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || ""));
+  if (!match) return String(iso || "");
+  return `${match[2]}/${match[3]}`;
+}
+
+function formatMdY(iso) {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || ""));
+  if (!match) return String(iso || "");
+  return `${match[2]}/${match[3]}/${match[1]}`;
+}
+
+function composerNote(names) {
+  if (!Array.isArray(names) || !names.length) return "";
+  const clean = names.map((name) => String(name || "").trim()).filter(Boolean);
+  if (!clean.length) return "";
+  const shown = clean.slice(0, 4);
+  const text = clean.length > 4 ? `${shown.join(", ")}...` : shown.join(", ");
+  return `<span class="style"> (${escapeHtml(text)})</span>`;
+}
+
+function renderBaroqueRelease(release, curiosity) {
+  const pill = curiosity ? `<span class="curiosity">Curiosity</span>` : "";
+  const album = `<span class="album">${escapeHtml(release.album || "")}</span>`;
+  return `<li class="rel"><span class="band">${escapeHtml(release.artist || "")}</span><span class="sep"> - </span>${album}<span class="sep"> - </span><span class="date">${escapeHtml(formatMd(release.date))}</span><span class="sep"> - </span>${pill}<span class="style">${escapeHtml(release.form || "")}</span>${composerNote(release.composers)}<span class="sep"> - </span><span class="place">${escapeHtml(release.country || "")}</span>${renderOutlinks(release)}</li>`;
+}
+
+function renderComposerCard(composer) {
+  const showDates = composer.name !== "Collections" && composer.dates;
+  const dates = showDates ? ` <span class="dates">${escapeHtml(String(composer.dates))}</span>` : "";
+  const releases = [...(composer.releases || [])].sort(byNewest);
+  const body = releases.length
+    ? `<ul class="releases">\n${releases.map((release) => renderBaroqueRelease(release, false)).join("\n")}\n  </ul>`
+    : `<p class="composer-empty">Nothing new in the last six months.</p>`;
+  return `<section class="composer-card">
+  <h3><span class="name">${escapeHtml(composer.name || "")}</span>${dates}</h3>
+  ${body}
+</section>`;
+}
+
+export function renderBaroquePage(page, data, families) {
+  const composers = Array.isArray(data.composers) ? data.composers : [];
+  const curiosities = [...(Array.isArray(data.curiosities) ? data.curiosities : [])].sort(byNewest);
+  const through = isRealDate(String(data.as_of || ""))
+    ? `<p class="chart-meta">Last six months, through ${escapeHtml(formatMdY(data.as_of))}</p>`
+    : "";
+  const odd = curiosities.length
+    ? `<ul class="releases">\n${curiosities.map((release) => renderBaroqueRelease(release, true)).join("\n")}\n  </ul>`
+    : `<p class="composer-empty">Nothing new in the last six months.</p>`;
+  const body = `<header class="mast">
+  <p class="home-row">
+    <a class="wordmark" href="index.html">Extreme Metal Release Report</a>
+    <a class="back" href="index.html">← All weeks</a>
+  </p>
+  <h1 class="side-title">${escapeHtml(page.title)}</h1>
+</header>
+${navRow(genreNav("index.html", families), "", page.id)}
+<p class="lede">${escapeHtml(page.tagline)}</p>
+<main id="content">
+  ${through}
+  <p><a href="#composers">The Composers</a> | <a href="#curiosities">Curiosities</a></p>
+  <section class="special-week" id="composers">
+  <h2>The Composers</h2>
+${composers.map(renderComposerCard).join("\n")}
+</section>
+  <section class="special-week" id="curiosities">
+  <h2>Curiosities</h2>
+  ${odd}
+</section>
+</main>
+${attributions(`<a href="index.html">All weeks</a>`)}`;
+  return pageShell({
+    title: page.title,
+    description: page.description,
+    depth: 0,
+    body,
+  });
+}
+
 export function writeSpecialPages() {
   const families = catalogFamilies(readCatalogWeeks());
   const counts = [];
@@ -405,6 +882,12 @@ export function writeSpecialPages() {
     writeFileSync(join(root, chart.page), renderChartPage(chart, data, families));
     counts.push(`${chart.title}: ${(data.tracks || []).length}`);
   }
+  const baroque = readBaroque();
+  writeFileSync(join(root, BAROQUE.page), renderBaroquePage(BAROQUE, baroque, families));
+  const baroqueTotal =
+    (baroque.composers || []).reduce((sum, card) => sum + ((card && card.releases) || []).length, 0) +
+    (baroque.curiosities || []).length;
+  counts.push(`${BAROQUE.title}: ${baroqueTotal}`);
   console.log(`Rebuilt side lists (${counts.join("; ")}).`);
 }
 

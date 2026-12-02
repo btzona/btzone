@@ -216,6 +216,35 @@ a:focus {
   border-color: #c5c1b8;
 }
 
+.buddy-nav a.tone-gold,
+.buddy-nav a.tone-gold:link,
+.buddy-nav a.tone-gold:visited,
+.buddy-nav a.tone-gold:hover,
+.buddy-nav a.tone-gold:active,
+.buddy-nav a.tone-gold:focus {
+  color: #e6c15a;
+  border-color: #a6843a;
+}
+
+.buddy-nav a.tone-gold:hover,
+.buddy-nav a.tone-gold:active,
+.buddy-nav a.tone-gold:focus {
+  color: #ffe7a3;
+  border-color: #ffe7a3;
+}
+
+.buddy-nav a.tone-gold[aria-current="page"],
+.buddy-nav a.tone-gold[aria-current="page"]:link,
+.buddy-nav a.tone-gold[aria-current="page"]:visited,
+.buddy-nav a.tone-gold[aria-current="page"]:hover,
+.buddy-nav a.tone-gold[aria-current="page"]:active,
+.buddy-nav a.tone-gold[aria-current="page"]:focus {
+  color: #f4efe6;
+  background: #1c1914;
+  border-style: solid;
+  border-color: #e6c15a;
+}
+
 .buddy-glyph,
 .buddy-flag {
   display: block;
@@ -467,6 +496,40 @@ main h2,
 #browse[hidden] { display: none; }
 
 .empty { color: var(--amber); font-weight: 700; }
+
+.composer-card h3 {
+  margin: 0.95rem 0 0.2rem;
+  color: #e6c15a;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.35;
+}
+.composer-card h3 .dates {
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 0.92rem;
+}
+.composer-empty {
+  margin: 0.15rem 0 0.2rem;
+  color: var(--muted);
+  font-weight: 400;
+}
+.curiosity {
+  color: #e6c15a;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-decoration: none;
+  border: 1px solid #a6843a;
+  padding: 0.05rem 0.38rem 0.08rem;
+  margin-right: 0.4rem;
+  vertical-align: 0.12em;
+}
 
 .hit .jump,
 .hit .jump:link,

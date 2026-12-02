@@ -1,0 +1,559 @@
+{
+  "title": "Baroque AF",
+  "as_of": "2026-12-01",
+  "window": {
+    "from": "2026-06-01",
+    "to": "2026-12-04"
+  },
+  "composers": [
+    {
+      "name": "Biber",
+      "dates": "1644-1704",
+      "pinned": true,
+      "releases": [
+        {
+          "artist": "Ars Antiqua Austria, Gunar Letzbor",
+          "album": "Biber: Vesperae a 32",
+          "date": "2026-07-17",
+          "form": "Biber vespers",
+          "country": "Austria",
+          "label": "Accent",
+          "spotify": "https://open.spotify.com/album/6TOowo6rYfmV5lQsbXP5pg",
+          "bandcamp": null,
+          "youtube": null
+        },
+        {
+          "artist": "Agave",
+          "album": "Harmony Unchained",
+          "date": "2026-07-08",
+          "form": "Biber and Schmelzer sonatas",
+          "country": "USA",
+          "label": "Acis Productions",
+          "spotify": "https://open.spotify.com/album/5QFFToaMdGhA26W5cnw3T4",
+          "bandcamp": null,
+          "youtube": null,
+          "composers": [
+            "Biber",
+            "Schmelzer",
+            "Muffat",
+            "Vejvanovský"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Locatelli",
+      "dates": "1695-1764",
+      "pinned": true,
+      "releases": [
+        {
+          "artist": "Jonathan Nubel, Le Moment Baroque",
+          "album": "Alle lacrime - Concerti grossi in the legacy of Corelli",
+          "date": "2026-06-19",
+          "form": "Locatelli concerti grossi",
+          "country": "Switzerland",
+          "label": "Claves",
+          "spotify": "https://open.spotify.com/album/6voPIXfuDPRbFucZj1w3bg",
+          "bandcamp": null,
+          "youtube": null,
+          "composers": [
+            "Locatelli",
+            "Avison",
+            "Sammartini"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Geminiani",
+      "dates": "1687-1762",
+      "pinned": true,
+      "releases": [
+        {
+          "artist": "Gregor Quendel",
+          "album": "Violin Sonata by Francesco Geminiani - Arranged for Piano",
+          "date": "2026-10-20",
+          "form": "Geminiani sonatas for piano",
+          "country": "Germany",
+          "label": "Gregor Quendel",
+          "spotify": "https://open.spotify.com/album/76L2Tid3xPwtc8nALppmEw",
+          "bandcamp": null,
+          "youtube": null
+        }
+      ]
+    },
+    {
+      "name": "Veracini",
+      "dates": "1690-1768",
+      "pinned": true,
+      "releases": []
+    },
+    {
+      "name": "Walther",
+      "dates": "1650-1717",
+      "pinned": true,
+      "releases": [
+        {
+          "artist": "Stéphanie Pfister, Keiko Gomi, Marc Wolff, Philippe Grisvard",
+          "album": "Phantastico",
+          "date": "2026-10-23",
+          "form": "Stylus phantasticus violin program",
+          "country": "France",
+          "label": "Paraty",
+          "spotify": "https://open.spotify.com/album/14QLChZc2ztCSmn9JvJLs6",
+          "bandcamp": null,
+          "youtube": null,
+          "composers": [
+            "Walther",
+            "Bertali",
+            "Viviani",
+            "Böddecker",
+            "Kerll",
+            "Mealli",
+            "Stradella",
+            "Kapsberger",
+            "Albertini"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Telemann",
+      "dates": "1681-1767",
+      "pinned": false,
+      "releases": [
+        {
+          "artist": "Max Volbers, Il Pomo d'Oro",
+          "album": "Wunderkammer - Mr. Telemann's Cabinet of Curiosities",
+          "date": "2026-11-13",
+          "form": "Telemann recorder arrangements",
+          "country": "Germany / Italy",
+          "label": "Berlin Classics",
+          "spotify": "https://open.spotify.com/album/1yfhmc9EfR67O4XibBK4AL",
+          "bandcamp": null,
+          "youtube": "https://www.youtube.com/watch?v=gK2hrK8rxqM"
+        },
+        {
+          "artist": "Ensemble C4",
+          "album": "A Love for Telemann - Chamber Music and Cantatas",
+          "date": "2026-11-06",
+          "form": "Telemann chamber music and cantatas",
+          "country": "Norway",
+          "label": "LAWO Classics",
+          "spotify": "https://open.spotify.com/album/0DY7zgo1ahgLvE3PFeP1Ja",
+          "bandcamp": null,
+          "youtube": null
+        },
+        {
+          "artist": "London Handel Players",
+          "album": "Paris Quartets, Vol. 2",
+          "date": "2026-10-16",
+          "form": "Telemann chamber music",
+          "country": "UK",
+          "label": "SOMM Recordings",
+          "spotify": "https://open.spotify.com/album/16hKCiQdOrIFmcNLxYOnc0",
+          "bandcamp": null,
+          "youtube": null
+        },
+        {
+          "artist": "Gutenberg Soloists, Neumeyer Consort, Felix Koch",
+          "album": "Französischer Jahrgang 1714/1715 - Complete Cantatas, Vol. 6",
+          "date": "2026-09-10",
+          "form": "Telemann cantatas",
+          "country": "Germany",
+          "label": "CPO",
+          "spotify": "https://open.spotify.com/album/1LfmiS3H7J5zXQOkg4WjyD",
+          "bandcamp": null,
+          "youtube": null
+        },
+        {
+          "artist": "Nicola Woodward",
+          "album": "Unfurled - Twelve Fantasias for Solo Flute",
+          "date": "2026-08-27",
+          "form": "Telemann solo flute",
+          "country": "UK",
+          "label": "Hoxa",
+          "spotify": "https://open.spotify.com/album/4J3Coht0f2otOhsWoRrvJk",
+          "bandcamp": null,
+          "youtube": null
+        },
+        {
+          "artist": "L'Orfeo Bläserensemble, Carin van Heerden",
+          "album": "Wind Overtures, Vol. 3",
+          "date": "2026-07-03",
+          "form": "Telemann wind overtures",
+          "country": "Austria",
+          "label": "CPO",
+          "spotify": "https://open.spotify.com/album/3JAAGxwHNQ2yAhLdGihFK3",
+          "bandcamp": null,
+          "youtube": null
+        }
+      ]
+    },
+    {
+      "name": "Handel",
+      "dates": "1685-1759",
+      "pinned": false,
+      "releases": [
+        {
+          "artist": "Jakub Józef Orliński, Sabine Devieilhe, Il Pomo d'Oro",
+          "album": "Giulio Cesare in Egitto",
+          "date": "2026-11-13",
+          "form": "Handel opera",
+          "country": "Italy",
+          "label": "Erato (Warner Classics)",
+          "spotify": "https://open.spotify.com/album/1qirXhqFkMZ5LSNh4Osfe2",
+          "bandcamp": null,
+          "youtube": "https://www.youtube.com/watch?v=4o9R7zyXWD4"
+        },
+        {
+          "artist": "José Coca Loza, La Cetra Basel, Andrea Marcon",
+          "album": "Basso furioso",
+          "date": "2026-11-06",
+          "form": "Handel bass arias",
+          "country": "Spain / Switzerland",
+          "label": "Outhere Music",
+          "spotify": "https://open.spotify.com/album/6MaEV31ANE45VXWvbfnb9g",
+          "bandcamp": null,
+          "youtube": "https://www.youtube.com/watch?v=TTh2kO0PuUc",
+          "composers": [
+            "Handel",
+            "Caldara"
+          ]
+        },
+        {
+          "artist": "Christophe Rousset, Monteverdi Choir, English Baroque Soloists",
+          "album": "Messiah",
+          "date": "2026-10-02",
+          "form": "Handel oratorio",
+          "country": "UK / France",
+          "label": "Monteverdi Choir & Orchestras",
+          "spotify": "https://open.spotify.com/album/0rV3D8HarWunvj9waykwsS",
+          "bandcamp": null,
+          "youtube": null
+        },
+        {
+          "artist": "The English Concert, Harry Bicket",
+          "album": "Giulio Cesare in Egitto",
+          "date": "2026-09-18",
+          "form": "Handel opera",
+          "country": "UK",
+          "label": "The English Concert",
+          "spotify": "https://open.spotify.com/album/1kJUAaXGIxQovaXWMsSbWd",
+          "bandcamp": null,
+          "youtube": null
+        },
+        {
+          "artist": "Carlo Vistoli, Giulia Semenzato, Le Concert d'Astrée, Emmanuelle Haïm",
+          "album": "Handel's Italians - Italian Castrati in the London Oratorios",
+          "date": "2026-09-04",
+          "form": "Handel oratorio",
+          "country": "France",
+          "label": "harmonia mundi",
+          "spotify": "https://open.spotify.com/album/2fSxefv9qgg6ngouOOHUJ7",
+          "bandcamp": null,
+          "youtube": "https://www.youtube.com/watch?v=BxXMN5Ro01c"
+        },
+        {
+          "artist": "Gabriel Díaz, Alfonso Sebastián, Fernando Santiago García",
+          "album": "An Italian Portrait",
+          "date": "2026-09-04",
+          "form": "Handel Italian cantatas",
+          "country": "Spain",
+          "label": "Eudora Records",
+          "spotify": "https://open.spotify.com/album/0CJS4emXRPYnRPM8kWq3uz",
+          "bandcamp": null,
+          "youtube": "https://www.youtube.com/watch?v=Iz4Oo_XB5Gg"
+        },
+        {
+          "artist": "Ganassi Consort",
+          "album": "Solo Sonatas",
+          "date": "2026-08-21",
+          "form": "Handel chamber music",
+          "country": "Germany",
+          "label": "MDG",
+          "spotify": "https://open.spotify.com/album/7CV6fdcmicie59JyH5wzty",
+          "bandcamp": null,
+          "youtube": null
+        },
+        {
+          "artist": "Marie Lys, Gaétan Jarry, Orchestre de l'Opéra Royal",
+          "album": "Inexorable amour - Cantates virtuoses",
+          "date": "2026-06-19",
+          "form": "Handel cantatas",
+          "country": "Switzerland / France",
+          "label": "Château de Versailles Spectacles",
+          "spotify": "https://open.spotify.com/album/2j1WKNTBK3pzeUexMNpsTT",
+          "bandcamp": null,
+          "youtube": "https://www.youtube.com/watch?v=ohhZjQTHxbA"
+        }
+      ]
+    },
+    {
+      "name": "Castrucci",
+      "dates": "c.1679-1752",
+      "pinned": false,
+      "releases": [
+        {
+          "artist": "Karla Bocaz Muñoz, Susanna Piolanti, Domenico Cerasani, Federico Immesi",
+          "album": "For the Benefit of Signor Castrucci",
+          "date": "2026-11-07",
+          "form": "Castrucci violin sonatas",
+          "country": "Italy",
+          "label": "Musica Novantiqua",
+          "spotify": "https://open.spotify.com/album/65nz6bie9BumNMTl53cmsi",
+          "bandcamp": null,
+          "youtube": null
+        }
+      ]
+    },
+    {
+      "name": "Graupner",
+      "dates": "1683-1760",
+      "pinned": false,
+      "releases": [
+        {
+          "artist": "Georg Poplutz, L'Arpa Festante, Florian Heyerick",
+          "album": "Complete Cantatas for Tenor",
+          "date": "2026-11-06",
+          "form": "Graupner cantatas",
+          "country": "Germany",
+          "label": "MDG",
+          "spotify": "https://open.spotify.com/album/5UP7lYU5p1BGaTgXiLW3Aa",
+          "bandcamp": null,
+          "youtube": null
+        },
+        {
+          "artist": "Fieri Consort, Camerata Øresund",
+          "album": "Christmas Cantatas",
+          "date": "2026-10-23",
+          "form": "Graupner cantatas",
+          "country": "UK / Denmark",
+          "label": "Fieri Consort",
+          "spotify": "https://open.spotify.com/album/2WXBWPUCcPoy4mo7x9iEda",
+          "bandcamp": null,
+          "youtube": "https://www.youtube.com/watch?v=Kz8ZyuLzHFY"
+        }
+      ]
+    },
+    {
+      "name": "Steffani",
+      "dates": "1654-1728",
+      "pinned": false,
+      "releases": [
+        {
+          "artist": "Dorothee Oberlinger, Ensemble 1700",
+          "album": "Orlando generoso",
+          "date": "2026-10-30",
+          "form": "Steffani opera",
+          "country": "Germany",
+          "label": "Prospero Classical",
+          "spotify": "https://open.spotify.com/album/5s6C7lP0tnYDD7rjgAEQ9x",
+          "bandcamp": null,
+          "youtube": "https://www.youtube.com/watch?v=RUEVSNGhTtA"
+        }
+      ]
+    },
+    {
+      "name": "Tessarini",
+      "dates": "c.1690-1766",
+      "pinned": false,
+      "releases": [
+        {
+          "artist": "Valerio Losito, Il Bell'Accordo Ensemble",
+          "album": "Flute Sonatas, Violin Sonatas & Trio Sonatas",
+          "date": "2026-09-30",
+          "form": "Tessarini sonatas, box set",
+          "country": "Italy",
+          "label": "Brilliant Classics",
+          "spotify": "https://open.spotify.com/album/6gJgTfs74a8DE4SrBdcbZn",
+          "bandcamp": null,
+          "youtube": null
+        }
+      ]
+    },
+    {
+      "name": "Vilsmayr",
+      "dates": "1663-1722",
+      "pinned": false,
+      "releases": [
+        {
+          "artist": "Davide Facchini",
+          "album": "Partitas for Violin Solo",
+          "date": "2026-10-30",
+          "form": "Vilsmayr solo violin",
+          "country": "Italy",
+          "label": "Brilliant Classics",
+          "spotify": "https://open.spotify.com/album/0X8Gr685zQt3phfb6SZtUb",
+          "bandcamp": null,
+          "youtube": null
+        }
+      ]
+    },
+    {
+      "name": "Zachow",
+      "dates": "1663-1712",
+      "pinned": false,
+      "releases": [
+        {
+          "artist": "Miriam Feuersinger, Margot Oitzinger, Cantus Thuringia, Capella Thuringia, Bernhard Klapprott",
+          "album": "Christmas Cantatas",
+          "date": "2026-10-23",
+          "form": "Zachow cantatas",
+          "country": "Germany",
+          "label": "CPO",
+          "spotify": "https://open.spotify.com/album/4SqlZnVms3x31gwUSfus8E",
+          "bandcamp": null,
+          "youtube": null
+        }
+      ]
+    },
+    {
+      "name": "Collections",
+      "dates": null,
+      "pinned": false,
+      "releases": [
+        {
+          "artist": "Apeiron Baroque",
+          "album": "Apeiron Baroque",
+          "date": "2026-09-27",
+          "form": "Baroque violin and viola d'amore program",
+          "country": "Australia",
+          "label": "Apeiron Baroque",
+          "spotify": "https://open.spotify.com/album/7xSm3Qg65iEm0cU4BBivrL",
+          "bandcamp": "https://apeiron-baroque.bandcamp.com/album/apeiron-baroque",
+          "youtube": null,
+          "composers": [
+            "Geminiani",
+            "Pandolfi",
+            "Eccles",
+            "Purcell",
+            "Tartini"
+          ]
+        },
+        {
+          "artist": "Louise Ayrton",
+          "album": "Aurora Germanica",
+          "date": "2026-09-18",
+          "form": "German Baroque violin program",
+          "country": "UK",
+          "label": "Château de Versailles Spectacles",
+          "spotify": "https://open.spotify.com/album/4ByISm7uFK2q9tpPdGm4x2",
+          "bandcamp": null,
+          "youtube": null,
+          "composers": [
+            "Schmelzer",
+            "Westhoff",
+            "Biber",
+            "Vilsmayr",
+            "Krieger",
+            "Capricornus"
+          ]
+        },
+        {
+          "artist": "Rembrandt Frerichs, Antoinette Lohmann",
+          "album": "Figured Freedom",
+          "date": "2026-08-28",
+          "form": "17th-century violin sonatas",
+          "country": "Netherlands",
+          "label": "Globe",
+          "spotify": "https://open.spotify.com/album/3QuDDFpgZILG5dBqpgENE6",
+          "bandcamp": null,
+          "youtube": null,
+          "composers": [
+            "Biber",
+            "Castello",
+            "Pandolfi",
+            "Marini",
+            "Uccellini"
+          ]
+        },
+        {
+          "artist": "New Bach Collegium Musicum Leipzig, Reinhard Goebel",
+          "album": "The Leipzig Collegium Musicum, Vol. 1: Music before Bach",
+          "date": "2026-07-31",
+          "form": "Telemann and Graupner concertos with Heinichen, Fasch",
+          "country": "Germany",
+          "label": "Pentatone",
+          "spotify": "https://open.spotify.com/album/7ncLdIxqOr3f4bnHSlln9n",
+          "bandcamp": null,
+          "youtube": null,
+          "composers": [
+            "Telemann",
+            "Graupner",
+            "Heinichen",
+            "Fasch",
+            "Beer",
+            "Hoffmann"
+          ]
+        }
+      ]
+    }
+  ],
+  "curiosities": [
+    {
+      "artist": "Le Sommeil, Margarita Slepakova",
+      "album": "Semele",
+      "date": "2026-11-20",
+      "form": "Handel, Eccles and Marais with new music",
+      "country": "Poland / Switzerland",
+      "label": "Pentatone",
+      "spotify": "https://open.spotify.com/album/6nzqctv6cjqcIzYasxu7XA",
+      "bandcamp": "https://lesommeil.bandcamp.com/album/semele",
+      "youtube": "https://www.youtube.com/watch?v=qa-NjASxK0w",
+      "composers": [
+        "Handel",
+        "Eccles",
+        "Marais"
+      ]
+    },
+    {
+      "artist": "Rebecca Scout Nelson",
+      "album": "Wild Iris",
+      "date": "2026-11-06",
+      "form": "Folk-Baroque, Handel and Telemann arrangements",
+      "country": "USA",
+      "label": "Il Pirata Records",
+      "spotify": "https://open.spotify.com/album/1SplqMxBdMIxmXZiTl5UVK",
+      "bandcamp": null,
+      "youtube": null,
+      "composers": [
+        "Handel",
+        "Telemann"
+      ]
+    },
+    {
+      "artist": "Les Muffatti",
+      "album": "Under the Cover",
+      "date": "2026-10-30",
+      "form": "Baroque borrowings: Steffani, Handel, Lully, Purcell",
+      "country": "Belgium",
+      "label": "Ramée",
+      "spotify": "https://open.spotify.com/album/5kpPYTVfxQeJhGOOpyAFdP",
+      "bandcamp": null,
+      "youtube": null,
+      "composers": [
+        "Steffani",
+        "Handel",
+        "Lully",
+        "Purcell",
+        "Motta",
+        "Cousser"
+      ]
+    },
+    {
+      "artist": "Philipp Tutzer",
+      "album": "Telemann: 12 Fantasias for solo bassoon",
+      "date": "2026-06-10",
+      "form": "Telemann flute fantasias on bassoon",
+      "country": "Italy",
+      "label": "Daiki Sound",
+      "spotify": null,
+      "bandcamp": null,
+      "youtube": null,
+      "composers": [
+        "Telemann"
+      ]
+    }
+  ]
+}
