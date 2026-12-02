@@ -80,7 +80,7 @@ node scripts/add-week.mjs --rebuild
 
 ## Side lists
 
-J-Rod Core, Lenny's Stoner Corner, Deutschrap, Mzansi Drill & Trap, and Jamaica Top 40 are separate pages, not part of the weekly counts or the genre filters. The first four live in `data/special-jrod.json`, `data/special-lenny.json`, `data/special-deutschrap.json`, and `data/special-sa-hiphop.json`, one object per week slug. The week heading is the same label the archive already uses for that slug.
+J-Rod Core, Lenny's Stoner Corner, Deutschrap, Mzansi Drill & Trap, Jamaica Top 40, and Baroque AF are separate pages, not part of the weekly counts or the genre filters. The first four live in `data/special-jrod.json`, `data/special-lenny.json`, `data/special-deutschrap.json`, and `data/special-sa-hiphop.json`, one object per week slug. The week heading is the same label the archive already uses for that slug.
 
 Rebuild the pages from those files:
 
@@ -100,7 +100,19 @@ Jamaica Top 40 is the current chart, ranked `#1` through `#40`, not a week-group
 node scripts/update-jamaica-top40.mjs path/to/jamaica-top40.json
 ```
 
-`node scripts/build-special.mjs` rewrites that chart page with the other side lists. `node scripts/add-week.mjs --rebuild` and `node scripts/build-weeks.mjs` rewrite the side-list pages too, including Jamaica Top 40, and they keep those tags in the header of every page.
+### Baroque AF
+
+Baroque AF is new Baroque recordings, filed by composer, plus the odd stuff. It is a rolling window, not a week page, and it has no week slugs. The data file is `data/special-baroque-af.json`. The page keeps the last six months through `as_of`. A release dated on that cutoff day stays. Anything older drops off.
+
+His favorites are pinned and stay on the page even when the window is empty: Biber, Locatelli, Geminiani, Veracini, Walther. Telemann follows, then Handel. Related obscure composers come next, A–Z, and only while they have a release in the window. Collections, for mixed programs, is last. Bach and Vivaldi are not on this page. The page is two sections: The Composers, then Curiosities.
+
+A gold violin pill labeled Baroque AF sits in the header on every page.
+
+```bash
+node scripts/update-baroque.mjs path/to/baroque.json
+```
+
+`node scripts/build-special.mjs` rewrites that chart page with the other side lists. `node scripts/add-week.mjs --rebuild` and `node scripts/build-weeks.mjs` rewrite the side-list pages too, including Jamaica Top 40 and Baroque AF, and they keep those tags in the header of every page.
 
 ## Picture
 

@@ -18,6 +18,7 @@ const BUDDIES = [
   { id: "deutschrap", href: "deutschrap.html", label: "Deutschrap", glyph: "flag-de", tone: "tone-silver" },
   { id: "sahiphop", href: "sa-hiphop.html", label: "Mzansi Drill & Trap", glyph: "flag-za", tone: "tone-silver" },
   { id: "jamaica", href: "jamaica-top40.html", label: "Jamaica Top 40", glyph: "flag-jm", tone: "tone-silver" },
+  { id: "baroque", href: "baroque-af.html", label: "Baroque AF", glyph: "violin", tone: "tone-gold" },
 ];
 
 const skull = `<svg class="buddy-glyph" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 1.15C5.25 1.15 3.05 3.2 3.05 5.75c0 1.48.68 2.72 1.55 3.42V11c0 .5.4.9.9.9h.85v1.35c0 .38.32.7.7.7h1.9c.38 0 .7-.32.7-.7V11.9h.85c.5 0 .9-.4.9-.9V9.17c.87-.7 1.55-1.94 1.55-3.42 0-2.55-2.2-4.6-4.95-4.6zM6.15 5.45a1.12 1.12 0 1 0 .02 2.24 1.12 1.12 0 0 0-.02-2.24zm3.7 0a1.12 1.12 0 1 0 .02 2.24 1.12 1.12 0 0 0-.02-2.24zM7.15 9.05h1.7v.8h-1.7v-.8z"/></svg>`;
@@ -30,7 +31,9 @@ const flagZa = `<svg class="buddy-flag" viewBox="0 0 90 60" width="15" height="1
 
 const flagJm = `<svg class="buddy-flag" viewBox="0 0 90 60" width="15" height="10" aria-hidden="true" focusable="false"><path fill="#009B3A" d="M0 0h90v60H0z"/><path fill="#000" d="M0 0 45 30 0 60zM90 0 45 30 90 60z"/><path fill="#FED100" d="M90 0H66L0 44v16h24L90 16z"/><path fill="#FED100" d="M0 0v16l66 44h24V44L24 0z"/></svg>`;
 
-const glyphs = { skull, amp, "flag-de": flagDe, "flag-za": flagZa, "flag-jm": flagJm };
+const violin = `<svg class="buddy-glyph" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 .5C9.15.5 9.9 1.25 9.55 2.15 9.35 2.55 8.95 2.85 8.55 2.9L8.55 5.7C10 5.9 10.95 6.55 10.95 7.4 10.95 8.15 10.2 8.65 9.4 8.9 10.6 9.2 11.55 10.15 11.55 11.4 11.55 13.15 9.95 14.6 8 14.6 6.05 14.6 4.45 13.15 4.45 11.4 4.45 10.15 5.4 9.2 6.6 8.9 5.8 8.65 5.05 8.15 5.05 7.4 5.05 6.55 6 5.9 7.45 5.7L7.45 2.9C7.05 2.85 6.65 2.55 6.45 2.15 6.1 1.25 6.85.5 8 .5zM6.95 8.35c.2-.18.52-.02.46.3-.06.42-.08.78.04 1.02.14.26-.16.38-.34.2-.26-.24-.36-.7-.3-1.16.04-.26.04-.32.14-.36zm2.1 0c.1.04.1.1.14.36.06.46-.04.92-.3 1.16-.18.18-.48.06-.34-.2.12-.24.1-.6.04-1.02-.06-.32.26-.48.46-.3zM8.38 1.2c.2.1.26.32.12.48-.14.14-.38.12-.5-.04-.12-.16-.06-.4.14-.48.16-.06.16-.06.24.04z"/></svg>`;
+
+const glyphs = { skull, amp, violin, "flag-de": flagDe, "flag-za": flagZa, "flag-jm": flagJm };
 
 export function escapeHtml(value) {
   return String(value)
@@ -105,7 +108,7 @@ export function buddyNav(prefix, current) {
     const tone = buddy.tone ? ` class="${buddy.tone}"` : "";
     return `<a${tone} href="${escapeHtml(prefix)}${buddy.href}"${here}>${glyphs[buddy.glyph]}<span>${escapeHtml(buddy.label)}</span></a>`;
   }).join("\n    ");
-  return `<nav class="buddy-nav" aria-label="J-Rod, Lenny, Deutschrap, Mzansi Drill &amp; Trap, and Jamaica Top 40">
+  return `<nav class="buddy-nav" aria-label="J-Rod, Lenny, Deutschrap, Mzansi Drill &amp; Trap, Jamaica Top 40, and Baroque AF">
     ${links}
   </nav>`;
 }
