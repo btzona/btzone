@@ -5,7 +5,9 @@
  *   node scripts/update-baroque.mjs path/to/baroque.json
  *
  * The JSON file matches the page data: title, as_of (YYYY-MM-DD, optional),
- * window, composers, and curiosities. Each release is artist, album, date
+ * window, composers, and curiosities. A composer may include wiki, an
+ * English Wikipedia article URL. A card keeps a wiki value already stored
+ * unless the new row sets one. Collections is never linked. Each release is artist, album, date
  * (YYYY-MM-DD), form, country, label, spotify, bandcamp, and youtube.
  * A repeated artist + album stays one row. A link that was null is filled
  * when the new row has one. A non-null link is never replaced with null.

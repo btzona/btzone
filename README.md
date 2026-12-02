@@ -104,7 +104,7 @@ node scripts/update-jamaica-top40.mjs path/to/jamaica-top40.json
 
 Baroque AF is new Baroque recordings, filed by composer, plus the odd stuff. It is a rolling window, not a week page, and it has no week slugs. The data file is `data/special-baroque-af.json`. The page keeps the last six months through `as_of`. A release dated on that cutoff day stays. Anything older drops off.
 
-His favorites are pinned and stay on the page even when the window is empty: Biber, Locatelli, Geminiani, Veracini, Walther. Telemann follows, then Handel. Related obscure composers come next, A–Z, and only while they have a release in the window. Collections, for mixed programs, is last. Bach and Vivaldi are not on this page. The page is two sections: The Composers, then Curiosities.
+His favorites are pinned and stay on the page even when the window is empty: Biber, Locatelli, Geminiani, Veracini, Walther. Telemann follows, then Handel. Related obscure composers come next, A–Z, and only while they have a release in the window. Collections, for mixed programs, is last. Bach and Vivaldi are not on this page. The page is two sections: The Composers, then Curiosities. A composer heading links to that person's English Wikipedia article when the card has a `wiki` URL. Collections is not linked. A merge keeps a `wiki` value already in the file, and a new card can include one.
 
 A gold violin pill labeled Baroque AF sits in the header on every page.
 
