@@ -10,6 +10,7 @@
       "name": "Biber",
       "dates": "1644-1704",
       "pinned": true,
+      "wiki": "https://en.wikipedia.org/wiki/Heinrich_Ignaz_Franz_Biber",
       "releases": [
         {
           "artist": "Ars Antiqua Austria, Gunar Letzbor",
@@ -45,6 +46,7 @@
       "name": "Locatelli",
       "dates": "1695-1764",
       "pinned": true,
+      "wiki": "https://en.wikipedia.org/wiki/Pietro_Locatelli",
       "releases": [
         {
           "artist": "Jonathan Nubel, Le Moment Baroque",
@@ -68,6 +70,7 @@
       "name": "Geminiani",
       "dates": "1687-1762",
       "pinned": true,
+      "wiki": "https://en.wikipedia.org/wiki/Francesco_Geminiani",
       "releases": [
         {
           "artist": "Gregor Quendel",
@@ -86,12 +89,14 @@
       "name": "Veracini",
       "dates": "1690-1768",
       "pinned": true,
+      "wiki": "https://en.wikipedia.org/wiki/Francesco_Maria_Veracini",
       "releases": []
     },
     {
       "name": "Walther",
       "dates": "1650-1717",
       "pinned": true,
+      "wiki": "https://en.wikipedia.org/wiki/Johann_Jakob_Walther_(composer)",
       "releases": [
         {
           "artist": "Stéphanie Pfister, Keiko Gomi, Marc Wolff, Philippe Grisvard",
@@ -121,6 +126,7 @@
       "name": "Telemann",
       "dates": "1681-1767",
       "pinned": false,
+      "wiki": "https://en.wikipedia.org/wiki/Georg_Philipp_Telemann",
       "releases": [
         {
           "artist": "Max Volbers, Il Pomo d'Oro",
@@ -194,6 +200,7 @@
       "name": "Handel",
       "dates": "1685-1759",
       "pinned": false,
+      "wiki": "https://en.wikipedia.org/wiki/George_Frideric_Handel",
       "releases": [
         {
           "artist": "Jakub Józef Orliński, Sabine Devieilhe, Il Pomo d'Oro",
@@ -293,6 +300,7 @@
       "name": "Castrucci",
       "dates": "c.1679-1752",
       "pinned": false,
+      "wiki": "https://en.wikipedia.org/wiki/Pietro_Castrucci",
       "releases": [
         {
           "artist": "Karla Bocaz Muñoz, Susanna Piolanti, Domenico Cerasani, Federico Immesi",
@@ -311,6 +319,7 @@
       "name": "Graupner",
       "dates": "1683-1760",
       "pinned": false,
+      "wiki": "https://en.wikipedia.org/wiki/Christoph_Graupner",
       "releases": [
         {
           "artist": "Georg Poplutz, L'Arpa Festante, Florian Heyerick",
@@ -340,6 +349,7 @@
       "name": "Steffani",
       "dates": "1654-1728",
       "pinned": false,
+      "wiki": "https://en.wikipedia.org/wiki/Agostino_Steffani",
       "releases": [
         {
           "artist": "Dorothee Oberlinger, Ensemble 1700",
@@ -358,6 +368,7 @@
       "name": "Tessarini",
       "dates": "c.1690-1766",
       "pinned": false,
+      "wiki": "https://en.wikipedia.org/wiki/Carlo_Tessarini",
       "releases": [
         {
           "artist": "Valerio Losito, Il Bell'Accordo Ensemble",
@@ -376,6 +387,7 @@
       "name": "Vilsmayr",
       "dates": "1663-1722",
       "pinned": false,
+      "wiki": "https://en.wikipedia.org/wiki/Johann_Joseph_Vilsmayr",
       "releases": [
         {
           "artist": "Davide Facchini",
@@ -394,6 +406,7 @@
       "name": "Zachow",
       "dates": "1663-1712",
       "pinned": false,
+      "wiki": "https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Zachow",
       "releases": [
         {
           "artist": "Miriam Feuersinger, Margot Oitzinger, Cantus Thuringia, Capella Thuringia, Bernhard Klapprott",

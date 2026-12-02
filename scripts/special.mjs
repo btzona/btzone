@@ -82,6 +82,9 @@ export const BAROQUE = {
   description: "New Baroque recordings, filed by composer, plus the odd stuff.",
 };
 
+const BAROQUE_INTRO =
+  "Baroque AF is named after BT's own playlist. The composers here are his favorites: Biber, Locatelli, Geminiani, Veracini and Walther, the fiery violin virtuosos of the Italian and Austro-German Baroque, plus Telemann and Handel. Around them we've added the lesser-known names, the teachers, students and rivals who left only a handful of works. Under Curiosities you'll find the unusual ones: odd instruments, unlikely ensembles and crossovers that put a strange spin on this music. Everything here came out in the last six months.";
+
 export function listPath(list) {
   return join(root, "data", list.file);
 }
@@ -519,6 +522,16 @@ function assignRelease(existing, incoming) {
   return changed;
 }
 
+function cleanWiki(value, name) {
+  if (canonName(name) === "Collections") return null;
+  if (value == null) return null;
+  const url = String(value).trim();
+  if (!url) return null;
+  if (/^https:\/\/en\.wikipedia\.org\/wiki\/[^#?\s]+$/.test(url)) return url;
+  console.error(`Dropped a Wikipedia URL that is not an English article: ${canonName(name) || name}`);
+  return null;
+}
+
 function normalizeWindow(window) {
   if (window == null) return null;
   if (typeof window !== "object" || Array.isArray(window)) {
@@ -582,6 +595,7 @@ function normalizeComposerCard(raw, index) {
     name,
     dates,
     pinned: forcedPinned(name) || Boolean(raw.pinned),
+    wiki: cleanWiki(raw.wiki, name),
     releases: raw.releases.map((row, rowIndex) => normalizeBaroqueRelease(row, `${name} release ${rowIndex + 1}`)),
   };
 }
@@ -606,6 +620,7 @@ export function normalizeBaroque(raw) {
     }
     if (card.dates) prior.dates = card.dates;
     prior.pinned = prior.pinned || card.pinned;
+    if (card.wiki) prior.wiki = card.wiki;
     prior.releases.push(...card.releases);
   });
   return {
@@ -713,6 +728,7 @@ export function mergeBaroque(payload, today) {
     name: canonName(card.name),
     dates: card.dates == null || !String(card.dates).trim() ? null : String(card.dates).trim(),
     pinned: forcedPinned(card.name) || Boolean(card.pinned),
+    wiki: cleanWiki(card.wiki, card.name),
     releases: (card.releases || []).map((release) => copyRelease(normalizeBaroqueRelease(release, card.name || "Release"))),
   }));
   const composerIndex = new Map(composers.map((card, index) => [nameKey(card.name), index]));
@@ -730,6 +746,7 @@ export function mergeBaroque(payload, today) {
         name: card.name,
         dates: card.dates,
         pinned: card.pinned,
+        wiki: card.wiki,
         releases: [],
       });
       slot = composers.length - 1;
@@ -738,6 +755,7 @@ export function mergeBaroque(payload, today) {
       if (card.dates) composers[slot].dates = card.dates;
       else if (card.name === "Collections") composers[slot].dates = null;
       composers[slot].pinned = forcedPinned(composers[slot].name) || card.pinned;
+      if (card.wiki) composers[slot].wiki = card.wiki;
     }
     pruned += mergeReleaseList(composers[slot].releases, card.releases, asOf, cutoff, addedSet, updatedSet);
   }
@@ -768,12 +786,16 @@ export function mergeBaroque(payload, today) {
     as_of: asOf,
   };
   if (window) stored.window = window;
-  stored.composers = keptComposers.map((card) => ({
-    name: card.name,
-    dates: card.dates || null,
-    pinned: Boolean(card.pinned),
-    releases: card.releases.map(copyRelease),
-  }));
+  stored.composers = keptComposers.map((card) => {
+    const storedCard = {
+      name: card.name,
+      dates: card.dates || null,
+      pinned: Boolean(card.pinned),
+    };
+    if (card.wiki && card.name !== "Collections") storedCard.wiki = card.wiki;
+    storedCard.releases = card.releases.map(copyRelease);
+    return storedCard;
+  });
   stored.curiosities = keptOdd.map(copyRelease);
   writeFileSync(listPath(BAROQUE), JSON.stringify(stored, null, 2) + "\n");
   const composerReleases = stored.composers.reduce((sum, card) => sum + card.releases.length, 0);
@@ -816,6 +838,13 @@ function renderBaroqueRelease(release, curiosity) {
   return `<li class="rel"><span class="band">${escapeHtml(release.artist || "")}</span><span class="sep"> - </span>${album}<span class="sep"> - </span><span class="date">${escapeHtml(formatMd(release.date))}</span><span class="sep"> - </span>${pill}<span class="style">${escapeHtml(release.form || "")}</span>${composerNote(release.composers)}<span class="sep"> - </span><span class="place">${escapeHtml(release.country || "")}</span>${renderOutlinks(release)}</li>`;
 }
 
+function renderComposerName(composer) {
+  const name = escapeHtml(composer.name || "");
+  const wiki = composer.name === "Collections" ? null : cleanWiki(composer.wiki, composer.name);
+  if (!wiki) return `<span class="name">${name}</span>`;
+  return `<a class="name wiki" href="${escapeHtml(wiki)}" target="_blank" rel="noopener noreferrer">${name}</a>`;
+}
+
 function renderComposerCard(composer) {
   const showDates = composer.name !== "Collections" && composer.dates;
   const dates = showDates ? ` <span class="dates">${escapeHtml(String(composer.dates))}</span>` : "";
@@ -824,7 +853,7 @@ function renderComposerCard(composer) {
     ? `<ul class="releases">\n${releases.map((release) => renderBaroqueRelease(release, false)).join("\n")}\n  </ul>`
     : `<p class="composer-empty">Nothing new in the last six months.</p>`;
   return `<section class="composer-card">
-  <h3><span class="name">${escapeHtml(composer.name || "")}</span>${dates}</h3>
+  <h3>${renderComposerName(composer)}${dates}</h3>
   ${body}
 </section>`;
 }
@@ -838,7 +867,26 @@ export function renderBaroquePage(page, data, families) {
   const odd = curiosities.length
     ? `<ul class="releases">\n${curiosities.map((release) => renderBaroqueRelease(release, true)).join("\n")}\n  </ul>`
     : `<p class="composer-empty">Nothing new in the last six months.</p>`;
-  const body = `<header class="mast">
+  const body = `<style>
+.composer-card h3 a.wiki,
+.composer-card h3 a.wiki:link,
+.composer-card h3 a.wiki:visited,
+.composer-card h3 a.wiki:active {
+  color: #e6c15a;
+  font-weight: inherit;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: #a6843a;
+  text-underline-offset: 0.16em;
+}
+.composer-card h3 a.wiki:hover,
+.composer-card h3 a.wiki:focus {
+  color: #ffe7a3;
+  text-decoration-style: dotted;
+  text-decoration-color: #ffe7a3;
+}
+</style>
+<header class="mast">
   <p class="home-row">
     <a class="wordmark" href="index.html">Extreme Metal Release Report</a>
     <a class="back" href="index.html">← All weeks</a>
@@ -846,7 +894,7 @@ export function renderBaroquePage(page, data, families) {
   <h1 class="side-title">${escapeHtml(page.title)}</h1>
 </header>
 ${navRow(genreNav("index.html", families), "", page.id)}
-<p class="lede">${escapeHtml(page.tagline)}</p>
+<p class="lede">${escapeHtml(BAROQUE_INTRO)}</p>
 <main id="content">
   ${through}
   <p><a href="#composers">The Composers</a> | <a href="#curiosities">Curiosities</a></p>
