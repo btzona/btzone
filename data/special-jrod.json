@@ -1,4 +1,48 @@
 {
+  "2026-12-04": {
+    "releases": [
+      {
+        "band": "Alice Through the Windshield Glass",
+        "album": "Dethlehem II (EP)",
+        "date": "12/04",
+        "genre": "symphonic deathcore (Christmas EP)",
+        "country": "Australia",
+        "spotify": "https://open.spotify.com/album/0LbCFJ3apUn969crD6GB1w",
+        "youtube": null,
+        "bandcamp": "https://alicethroughthewindshieldglass.bandcamp.com/album/dethlehem-ii"
+      },
+      {
+        "band": "Bile Breather",
+        "album": "Displayed as a Warning",
+        "date": "12/04",
+        "genre": "slam/brutal deathcore",
+        "country": "USA",
+        "spotify": "https://open.spotify.com/album/0UdCg9TfaVmGDSuA3WYWy9",
+        "youtube": null,
+        "bandcamp": null
+      },
+      {
+        "band": "Godeater",
+        "album": "Force-Fed Failure/Abyss Walker (EP)",
+        "date": "12/02",
+        "genre": "technical deathcore",
+        "country": "UK",
+        "spotify": "https://open.spotify.com/album/0GZCwhgUR56hyz8VC0MU7R",
+        "youtube": null,
+        "bandcamp": "https://godeateruk.bandcamp.com/album/force-fed-failure-abyss-walker"
+      },
+      {
+        "band": "Infant Annihilator",
+        "album": "The Somnial Plunge into Cyclic Ebullition",
+        "date": "12/01",
+        "genre": "technical deathcore",
+        "country": "UK",
+        "spotify": "https://open.spotify.com/album/2Uhma4B3JEAkmwgkQmyvK1",
+        "youtube": null,
+        "bandcamp": null
+      }
+    ]
+  },
   "2026-11-27": {
     "releases": [
       {
