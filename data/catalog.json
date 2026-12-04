@@ -1,6 +1,1683 @@
 {
   "weeks": [
     {
+      "slug": "2026-12-04",
+      "title": "Week of Nov 29–Dec 4, 2026",
+      "kind": "friday",
+      "sort": "2026-12-04",
+      "blurb": "183 releases · black metal, death metal, grind / crust, sludge / doom",
+      "sources": "Heavy Blog Is Heavy (Release Roundup 12/4), Heavy Music HQ release calendar, Metal Archives (releases and countries), Bandcamp, Spotify.",
+      "sections": [
+        {
+          "genre": "BLACK METAL",
+          "releases": [
+            {
+              "band": "Ainshval",
+              "album": "Ainshval",
+              "date": "11/30",
+              "genre": "black metal",
+              "place": "UK",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Alyssa Blak",
+              "album": "Fly",
+              "date": "12/04",
+              "genre": "depressive black metal",
+              "place": "Australia",
+              "spotify": null,
+              "bandcamp": "https://svucozixean.bandcamp.com/album/fly-2"
+            },
+            {
+              "band": "Amenhotep",
+              "album": "Utterances for the Dead",
+              "date": "12/04",
+              "genre": "black metal",
+              "place": "Austria",
+              "spotify": "https://open.spotify.com/album/6TTij6u3TtHGmNPJAM1z5E",
+              "bandcamp": "https://amenhotepblackmetal.bandcamp.com/album/utterances-for-the-dead"
+            },
+            {
+              "band": "April Spring",
+              "album": "Love Letters (EP)",
+              "date": "11/29",
+              "genre": "atmospheric/post-black metal/shoegaze",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": "https://aprilspring.bandcamp.com/album/love-letters"
+            },
+            {
+              "band": "April Spring",
+              "album": "Flowers in the Summer Garden (EP)",
+              "date": "11/30",
+              "genre": "atmospheric/post-black metal/shoegaze",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": "https://aprilspring.bandcamp.com/album/flowers-in-the-summer-garden"
+            },
+            {
+              "band": "April Spring",
+              "album": "Autumn Moonlight (EP)",
+              "date": "12/02",
+              "genre": "atmospheric/post-black metal/shoegaze",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": "https://aprilspring.bandcamp.com/album/autumn-moonlight"
+            },
+            {
+              "band": "Archon",
+              "album": "Le toille, l'empereur, le diable",
+              "date": "11/30",
+              "genre": "black metal",
+              "place": "USA",
+              "spotify": "https://open.spotify.com/album/0TByw6abY0Lwij28hWZ78k",
+              "bandcamp": "https://xxarchonxx.bandcamp.com/album/le-toille-lempereur-le-diable"
+            },
+            {
+              "band": "Ash Slasher",
+              "album": "Bloodstained Paradise (Demo)",
+              "date": "11/30",
+              "genre": "raw black metal/punk",
+              "place": "Unknown",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "At First Light",
+              "album": "Subaltern Obsequy",
+              "date": "12/03",
+              "genre": "technical/symphonic black metal",
+              "place": "Unknown",
+              "spotify": "https://open.spotify.com/album/5f4LX9hU82GG2gpIBfaGXB",
+              "bandcamp": "https://atfirstlight.bandcamp.com/album/subaltern-obsequy"
+            },
+            {
+              "band": "Blacnk",
+              "album": "Generations Waiting to Die",
+              "date": "12/03",
+              "genre": "black metal",
+              "place": "Australia",
+              "spotify": null,
+              "bandcamp": "https://centipedeabyss.bandcamp.com/album/generations-waiting-to-die"
+            },
+            {
+              "band": "Blasphemous Degradation",
+              "album": "Sulphuric Alchemy (MMXXVI) (Demo)",
+              "date": "12/03",
+              "genre": "black/death/war metal",
+              "place": "UK",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Bleed like Rain",
+              "album": "Alone Until Dawn",
+              "date": "11/29",
+              "genre": "depressive black metal",
+              "place": "Japan",
+              "spotify": "https://open.spotify.com/album/2JtmUUmJZJeYmiv5032DD6",
+              "bandcamp": "https://bleedlikerain.bandcamp.com/album/alone-until-dawn-2"
+            },
+            {
+              "band": "Blodig Sverd",
+              "album": "Vinterens klarsyn (EP)",
+              "date": "12/01",
+              "genre": "black metal",
+              "place": "Unknown",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Blodig Sverd",
+              "album": "Frozen in Eternity (EP)",
+              "date": "12/03",
+              "genre": "black metal",
+              "place": "Unknown",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Blood Manifestation",
+              "album": "Desperate Necromancy",
+              "date": "11/30",
+              "genre": "raw black metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Bolgen",
+              "album": "Within the Folds of Shadows (EP)",
+              "date": "11/30",
+              "genre": "black metal",
+              "place": "Italy",
+              "spotify": null,
+              "bandcamp": "https://bolgen.bandcamp.com/album/within-the-folds-of-shadows"
+            },
+            {
+              "band": "Breath of Wind",
+              "album": "The Roar of a Winter Storm",
+              "date": "12/03",
+              "genre": "atmospheric black metal",
+              "place": "Russia",
+              "spotify": null,
+              "bandcamp": "https://breathofwind.bandcamp.com/album/the-roar-of-a-winter-storm"
+            },
+            {
+              "band": "Breaths",
+              "album": "Isolera IV (EP)",
+              "date": "11/30",
+              "genre": "black/doom metal/shoegaze",
+              "place": "USA",
+              "spotify": "https://open.spotify.com/album/1WaKhunzXVXO3fqTJKNEPO",
+              "bandcamp": "https://breaths.bandcamp.com/album/isolera-iv"
+            },
+            {
+              "band": "Carro del Sole",
+              "album": "Sonnambulismo solare",
+              "date": "12/03",
+              "genre": "black metal/dark ambient",
+              "place": "Italy",
+              "spotify": null,
+              "bandcamp": "https://carrodelsole.bandcamp.com/album/sonnambulismo-solare"
+            },
+            {
+              "band": "Coven in Candlelight",
+              "album": "...Yield to the Absolute (EP)",
+              "date": "12/02",
+              "genre": "raw black metal",
+              "place": "Hungary",
+              "spotify": null,
+              "bandcamp": "https://covenincandlelight.bandcamp.com/album/yield-to-the-absolute-ep"
+            },
+            {
+              "band": "Dead Season / Die Alone",
+              "album": "Euphoria in Ruins (split)",
+              "date": "11/30",
+              "genre": "depressive black metal",
+              "place": "Russia/Colombia",
+              "spotify": null,
+              "bandcamp": "https://deadseasondsbm.bandcamp.com/album/euphoria-in-ruins"
+            },
+            {
+              "band": "Deciduous Forest",
+              "album": "Hymns of Time",
+              "date": "12/01",
+              "genre": "atmospheric black metal",
+              "place": "Australia",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Devilgoat",
+              "album": "Prepare for New Life!",
+              "date": "11/29",
+              "genre": "raw black metal/punk",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": "https://devilgoat.bandcamp.com/album/prepare-for-new-life"
+            },
+            {
+              "band": "Distant Mirror",
+              "album": "The Muscles of Indifference (EP)",
+              "date": "12/02",
+              "genre": "post-black metal/shoegaze",
+              "place": "Canada",
+              "spotify": null,
+              "bandcamp": "https://adistantmirror.bandcamp.com/album/the-muscles-of-indifference"
+            },
+            {
+              "band": "DMRBR",
+              "album": "Forgotten Aether",
+              "date": "12/02",
+              "genre": "atmospheric black metal",
+              "place": "France",
+              "spotify": null,
+              "bandcamp": "https://dmrbr.bandcamp.com/album/forgotten-aether"
+            },
+            {
+              "band": "Dracruel",
+              "album": "Vamplifier (EP)",
+              "date": "11/30",
+              "genre": "black metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": "https://dracruel.bandcamp.com/album/vamplifier"
+            },
+            {
+              "band": "Dread Wound",
+              "album": "Dread Wound (EP)",
+              "date": "11/29",
+              "genre": "depressive black metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Endless Pain / Unknown",
+              "album": "Loneliness and Lack of Love (split)",
+              "date": "12/03",
+              "genre": "depressive black metal",
+              "place": "Ecuador/Unknown",
+              "spotify": null,
+              "bandcamp": "https://endless-pain.bandcamp.com/album/loneliness-and-lack-of-love-split"
+            },
+            {
+              "band": "Eribo",
+              "album": "#2 Soft Apocalypse (Demo)",
+              "date": "11/30",
+              "genre": "post-black metal",
+              "place": "Ireland",
+              "spotify": null,
+              "bandcamp": "https://eribo.bandcamp.com/album/2-soft-apocalypse"
+            },
+            {
+              "band": "Espoir",
+              "album": "Lune croissante (EP)",
+              "date": "11/29",
+              "genre": "black metal/dungeon synth",
+              "place": "France",
+              "spotify": null,
+              "bandcamp": "https://espoirfr.bandcamp.com/album/lune-croissante"
+            },
+            {
+              "band": "Ethir Anduin",
+              "album": "В тихом омуте",
+              "date": "11/30",
+              "genre": "black/doom metal",
+              "place": "Russia",
+              "spotify": "https://open.spotify.com/album/3sSE0FhCvRQr0vmIqxUjfp",
+              "bandcamp": "https://ethiranduin.bandcamp.com/album/--6"
+            },
+            {
+              "band": "Exaltara",
+              "album": "Mæ Lór",
+              "date": "12/03",
+              "genre": "black metal",
+              "place": "Finland",
+              "spotify": null,
+              "bandcamp": "https://exaltara.bandcamp.com/album/m-l-r"
+            },
+            {
+              "band": "Ferndal",
+              "album": "Asuras",
+              "date": "12/04",
+              "genre": "melodic black metal",
+              "place": "Germany",
+              "spotify": "https://open.spotify.com/album/2eve0zBCvfT4oHuon74EBs",
+              "bandcamp": "https://ferndal.bandcamp.com/album/asuras"
+            },
+            {
+              "band": "Finis Gloria Dei",
+              "album": "Dans les évangiles du Diable",
+              "date": "12/04",
+              "genre": "black metal",
+              "place": "France",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Fjallsbur",
+              "album": "Drýsilhamur",
+              "date": "11/29",
+              "genre": "epic/atmospheric black metal",
+              "place": "Iceland",
+              "spotify": "https://open.spotify.com/album/4Jn2ba8yQzdY2zRgFY8Szv",
+              "bandcamp": "https://fjallsbur.bandcamp.com/album/dr-silhamur"
+            },
+            {
+              "band": "Fomhar",
+              "album": "Autumn's Sorrow",
+              "date": "12/04",
+              "genre": "atmospheric/melodic black/post-metal",
+              "place": "UK",
+              "spotify": "https://open.spotify.com/album/0Z27RTOjPoIWEw47LbtceC",
+              "bandcamp": "https://fomhar.bandcamp.com/album/autumns-sorrow"
+            },
+            {
+              "band": "Ghash / Źmiarćvieły",
+              "album": "Ghash / Źmiarćvieły (split)",
+              "date": "12/03",
+              "genre": "black metal",
+              "place": "Belarus",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Grohiik",
+              "album": "The Silent Lands",
+              "date": "12/02",
+              "genre": "atmospheric/post-black metal",
+              "place": "France",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Guts Torn",
+              "album": "Lonely Suicide",
+              "date": "11/29",
+              "genre": "depressive black metal",
+              "place": "France",
+              "spotify": "https://open.spotify.com/album/7xpnf065rtJm7zOq9rXJT4",
+              "bandcamp": null
+            },
+            {
+              "band": "Harridan",
+              "album": "Hul",
+              "date": "11/29",
+              "genre": "black metal",
+              "place": "Poland",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Hellspawn Warmonger",
+              "album": "The Black Luciferian (EP)",
+              "date": "11/30",
+              "genre": "black/death/war metal",
+              "place": "Finland",
+              "spotify": null,
+              "bandcamp": "https://hellspawnwarmonger.bandcamp.com/album/the-black-luciferian"
+            },
+            {
+              "band": "Insómnia Pálida",
+              "album": "Sistema Nervoso Central (Demo)",
+              "date": "12/03",
+              "genre": "raw black metal",
+              "place": "Portugal",
+              "spotify": null,
+              "bandcamp": "https://insomniapalida.bandcamp.com/album/sistema-nervoso-central"
+            },
+            {
+              "band": "Interitvm",
+              "album": "Anthropocide Temple",
+              "date": "12/01",
+              "genre": "black metal",
+              "place": "Chile",
+              "spotify": null,
+              "bandcamp": "https://profanerecords.bandcamp.com/album/anthropocide-temple"
+            },
+            {
+              "band": "Jut",
+              "album": "Curse of the Great Steppe",
+              "date": "11/29",
+              "genre": "black metal",
+              "place": "Kazakhstan",
+              "spotify": null,
+              "bandcamp": "https://jut14651847.bandcamp.com/album/curse-of-the-great-steppe"
+            },
+            {
+              "band": "Kanjonin Lapset",
+              "album": "Leviathan",
+              "date": "12/04",
+              "genre": "black/doom metal",
+              "place": "Unknown",
+              "spotify": "https://open.spotify.com/album/2Pnmhyl8Zkv3CDZhWXChyc",
+              "bandcamp": null
+            },
+            {
+              "band": "Kold",
+              "album": "Ond Heks",
+              "date": "12/01",
+              "genre": "depressive black metal",
+              "place": "Russia",
+              "spotify": null,
+              "bandcamp": "https://k-kold.bandcamp.com/album/ond-heks"
+            },
+            {
+              "band": "Kololisu",
+              "album": "Хижа ніч (EP)",
+              "date": "12/01",
+              "genre": "black metal",
+              "place": "Ukraine",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Koreltsak",
+              "album": "A Crescent Moon Shines on Exile's Back",
+              "date": "12/01",
+              "genre": "raw black metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": "https://koreltsak.bandcamp.com/album/a-crescent-moon-shines-on-exiles-back"
+            },
+            {
+              "band": "Kruzifion",
+              "album": "Echoes of Dark Age Atrocities (EP)",
+              "date": "12/04",
+              "genre": "black metal",
+              "place": "Finland",
+              "spotify": null,
+              "bandcamp": "https://kruzifion.bandcamp.com/album/echoes-of-dark-age-atrocities"
+            },
+            {
+              "band": "Laaputanegraa",
+              "album": "Fucking Nightmare",
+              "date": "11/29",
+              "genre": "black metal",
+              "place": "France",
+              "spotify": null,
+              "bandcamp": "https://dheadshaker.bandcamp.com/album/fucking-nightmare"
+            },
+            {
+              "band": "Lamashtu",
+              "album": "Widun",
+              "date": "11/30",
+              "genre": "black metal",
+              "place": "Poland",
+              "spotify": null,
+              "bandcamp": "https://lamashtu-official.bandcamp.com/album/widun"
+            },
+            {
+              "band": "Life Over",
+              "album": "Please Forgive Me... (Demo)",
+              "date": "11/29",
+              "genre": "depressive black metal",
+              "place": "Chile",
+              "spotify": null,
+              "bandcamp": "https://lifeoverr.bandcamp.com/album/please-forgive-me-2"
+            },
+            {
+              "band": "Lucidez",
+              "album": "Maldição Abraâmica",
+              "date": "12/03",
+              "genre": "raw black metal",
+              "place": "Portugal",
+              "spotify": null,
+              "bandcamp": "https://warproductions.bandcamp.com/album/maldi-o-abra-mica"
+            },
+            {
+              "band": "Mannkvern",
+              "album": "The Harlot's Wake",
+              "date": "12/04",
+              "genre": "black metal",
+              "place": "Poland",
+              "spotify": "https://open.spotify.com/album/4t2r0Ge3MncWlygzjbgyW4",
+              "bandcamp": null
+            },
+            {
+              "band": "Mentor",
+              "album": "Horns, Hooves and Horrors",
+              "date": "12/04",
+              "genre": "black/thrash metal/hardcore punk",
+              "place": "Poland",
+              "spotify": "https://open.spotify.com/album/4gfrssOZ9uRhAAzjKJdQss",
+              "bandcamp": "https://piranhamusicpl.bandcamp.com/album/horns-hooves-and-horrors"
+            },
+            {
+              "band": "Misanthropic Kvlt",
+              "album": "Total Chaos (EP)",
+              "date": "12/03",
+              "genre": "black/death metal",
+              "place": "Brazil",
+              "spotify": null,
+              "bandcamp": "https://podreirarecords.bandcamp.com/album/total-chaos-ep-2026"
+            },
+            {
+              "band": "Mortastra",
+              "album": "Intoxicated by Emptiness",
+              "date": "12/01",
+              "genre": "black metal",
+              "place": "Georgia",
+              "spotify": null,
+              "bandcamp": "https://mortastra.bandcamp.com/album/intoxicated-by-emptiness"
+            },
+            {
+              "band": "Myrkureymd",
+              "album": "Stupid Sadness (Demo)",
+              "date": "12/03",
+              "genre": "black metal",
+              "place": "Argentina",
+              "spotify": null,
+              "bandcamp": "https://urkraftrelikrecords.bandcamp.com/album/stupid-sadness"
+            },
+            {
+              "band": "Mystiical Order",
+              "album": "Beyond the Eternal (EP)",
+              "date": "12/04",
+              "genre": "black metal",
+              "place": "France",
+              "spotify": "https://open.spotify.com/album/4bfcysETXraE4yzTzOjxNx",
+              "bandcamp": null
+            },
+            {
+              "band": "Necronautical",
+              "album": "The Second Death",
+              "date": "12/04",
+              "genre": "black metal",
+              "place": "UK",
+              "spotify": "https://open.spotify.com/album/6Pwi5rzlzTlhC52X9AeDsN",
+              "bandcamp": "https://vendetta-records.bandcamp.com/album/the-second-death"
+            },
+            {
+              "band": "Nertaken",
+              "album": "One. Wild. Divine.",
+              "date": "12/02",
+              "genre": "black/death metal",
+              "place": "Spain",
+              "spotify": "https://open.spotify.com/album/02x2W2TpS8ZMP6eoWZ2UW3",
+              "bandcamp": "https://nertaken.bandcamp.com/album/one-wild-divine"
+            },
+            {
+              "band": "Nettle Seed",
+              "album": "Sips of Hemlock unto Heaven",
+              "date": "12/03",
+              "genre": "atmospheric black metal",
+              "place": "Greece",
+              "spotify": null,
+              "bandcamp": "https://driftwoodmonoliths.bandcamp.com/album/sips-of-hemlock-unto-heaven"
+            },
+            {
+              "band": "Nocturnal Witchery",
+              "album": "From the Depths of the Ocean’s Sorrow (Demo)",
+              "date": "12/03",
+              "genre": "black metal",
+              "place": "France",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Nojeira",
+              "album": "Hell Rot Head (EP)",
+              "date": "12/02",
+              "genre": "black metal",
+              "place": "Brazil",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "North",
+              "album": "Królestwo we krwi",
+              "date": "12/04",
+              "genre": "black metal",
+              "place": "Poland",
+              "spotify": "https://open.spotify.com/album/4fqp5d1QRnRmxl7eGmVzd8",
+              "bandcamp": null
+            },
+            {
+              "band": "Nostalghia",
+              "album": "Lujo de violencia",
+              "date": "12/03",
+              "genre": "atmospheric post-black metal",
+              "place": "Mexico",
+              "spotify": "https://open.spotify.com/album/0r3x0KiHIs4BLhSf882H2Z",
+              "bandcamp": "https://nostalghia-ab.bandcamp.com/album/lujo-de-violencia"
+            },
+            {
+              "band": "Notturno",
+              "album": "Heads",
+              "date": "12/04",
+              "genre": "depressive/atmospheric black metal",
+              "place": "Italy",
+              "spotify": "https://open.spotify.com/album/5ywFvym1gWlkgtoU3fjW67",
+              "bandcamp": "https://dawnofadarkage.bandcamp.com/album/heads"
+            },
+            {
+              "band": "Oblivion Gate",
+              "album": "Existential Dread",
+              "date": "12/01",
+              "genre": "black/funeral doom metal",
+              "place": "Finland",
+              "spotify": null,
+              "bandcamp": "https://obliviongate.bandcamp.com/album/existential-dread"
+            },
+            {
+              "band": "Oblivion Gate",
+              "album": "Better Dead than Beautiful",
+              "date": "12/03",
+              "genre": "black/funeral doom metal",
+              "place": "Finland",
+              "spotify": null,
+              "bandcamp": "https://obliviongate.bandcamp.com/album/better-dead-than-beautiful"
+            },
+            {
+              "band": "Obscura Occulta",
+              "album": "666 Stab Wounds (Demo)",
+              "date": "12/01",
+              "genre": "black metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Obsidian Tongue",
+              "album": "Axis of Wonder and Wrath (EP)",
+              "date": "11/30",
+              "genre": "atmospheric black metal",
+              "place": "USA",
+              "spotify": "https://open.spotify.com/album/56xNDEeJY7DpLcVPDDGwxd",
+              "bandcamp": "https://obsidiantongue.bandcamp.com/album/axis-of-wonder-and-wrath-ep"
+            },
+            {
+              "band": "Omnikoloss",
+              "album": "Quantum Fleshdrive",
+              "date": "12/04",
+              "genre": "post-black / death metal",
+              "place": "Unknown",
+              "spotify": "https://open.spotify.com/album/2efRwddKPpaVnI4LG3V0vF",
+              "bandcamp": "https://omnikoloss.bandcamp.com/album/quantum-fleshdrive"
+            },
+            {
+              "band": "Pacification",
+              "album": "The Sorrow of Youth (EP)",
+              "date": "12/01",
+              "genre": "depressive/post-black metal",
+              "place": "Russia",
+              "spotify": "https://open.spotify.com/album/6BkjRRFlxmFsnesoLmya9u",
+              "bandcamp": "https://pacification.bandcamp.com/album/the-sorrow-of-youth"
+            },
+            {
+              "band": "Panzerfaust",
+              "album": "The Lucifer Principle – Redux (EP)",
+              "date": "12/04",
+              "genre": "black metal",
+              "place": "Canada",
+              "spotify": "https://open.spotify.com/album/6TH5V169k3reLlTxw1edfa",
+              "bandcamp": "https://panzerfaust.bandcamp.com/album/the-lucifer-principle-redux"
+            },
+            {
+              "band": "Partyzan",
+              "album": "Straight to a New Era",
+              "date": "12/01",
+              "genre": "black metal",
+              "place": "Ukraine",
+              "spotify": null,
+              "bandcamp": "https://chornaradanorthernsynod.bandcamp.com/album/straight-to-a-new-era"
+            },
+            {
+              "band": "Pensées Nocturnes",
+              "album": "Alignement désastre",
+              "date": "12/04",
+              "genre": "avant-garde black metal",
+              "place": "France",
+              "spotify": "https://open.spotify.com/album/0cm0BZu3RLNDAmJ1hZ8Tux",
+              "bandcamp": "https://penseesnocturnes.bandcamp.com/album/alignement-desastre"
+            },
+            {
+              "band": "Pining",
+              "album": "Embrace Eternity (Demo)",
+              "date": "12/01",
+              "genre": "black metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": "https://pining1.bandcamp.com/album/embrace-eternity-demo"
+            },
+            {
+              "band": "Pogalm",
+              "album": "Blizzard of Ash (Demo)",
+              "date": "12/01",
+              "genre": "black metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Purgatio",
+              "album": "Echoes of a Fallen World (EP)",
+              "date": "12/01",
+              "genre": "atmospheric black metal",
+              "place": "Germany",
+              "spotify": "https://open.spotify.com/album/7n4HncHe1sQVJFiw6PO6Kw",
+              "bandcamp": "https://purgatio.bandcamp.com/album/echoes-of-a-fallen-world-ep"
+            },
+            {
+              "band": "Puute",
+              "album": "2026 (Demo)",
+              "date": "12/01",
+              "genre": "raw black/funeral doom metal",
+              "place": "Finland",
+              "spotify": null,
+              "bandcamp": "https://puute.bandcamp.com/album/2026"
+            },
+            {
+              "band": "Quartzmother",
+              "album": "Hesperus / Phosphorus",
+              "date": "12/04",
+              "genre": "post-black metal",
+              "place": "USA",
+              "spotify": "https://open.spotify.com/album/7vffXrj2ZeWhVYSP2bCPLR",
+              "bandcamp": "https://quartzmother.bandcamp.com/album/hesperus-phosphorus"
+            },
+            {
+              "band": "Ruadh",
+              "album": "Rising",
+              "date": "12/04",
+              "genre": "atmospheric folk/black metal",
+              "place": "UK",
+              "spotify": "https://open.spotify.com/album/5J2e2TrDBRG0p3d7HaJGZ4",
+              "bandcamp": "https://ruadh-northernsilence.bandcamp.com/album/rising"
+            },
+            {
+              "band": "Saarkoth",
+              "album": "Terra Mortua",
+              "date": "12/04",
+              "genre": "melodic black metal",
+              "place": "UK",
+              "spotify": "https://open.spotify.com/album/6RTEuU0UmZWMNxhUzvjKIv",
+              "bandcamp": "https://saarkothofficial.bandcamp.com/album/terra-mortua"
+            },
+            {
+              "band": "Sanguine Relic",
+              "album": "Of the Many Dead & Phantoms (EP)",
+              "date": "12/04",
+              "genre": "raw black metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": "https://perversehomage.bandcamp.com/album/of-the-many-dead-phantoms"
+            },
+            {
+              "band": "Sarnath Eternal",
+              "album": "Hymns of the Darker Paths",
+              "date": "12/01",
+              "genre": "black metal",
+              "place": "Ukraine",
+              "spotify": "https://open.spotify.com/album/1ZSl6IR44ebrW8g5yOkYfn",
+              "bandcamp": "https://sarnatheternal.bandcamp.com/album/hymns-of-the-darker-paths"
+            },
+            {
+              "band": "Satanazipa",
+              "album": "El Sello (EP)",
+              "date": "12/01",
+              "genre": "black metal",
+              "place": "Colombia",
+              "spotify": "https://open.spotify.com/album/0ghfkn0nBfCZNdjisatMd2",
+              "bandcamp": null
+            },
+            {
+              "band": "Seer's Fire",
+              "album": "Fates of Gielinor",
+              "date": "12/04",
+              "genre": "epic/atmospheric black metal",
+              "place": "Netherlands",
+              "spotify": null,
+              "bandcamp": "https://chronosdefied.bandcamp.com/album/fates-of-gielinor"
+            },
+            {
+              "band": "Sempervirens",
+              "album": "Arboreal Memories",
+              "date": "12/04",
+              "genre": "black metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": "https://transylvanianrecordings.bandcamp.com/album/sempervirens-arboreal-memories"
+            },
+            {
+              "band": "Sentiero dei Principi",
+              "album": "Of Swans and Children (EP)",
+              "date": "12/04",
+              "genre": "black metal",
+              "place": "Italy",
+              "spotify": "https://open.spotify.com/album/5notlIRiFR8DoulxkLRGqo",
+              "bandcamp": null
+            },
+            {
+              "band": "Septum Piercing",
+              "album": "Rock n' Roll: Evil and Darkness (EP)",
+              "date": "11/30",
+              "genre": "black metal",
+              "place": "Brazil",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Sieghetnar",
+              "album": "Transzendenz",
+              "date": "12/01",
+              "genre": "black metal/ambient",
+              "place": "Germany",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Silent Millenia",
+              "album": "Nightmare Enthroned",
+              "date": "12/03",
+              "genre": "symphonic black metal",
+              "place": "Finland",
+              "spotify": null,
+              "bandcamp": "https://silentmillenia.bandcamp.com/album/nightmare-enthroned"
+            },
+            {
+              "band": "Sirens on the Horizon",
+              "album": "Hu//Err//Man//Or",
+              "date": "11/29",
+              "genre": "atmospheric/post-black metal/shoegaze",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": "https://sirensonthehorizon.bandcamp.com/album/hu-err-man-or"
+            },
+            {
+              "band": "Slava Zima",
+              "album": "Smiarotny",
+              "date": "12/04",
+              "genre": "black/doom metal",
+              "place": "Belarus",
+              "spotify": "https://open.spotify.com/album/6qiDIKQRmeCRZSoZHHMdbO",
+              "bandcamp": "https://slavazima.bandcamp.com/album/smiarotny"
+            },
+            {
+              "band": "Storm King",
+              "album": "War Against the Christian Kingdom (Demo)",
+              "date": "12/04",
+              "genre": "black metal/dark ambient",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Stormruler",
+              "album": "Morning Nautical Twilight",
+              "date": "12/04",
+              "genre": "melodic black metal",
+              "place": "USA",
+              "spotify": "https://open.spotify.com/album/4OCKF4Noo0zqBpuvCOWIMO",
+              "bandcamp": "https://stormruler.bandcamp.com/album/morning-nautical-twilight"
+            },
+            {
+              "band": "Stygian Prism",
+              "album": "Sins Beyond Redemption",
+              "date": "11/30",
+              "genre": "black metal",
+              "place": "Poland",
+              "spotify": "https://open.spotify.com/album/656VaDmnwGhxSrF17bJPYf",
+              "bandcamp": "https://stygianprism.bandcamp.com/album/sins-beyond-redemption"
+            },
+            {
+              "band": "Taexalorum",
+              "album": "Verturian Hegemony (Demo)",
+              "date": "11/30",
+              "genre": "black metal",
+              "place": "UK",
+              "spotify": null,
+              "bandcamp": "https://taexalorum.bandcamp.com/album/verturian-hegemony"
+            },
+            {
+              "band": "Temple of the Beast",
+              "album": "The Red Stairs; Oblations to Moloch (EP)",
+              "date": "12/01",
+              "genre": "black/death metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": "https://templeofthebeast.bandcamp.com/album/the-red-stairs-oblations-to-moloch"
+            },
+            {
+              "band": "Thorny Woods",
+              "album": "Dendro Dreams",
+              "date": "12/02",
+              "genre": "black metal",
+              "place": "Brazil",
+              "spotify": "https://open.spotify.com/album/2JOsU1TZgy8H2yAKKnSu3Y",
+              "bandcamp": null
+            },
+            {
+              "band": "Tillhygge",
+              "album": "Morbida väsen",
+              "date": "12/01",
+              "genre": "black metal",
+              "place": "Sweden",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Totenmesse",
+              "album": "Married the Triumph and Raped the Compromise",
+              "date": "11/30",
+              "genre": "black metal",
+              "place": "Poland",
+              "spotify": "https://open.spotify.com/album/3E3Z7aCZfcVXnyDUGGtMfI",
+              "bandcamp": "https://totenmesse.bandcamp.com/album/married-the-triumph-and-raped-the-compromise"
+            },
+            {
+              "band": "Trollcraft",
+              "album": "Trollcraft (EP)",
+              "date": "11/29",
+              "genre": "black metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Velkorath",
+              "album": "This Is Fucking Black Metal Frøya, XI MMXXVI (Demo)",
+              "date": "11/30",
+              "genre": "black metal",
+              "place": "Norway",
+              "spotify": null,
+              "bandcamp": "https://velkorath.bandcamp.com/album/this-is-fucking-black-metal-fr-ya-xi-mmxxvi"
+            },
+            {
+              "band": "Void Chant",
+              "album": "Threnody of Stars",
+              "date": "11/30",
+              "genre": "melodic/progressive black metal",
+              "place": "Italy",
+              "spotify": "https://open.spotify.com/album/0oLUiopWtd0I3XbwPPwPFQ",
+              "bandcamp": "https://voidchantbm.bandcamp.com/album/threnody-of-stars"
+            },
+            {
+              "band": "Välde",
+              "album": "Demo 2026",
+              "date": "11/29",
+              "genre": "black metal",
+              "place": "Sweden",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Wald",
+              "album": "White Winter Wolves (Demo)",
+              "date": "11/29",
+              "genre": "black metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": "https://tempelfanwolven.bandcamp.com/album/white-winter-wolves"
+            },
+            {
+              "band": "Witchgöat",
+              "album": "Serpent Hordes",
+              "date": "12/04",
+              "genre": "black/thrash metal",
+              "place": "El Salvador",
+              "spotify": null,
+              "bandcamp": "https://personal-records.bandcamp.com/album/serpent-hordes"
+            },
+            {
+              "band": "Yammi",
+              "album": "Entre as Ruínas / Among the Ruins (EP)",
+              "date": "11/29",
+              "genre": "raw black metal",
+              "place": "Brazil",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Звёздный Храм",
+              "album": "Смерть светил",
+              "date": "12/04",
+              "genre": "atmospheric black metal",
+              "place": "Russia",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "압록",
+              "album": "형체조차 알아볼 수 없게 지워진 (Erased Beyond Recognition) (EP)",
+              "date": "11/30",
+              "genre": "black metal",
+              "place": "Unknown",
+              "spotify": "https://open.spotify.com/album/4fDBRSmegapmN2EQKjCHch",
+              "bandcamp": null
+            }
+          ]
+        },
+        {
+          "genre": "DEATH METAL",
+          "releases": [
+            {
+              "band": "Alicia Cordisco",
+              "album": "The System Won't Save You From the System",
+              "date": "12/04",
+              "genre": "death metal",
+              "place": "USA",
+              "spotify": "https://open.spotify.com/album/4nU0hBnQizePznM3neA5bc",
+              "bandcamp": "https://aliciacordisco.bandcamp.com/album/the-system-wont-save-you-from-the-system"
+            },
+            {
+              "band": "Anathame",
+              "album": "No Peace Amongst the Stars (EP)",
+              "date": "11/30",
+              "genre": "death metal",
+              "place": "Australia",
+              "spotify": null,
+              "bandcamp": "https://irontrianglerecords.bandcamp.com/album/no-peace-amongst-the-stars"
+            },
+            {
+              "band": "Apallic",
+              "album": "Echoes of Extinction",
+              "date": "12/04",
+              "genre": "progressive death metal",
+              "place": "Germany",
+              "spotify": "https://open.spotify.com/album/4aavSQbFBbRbQlFpPh3Sql",
+              "bandcamp": "https://apallic.bandcamp.com/album/echoes-of-extinction"
+            },
+            {
+              "band": "Apes of God",
+              "album": "God's Death & the Void (EP)",
+              "date": "12/02",
+              "genre": "death/thrash metal",
+              "place": "El Salvador",
+              "spotify": null,
+              "bandcamp": "https://apesofgod.bandcamp.com/album/gods-death-the-void"
+            },
+            {
+              "band": "Arctora",
+              "album": "Dressed in Golden Sunlight",
+              "date": "12/04",
+              "genre": "melodic death/black metal",
+              "place": "Finland",
+              "spotify": "https://open.spotify.com/album/6K7qC3RH2Dxj5qeIxcrZs0",
+              "bandcamp": null
+            },
+            {
+              "band": "Armorgory",
+              "album": "Present Arms",
+              "date": "11/29",
+              "genre": "melodic death/thrash metal",
+              "place": "Germany",
+              "spotify": "https://open.spotify.com/album/3nVbN0RunKb2V5ExghMXPX",
+              "bandcamp": "https://armorgory.bandcamp.com/album/present-arms"
+            },
+            {
+              "band": "Asphyxiophilia",
+              "album": "Breathplay in D Standard Volume 3: As Atlantis Sinks",
+              "date": "12/01",
+              "genre": "technical death metal/grindcore",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Avulsed",
+              "album": "Eminence in Putrescence (2026 Redux)",
+              "date": "12/01",
+              "genre": "death metal",
+              "place": "Spain",
+              "spotify": "https://open.spotify.com/album/1Pj9D4Nilc8JpyUdzSGamA",
+              "bandcamp": null
+            },
+            {
+              "band": "Casket Sealed Shut",
+              "album": "The Strength of Death",
+              "date": "12/04",
+              "genre": "death metal",
+              "place": "Unknown",
+              "spotify": "https://open.spotify.com/album/2L0OvtOP8tXz972Yxf2kzb",
+              "bandcamp": "https://casketsealedshut.bandcamp.com/album/the-strength-of-death"
+            },
+            {
+              "band": "Cemetery Rot",
+              "album": "Decomposing Bodies Upon the Altar of Sacrifice",
+              "date": "12/04",
+              "genre": "death metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Cry of the Nile",
+              "album": "Via ad Nihilum",
+              "date": "12/03",
+              "genre": "death metal",
+              "place": "Poland",
+              "spotify": "https://open.spotify.com/album/1n6vLqR0zw4uH9XhpjotjP",
+              "bandcamp": "https://cryofthenile.bandcamp.com/album/via-ad-nihilum"
+            },
+            {
+              "band": "Dark Years from Now",
+              "album": "Celebration of Dark (EP)",
+              "date": "12/04",
+              "genre": "experimental/progressive death metal",
+              "place": "Canada",
+              "spotify": "https://open.spotify.com/album/0H96pCRzKwnimgNpu9sbm1",
+              "bandcamp": "https://darkyearsfromnow.bandcamp.com/album/celebration-of-dark"
+            },
+            {
+              "band": "Death Ward",
+              "album": "Demo",
+              "date": "12/01",
+              "genre": "melodic death metal",
+              "place": "Poland",
+              "spotify": null,
+              "bandcamp": "https://deathward.bandcamp.com/album/demo"
+            },
+            {
+              "band": "Expiacion",
+              "album": "Proclamacion absoluta de la embestida aniquilatoria (EP)",
+              "date": "11/30",
+              "genre": "death/black metal",
+              "place": "Mexico",
+              "spotify": null,
+              "bandcamp": "https://comandorecords.bandcamp.com/album/proclamacion-absoluta-de-la-embestida-aniquilatoria"
+            },
+            {
+              "band": "Forever Stuck on This Nightmare They Called Planet Earth",
+              "album": "Christmas Blood (EP)",
+              "date": "11/29",
+              "genre": "avant-garde/progressive death metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": "https://foreverstuckonthisnightmaretheycalledplanetearth.bandcamp.com/album/christmas-blood"
+            },
+            {
+              "band": "Gore Carnage",
+              "album": "Stormbound Butchery",
+              "date": "12/01",
+              "genre": "death metal",
+              "place": "Ukraine",
+              "spotify": null,
+              "bandcamp": "https://dpswrmngbldmgk.bandcamp.com/album/stormbound-butchery-lp"
+            },
+            {
+              "band": "Gouted Corpse",
+              "album": "Grave Failure (EP)",
+              "date": "11/30",
+              "genre": "death metal",
+              "place": "USA",
+              "spotify": "https://open.spotify.com/album/3I8WWvW6Phk9WApyHsAsNA",
+              "bandcamp": "https://goutedcorpse.bandcamp.com/album/grave-failure"
+            },
+            {
+              "band": "Haxprocess",
+              "album": "Endlessly Flowing Cascades of Grief",
+              "date": "12/04",
+              "genre": "progressive thrash/death metal",
+              "place": "USA",
+              "spotify": "https://open.spotify.com/album/1z0aQXIv47PCJr7pAhJkqb",
+              "bandcamp": "https://haxprocess-label.bandcamp.com/album/endlessly-flowing-cascades-of-grief"
+            },
+            {
+              "band": "Immersed in Darkness",
+              "album": "Solstice of the Hollowed Woods",
+              "date": "12/03",
+              "genre": "death/black metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": "https://immersedindarkness.bandcamp.com/album/solstice-of-the-hollowed-woods"
+            },
+            {
+              "band": "Imperatherium",
+              "album": "Reign in Hypocrisy (Demo)",
+              "date": "12/01",
+              "genre": "death metal",
+              "place": "Colombia",
+              "spotify": null,
+              "bandcamp": "https://imperatherium.bandcamp.com/album/reign-in-hypocrisy-demo-ii"
+            },
+            {
+              "band": "Infernal Knight",
+              "album": "Triumvirate",
+              "date": "12/04",
+              "genre": "melodic death/black metal",
+              "place": "USA",
+              "spotify": "https://open.spotify.com/album/7bslDUidg0FMTaSRNcMG3M",
+              "bandcamp": "https://infernalknight.bandcamp.com/album/triumvirate"
+            },
+            {
+              "band": "Infernalien",
+              "album": "Eschatology of Abduction",
+              "date": "12/04",
+              "genre": "death/black metal",
+              "place": "UK",
+              "spotify": null,
+              "bandcamp": "https://maskedeadrecords.bandcamp.com/album/eschatology-of-abduction"
+            },
+            {
+              "band": "Ingrowing",
+              "album": "Disbalance",
+              "date": "12/01",
+              "genre": "death metal/grindcore",
+              "place": "Czechia",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Ishtar Terra",
+              "album": "My Wounds Existed Before Me (EP)",
+              "date": "12/04",
+              "genre": "noisy avant-garde black/death metal",
+              "place": "UK",
+              "spotify": "https://open.spotify.com/album/3nHG7Yab6gOO6qWA7CDlhb",
+              "bandcamp": "https://ishtarterra3.bandcamp.com/album/my-wounds-existed-before-me"
+            },
+            {
+              "band": "Khaoessence",
+              "album": "Vengeanse from the Abyss (EP)",
+              "date": "12/01",
+              "genre": "death metal",
+              "place": "Chile",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Macabre Demise",
+              "album": "Smile While You Rot (EP)",
+              "date": "11/29",
+              "genre": "brutal death metal",
+              "place": "Germany",
+              "spotify": "https://open.spotify.com/album/3mHb6QVJvNAmxLt1nllYSs",
+              "bandcamp": "https://macabredemise.bandcamp.com/album/smile-while-you-rot"
+            },
+            {
+              "band": "Malanarn",
+              "album": "Pantheon (Demo)",
+              "date": "12/04",
+              "genre": "death metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": "https://malanarn.bandcamp.com/album/pantheon-demo"
+            },
+            {
+              "band": "Malignant Providence",
+              "album": "Beyond the Mortal Gaze",
+              "date": "12/03",
+              "genre": "death metal",
+              "place": "Romania",
+              "spotify": "https://open.spotify.com/album/0aBL023nm8CjUJbEb7Q5Il",
+              "bandcamp": "https://malignantprovidence.bandcamp.com/album/beyond-the-mortal-gaze"
+            },
+            {
+              "band": "Mephobia",
+              "album": "Tides of Decadence (EP)",
+              "date": "12/04",
+              "genre": "thrash/death/groove metal",
+              "place": "Austria",
+              "spotify": "https://open.spotify.com/album/5diGcfCYqUAzzA2aQPCweq",
+              "bandcamp": "https://mephobia.bandcamp.com/album/tides-of-decadence"
+            },
+            {
+              "band": "Mordant Etch",
+              "album": "Tone of the Bone (EP)",
+              "date": "12/03",
+              "genre": "death metal",
+              "place": "Australia",
+              "spotify": "https://open.spotify.com/album/5Owenlq0Di1J5sXWcecKN8",
+              "bandcamp": "https://mordantetch.bandcamp.com/album/tone-of-the-bone"
+            },
+            {
+              "band": "Mortal Remains",
+              "album": "Resurrected Suffering",
+              "date": "12/01",
+              "genre": "brutal death metal",
+              "place": "Poland",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Mortys",
+              "album": "Forteresse du vide (Demo)",
+              "date": "11/29",
+              "genre": "death/thrash metal",
+              "place": "Belgium",
+              "spotify": null,
+              "bandcamp": "https://mortys115.bandcamp.com/album/forteresse-du-vide-demo"
+            },
+            {
+              "band": "Necrodecay",
+              "album": "Killing Grounds (EP)",
+              "date": "12/02",
+              "genre": "death metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": "https://blasphemousspawnrecords.bandcamp.com/album/killing-grounds"
+            },
+            {
+              "band": "Nekrocake",
+              "album": "Hombre torso",
+              "date": "11/29",
+              "genre": "death metal",
+              "place": "Spain",
+              "spotify": "https://open.spotify.com/album/4UqYmDCWZcuciGyTxOMEUv",
+              "bandcamp": "https://nekrocake.bandcamp.com/album/hombre-torso"
+            },
+            {
+              "band": "Nightmare Slaughter",
+              "album": "V.V.L.G.A.T.A.E",
+              "date": "12/02",
+              "genre": "death metal",
+              "place": "Brazil",
+              "spotify": null,
+              "bandcamp": "https://nightmareslaughter.bandcamp.com/album/v-v-l-g-a-t-a-e"
+            },
+            {
+              "band": "Permafrost",
+              "album": "Cold Winds Eternal (EP)",
+              "date": "12/01",
+              "genre": "melodic death metal",
+              "place": "Romania",
+              "spotify": "https://open.spotify.com/album/0YJHK69VaweqpkmJugOasd",
+              "bandcamp": "https://permafrostofficial.bandcamp.com/album/cold-winds-eternal-2"
+            },
+            {
+              "band": "Red Syndicate",
+              "album": "Embraced by Madness",
+              "date": "12/01",
+              "genre": "death metal",
+              "place": "Uruguay",
+              "spotify": null,
+              "bandcamp": "https://inznoiz-recs.bandcamp.com/album/embraced-by-madness"
+            },
+            {
+              "band": "Retrogrado",
+              "album": "Liturgy of Guts and Worms... (Demo)",
+              "date": "11/30",
+              "genre": "death/doom metal/grindcore",
+              "place": "Peru",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Sanctuarium",
+              "album": "Impetuous Behest for Detestable Expulsion",
+              "date": "12/04",
+              "genre": "death metal",
+              "place": "Spain",
+              "spotify": "https://open.spotify.com/album/1aEbINhItSWY2NNOtsBTwq",
+              "bandcamp": "https://mesacounojo.bandcamp.com/album/impetuous-behest-for-detestable-expulsion"
+            },
+            {
+              "band": "Sarcosis",
+              "album": "Sarcosis (EP)",
+              "date": "12/01",
+              "genre": "groove/death metal",
+              "place": "Spain",
+              "spotify": "https://open.spotify.com/album/2dQcp6mcI0yXwHXKmkRZVd",
+              "bandcamp": "https://reaktionmusic.bandcamp.com/album/sarcosis"
+            },
+            {
+              "band": "Serpent Tyrant",
+              "album": "血暮千年 (The Twilight Of Vemillion Ages) (EP)",
+              "date": "11/30",
+              "genre": "melodic death/folk metal",
+              "place": "China",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Spectral Despair",
+              "album": "Break the Cycle",
+              "date": "11/30",
+              "genre": "death metal",
+              "place": "Hungary",
+              "spotify": "https://open.spotify.com/album/5xFSiJL49maAfUYzSsJgPG",
+              "bandcamp": "https://spectraldespair.bandcamp.com/album/break-the-cycle"
+            },
+            {
+              "band": "Spiritist",
+              "album": "Ginata D'Eden",
+              "date": "12/01",
+              "genre": "progressive/melodic death metal",
+              "place": "Romania",
+              "spotify": "https://open.spotify.com/album/6cX5p1Iz8RR5UBHYMWoG9k",
+              "bandcamp": null
+            },
+            {
+              "band": "Stagnant Cesspool",
+              "album": "Eye for an Eye (EP)",
+              "date": "12/03",
+              "genre": "brutal death metal/grindcore",
+              "place": "USA",
+              "spotify": "https://open.spotify.com/album/3nhDMbTpZ908LUzjw3CYcT",
+              "bandcamp": null
+            },
+            {
+              "band": "State:Chaos",
+              "album": "The Reckoning",
+              "date": "12/04",
+              "genre": "melodic death metal",
+              "place": "Netherlands",
+              "spotify": "https://open.spotify.com/album/5BApmzG7dVs1FzMVgn4OwX",
+              "bandcamp": null
+            },
+            {
+              "band": "Sulphuric Death",
+              "album": "Demo MMXXVI",
+              "date": "12/03",
+              "genre": "death metal",
+              "place": "Chile",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Suppuration",
+              "album": "Bloodthirsty and Putrid Rituals",
+              "date": "11/30",
+              "genre": "brutal death metal",
+              "place": "Colombia",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Sztori",
+              "album": "Pandemonium (EP)",
+              "date": "12/03",
+              "genre": "atmospheric death metal",
+              "place": "Malaysia",
+              "spotify": null,
+              "bandcamp": "https://sztori.bandcamp.com/album/pandemonium"
+            },
+            {
+              "band": "The Vomiting Dinosaurs",
+              "album": "Back in Barf",
+              "date": "12/04",
+              "genre": "death metal/grindcore",
+              "place": "USA",
+              "spotify": "https://open.spotify.com/album/1yolVHHur2EvSQJISvIuYb",
+              "bandcamp": "https://thevomitingdinosaurs.bandcamp.com/album/back-in-barf"
+            },
+            {
+              "band": "Toxic Ignition / Kopelchin",
+              "album": "Toxic Ignition / Kopelchin (split)",
+              "date": "12/03",
+              "genre": "grindcore / goregrind",
+              "place": "Finland/Unknown",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Trash Compactor",
+              "album": "Oceans of Sand",
+              "date": "12/03",
+              "genre": "thrash/death metal",
+              "place": "USA",
+              "spotify": "https://open.spotify.com/album/0SGTDg9Ir5CN94iBoB2TvV",
+              "bandcamp": null
+            },
+            {
+              "band": "Tæl / Suicideforce",
+              "album": "Tæl / Suicideforce (split)",
+              "date": "11/30",
+              "genre": "grindcore / powerviolence",
+              "place": "Norway/Unknown",
+              "spotify": null,
+              "bandcamp": "https://hereandnowrecords.bandcamp.com/album/t-l-suicideforce-split"
+            },
+            {
+              "band": "Vanstorbing Insolobridishn",
+              "album": "Marasmic Triumph",
+              "date": "12/01",
+              "genre": "brutal death metal",
+              "place": "Ukraine",
+              "spotify": null,
+              "bandcamp": "https://morehate.bandcamp.com/album/marasmic-triumph"
+            },
+            {
+              "band": "Vephar",
+              "album": "Mental Flesh Decay (EP)",
+              "date": "11/29",
+              "genre": "death metal",
+              "place": "Poland",
+              "spotify": "https://open.spotify.com/album/2dYB1bCV5lYWR0OFa1ju8n",
+              "bandcamp": "https://vepharmetal.bandcamp.com/album/mental-flesh-decay"
+            },
+            {
+              "band": "Vorus",
+              "album": "Of Visions Conjured",
+              "date": "12/01",
+              "genre": "death metal",
+              "place": "Romania",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Vér",
+              "album": "A féreg pusztulása",
+              "date": "12/03",
+              "genre": "death metal",
+              "place": "Hungary",
+              "spotify": "https://open.spotify.com/album/09x8U6079Ci3cz1sUqRKdG",
+              "bandcamp": "https://mesacounojo.bandcamp.com/album/a-f-reg-pusztul-sa"
+            },
+            {
+              "band": "Watem",
+              "album": "Mutilate His Brain (EP)",
+              "date": "12/02",
+              "genre": "death/thrash metal",
+              "place": "France",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Zlotvor",
+              "album": "III (EP)",
+              "date": "12/01",
+              "genre": "death/thrash metal",
+              "place": "Croatia",
+              "spotify": null,
+              "bandcamp": "https://zlotvor.bandcamp.com/album/iii"
+            },
+            {
+              "band": "黑王船",
+              "album": "聖槍 (The Holy Spear) (Demo)",
+              "date": "12/01",
+              "genre": "technical death/black metal",
+              "place": "Taiwan",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "黑王船",
+              "album": "黑聖餐 (Noir Communion) (Demo)",
+              "date": "12/02",
+              "genre": "technical death/black metal",
+              "place": "Taiwan",
+              "spotify": null,
+              "bandcamp": null
+            }
+          ]
+        },
+        {
+          "genre": "GRIND / CRUST",
+          "releases": [
+            {
+              "band": "Anéantix",
+              "album": "Domination d'une terre condamnée",
+              "date": "11/30",
+              "genre": "death metal/crust punk",
+              "place": "Canada",
+              "spotify": null,
+              "bandcamp": "https://aneantix.bandcamp.com/album/domination-dune-terre-condamn-e"
+            },
+            {
+              "band": "Brodkant",
+              "album": "Rejeitando a Metafísica Autoritária",
+              "date": "12/02",
+              "genre": "black metal/crust punk",
+              "place": "Brazil",
+              "spotify": null,
+              "bandcamp": "https://brodkant.bandcamp.com/album/rejeitando-a-metaf-sica-autorit-ria"
+            },
+            {
+              "band": "Gangrene Discharge",
+              "album": "Black Pus Dominates (EP)",
+              "date": "11/30",
+              "genre": "goregrind",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Gangrene Discharge",
+              "album": "Once The Blood Started Flowing (EP)",
+              "date": "11/30",
+              "genre": "goregrind",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Grunk",
+              "album": "Ctrl Alt Blstbt",
+              "date": "12/04",
+              "genre": "grindcore",
+              "place": "UK",
+              "spotify": "https://open.spotify.com/album/2zQDm8NsNDz4iNbFLxBfVR",
+              "bandcamp": "https://getthegrunkout.bandcamp.com/album/ctrl-alt-blstbt"
+            },
+            {
+              "band": "Salt Divination",
+              "album": "Dead Constellations Reflecting in Black Oceans",
+              "date": "12/02",
+              "genre": "blackened grindcore/hardcore",
+              "place": "USA",
+              "spotify": "https://open.spotify.com/album/1pAXWWaqZYGJE6NTfZTmxq",
+              "bandcamp": "https://saltdivination.bandcamp.com/album/dead-constellations-reflecting-in-black-oceans"
+            },
+            {
+              "band": "Trappist",
+              "album": "Gutter Monks",
+              "date": "12/04",
+              "genre": "crust / grindcore",
+              "place": "Unknown",
+              "spotify": "https://open.spotify.com/album/1nq41KiteJK2ZBrrNMAbEd",
+              "bandcamp": "https://tankcrimes.bandcamp.com/album/gutter-monks-imperial-edition"
+            }
+          ]
+        },
+        {
+          "genre": "SLUDGE / DOOM",
+          "releases": [
+            {
+              "band": "Arsen",
+              "album": "Weight of the Silent Machine",
+              "date": "12/01",
+              "genre": "sludge/doom metal",
+              "place": "Germany",
+              "spotify": null,
+              "bandcamp": "https://arsen666.bandcamp.com/album/weight-of-the-silent-machine"
+            },
+            {
+              "band": "Heretic Equinox",
+              "album": "Meditation in Ruin (Demo)",
+              "date": "11/30",
+              "genre": "doom/sludge metal",
+              "place": "Finland",
+              "spotify": null,
+              "bandcamp": "https://hereticequinox.bandcamp.com/album/meditation-in-ruin"
+            },
+            {
+              "band": "Niili",
+              "album": "Elizabeth's Obsession with Blood (EP)",
+              "date": "12/01",
+              "genre": "sludge/doom metal",
+              "place": "Brazil",
+              "spotify": null,
+              "bandcamp": "https://podreirarecords.bandcamp.com/album/elizabeths-obsession-with-blood-ep-2026"
+            },
+            {
+              "band": "Ritual Abuse",
+              "album": "Ritual Abuse (EP)",
+              "date": "11/30",
+              "genre": "sludge/doom metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": "https://ritualabuse1.bandcamp.com/album/ritual-abuse"
+            },
+            {
+              "band": "Suicidal Black Mass",
+              "album": "Suicidal Black Mass",
+              "date": "12/02",
+              "genre": "doom/black/sludge metal",
+              "place": "UK",
+              "spotify": "https://open.spotify.com/album/5mCzWsdYW025kXWOnRn65x",
+              "bandcamp": "https://sbm-dsbm.bandcamp.com/album/suicidal-black-mass"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "2026-11-27",
       "title": "Week of Nov 21–27, 2026",
       "kind": "friday",

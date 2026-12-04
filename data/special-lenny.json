@@ -1,4 +1,88 @@
 {
+  "2026-12-04": {
+    "releases": [
+      {
+        "band": "Acromancer",
+        "album": "Aberrations",
+        "date": "12/03",
+        "genre": "stoner doom",
+        "country": "USA",
+        "spotify": "https://open.spotify.com/album/4uuaihUVfhlleiaXXrbjNI",
+        "youtube": null,
+        "bandcamp": "https://acromancer.bandcamp.com/album/aberrations"
+      },
+      {
+        "band": "Auralayer",
+        "album": "Into the Aura Lair",
+        "date": "12/04",
+        "genre": "stoner metal/rock",
+        "country": "USA",
+        "spotify": "https://open.spotify.com/album/2FljTlOAA4ncai1BRccCeH",
+        "youtube": null,
+        "bandcamp": "https://auralayer.bandcamp.com/album/into-the-aura-lair"
+      },
+      {
+        "band": "Grave Wizzard",
+        "album": "Casting Spells",
+        "date": "11/29",
+        "genre": "stoner/sludge doom",
+        "country": "Ukraine",
+        "spotify": "https://open.spotify.com/album/3rn8IRW3m1fvi2eTGfNC2p",
+        "youtube": null,
+        "bandcamp": "https://gravewizzard.bandcamp.com/album/casting-spells"
+      },
+      {
+        "band": "King Buffalo",
+        "album": "Doomsayer",
+        "date": "12/04",
+        "genre": "stoner rock / sludge",
+        "country": "USA",
+        "spotify": "https://open.spotify.com/album/0o6Ix3R15tORNkR0DBabc9",
+        "youtube": null,
+        "bandcamp": "https://kingbuffalo.bandcamp.com/album/doomsayer"
+      },
+      {
+        "band": "Raped by Satan",
+        "album": "Volume High (EP)",
+        "date": "12/02",
+        "genre": "stoner doom",
+        "country": "Belarus",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": null
+      },
+      {
+        "band": "Selfish Armadillo",
+        "album": "Greatest Hits Vol. 2",
+        "date": "12/04",
+        "genre": "stoner doom/rock",
+        "country": "Italy",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": "https://selfisharmadillo.bandcamp.com/album/greatest-hits-vol-2"
+      },
+      {
+        "band": "Sidewinder",
+        "album": "Dominion",
+        "date": "12/04",
+        "genre": "stoner doom",
+        "country": "New Zealand",
+        "spotify": "https://open.spotify.com/album/0gM0rH46M7Rcbx1pVZWihw",
+        "youtube": null,
+        "bandcamp": "https://sidewindernz.bandcamp.com/album/dominion-album"
+      },
+      {
+        "band": "Wildweed",
+        "album": "MMXXVI (split)",
+        "date": "12/03",
+        "genre": "stoner doom / sludge (split)",
+        "country": "Russia",
+        "spotify": "https://open.spotify.com/album/3YDzsvM23qBcVM8C87Kqc0",
+        "youtube": null,
+        "bandcamp": "https://wildweed.bandcamp.com/album/mmxxvi"
+      }
+    ]
+  },
   "2026-11-27": {
     "releases": [
       {
