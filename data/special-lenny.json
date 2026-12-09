@@ -103,7 +103,7 @@
         "country": "Germany",
         "spotify": null,
         "youtube": null,
-        "bandcamp": null
+        "bandcamp": "https://bronkosdelight.bandcamp.com/album/bronkos-delight"
       },
       {
         "band": "Burnt Witch",
@@ -123,7 +123,7 @@
         "country": "Canada",
         "spotify": "https://open.spotify.com/album/68AuP1NUobmu72TAyGGNQw",
         "youtube": null,
-        "bandcamp": null
+        "bandcamp": "https://denimachine.bandcamp.com/album/perfect-illusion"
       },
       {
         "band": "Floaters",
@@ -132,7 +132,7 @@
         "genre": "doom/sludge/stoner metal",
         "country": "Japan",
         "spotify": null,
-        "youtube": null,
+        "youtube": "https://www.youtube.com/watch?v=bDYraZ1k_hQ",
         "bandcamp": null
       },
       {
@@ -143,7 +143,7 @@
         "country": "France",
         "spotify": null,
         "youtube": null,
-        "bandcamp": null
+        "bandcamp": "https://mazoutband.bandcamp.com/album/larva-migrans"
       },
       {
         "band": "Mother Morgana",
@@ -153,7 +153,7 @@
         "country": "Austria",
         "spotify": "https://open.spotify.com/album/3K7xKQwxaYWUD0b2V3daNz",
         "youtube": null,
-        "bandcamp": null
+        "bandcamp": "https://mothermorgana.bandcamp.com/album/reflections-of-a-sunken-mind"
       },
       {
         "band": "Motorik Road Trip",
@@ -163,7 +163,7 @@
         "country": "UK",
         "spotify": "https://open.spotify.com/album/0AhtRCffo1rA3cTUP21NDP",
         "youtube": null,
-        "bandcamp": null
+        "bandcamp": "https://motorikroadtrip.bandcamp.com/album/perceptions-from-a-dark-earth"
       },
       {
         "band": "Oceanlord",
@@ -172,8 +172,8 @@
         "genre": "psychedelic stoner/doom metal",
         "country": "Australia",
         "spotify": "https://open.spotify.com/album/1nZcTuMSoJh42SN8PjlUqU",
-        "youtube": null,
-        "bandcamp": null
+        "youtube": "https://www.youtube.com/watch?v=EyASQDs8Q9s",
+        "bandcamp": "https://oceanlord.bandcamp.com/album/eternal-tragedy"
       },
       {
         "band": "Rattus Rattus",
@@ -181,7 +181,7 @@
         "date": "11/21",
         "genre": "stoner/doom metal/grunge",
         "country": "Germany",
-        "spotify": null,
+        "spotify": "https://open.spotify.com/album/6pdPJ4WLRlLD0umSwr53vb",
         "youtube": null,
         "bandcamp": "https://rattusrattus666.bandcamp.com/album/sonic-limbo"
       },
@@ -191,9 +191,9 @@
         "date": "11/23",
         "genre": "doom/stoner metal/rock",
         "country": "Mexico",
-        "spotify": null,
+        "spotify": "https://open.spotify.com/album/5CAfPqkBefAv8u0dNNsVw9",
         "youtube": null,
-        "bandcamp": null
+        "bandcamp": "https://santasativa.bandcamp.com/album/comuni-n-cann-bica"
       },
       {
         "band": "Skull Mother",
@@ -233,7 +233,7 @@
         "country": "USA",
         "spotify": "https://open.spotify.com/album/5rNEfJceD8S6BPtXHZ3D6b",
         "youtube": null,
-        "bandcamp": null
+        "bandcamp": "https://wolfsystem1.bandcamp.com/album/eat-the-coward"
       },
       {
         "band": "XOG",
@@ -243,7 +243,7 @@
         "country": "USA",
         "spotify": null,
         "youtube": null,
-        "bandcamp": null
+        "bandcamp": "https://xogmusic.bandcamp.com/album/dirty-swamp-witches"
       }
     ]
   },

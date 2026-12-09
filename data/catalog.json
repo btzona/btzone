@@ -18,7 +18,7 @@
               "genre": "black metal",
               "place": "UK",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://galvornrecords.bandcamp.com/album/ainshval"
             },
             {
               "band": "Alyssa Blak",
@@ -26,7 +26,7 @@
               "date": "12/04",
               "genre": "depressive black metal",
               "place": "Australia",
-              "spotify": null,
+              "spotify": "https://open.spotify.com/album/2e4wr9n2qOjjqvKHHoa69A",
               "bandcamp": "https://svucozixean.bandcamp.com/album/fly-2"
             },
             {
@@ -108,7 +108,7 @@
               "genre": "black/death/war metal",
               "place": "UK",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://blasphemousdegradation.bandcamp.com/album/sulphuric-alchemy-mmxxvi"
             },
             {
               "band": "Bleed like Rain",
@@ -117,7 +117,8 @@
               "genre": "depressive black metal",
               "place": "Japan",
               "spotify": "https://open.spotify.com/album/2JtmUUmJZJeYmiv5032DD6",
-              "bandcamp": "https://bleedlikerain.bandcamp.com/album/alone-until-dawn-2"
+              "bandcamp": "https://bleedlikerain.bandcamp.com/album/alone-until-dawn-2",
+              "youtube": "https://www.youtube.com/watch?v=UmVU05nmCvg"
             },
             {
               "band": "Blodig Sverd",
@@ -126,7 +127,7 @@
               "genre": "black metal",
               "place": "Unknown",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://dheadshaker.bandcamp.com/album/vinterens-klarsyn-ep"
             },
             {
               "band": "Blodig Sverd",
@@ -135,7 +136,7 @@
               "genre": "black metal",
               "place": "Unknown",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://dheadshaker.bandcamp.com/album/frozen-in-eternity"
             },
             {
               "band": "Blood Manifestation",
@@ -207,7 +208,7 @@
               "genre": "atmospheric black metal",
               "place": "Australia",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://deciduousforest.bandcamp.com/album/hymns-of-time-2"
             },
             {
               "band": "Devilgoat",
@@ -242,7 +243,7 @@
               "date": "11/30",
               "genre": "black metal",
               "place": "USA",
-              "spotify": null,
+              "spotify": "https://open.spotify.com/album/7uNGtHy8gr0nMOvYGIwtyg",
               "bandcamp": "https://dracruel.bandcamp.com/album/vamplifier"
             },
             {
@@ -269,7 +270,7 @@
               "date": "11/30",
               "genre": "post-black metal",
               "place": "Ireland",
-              "spotify": null,
+              "spotify": "https://open.spotify.com/album/0IFQ25ElLvUa0gui9Eiqr9",
               "bandcamp": "https://eribo.bandcamp.com/album/2-soft-apocalypse"
             },
             {
@@ -279,7 +280,8 @@
               "genre": "black metal/dungeon synth",
               "place": "France",
               "spotify": null,
-              "bandcamp": "https://espoirfr.bandcamp.com/album/lune-croissante"
+              "bandcamp": "https://espoirfr.bandcamp.com/album/lune-croissante",
+              "youtube": "https://www.youtube.com/watch?v=e-GkrXzKEsk"
             },
             {
               "band": "Ethir Anduin",
@@ -324,7 +326,8 @@
               "genre": "epic/atmospheric black metal",
               "place": "Iceland",
               "spotify": "https://open.spotify.com/album/4Jn2ba8yQzdY2zRgFY8Szv",
-              "bandcamp": "https://fjallsbur.bandcamp.com/album/dr-silhamur"
+              "bandcamp": "https://fjallsbur.bandcamp.com/album/dr-silhamur",
+              "youtube": "https://www.youtube.com/watch?v=Tnzd_Qi7IXQ"
             },
             {
               "band": "Fomhar",
@@ -378,7 +381,8 @@
               "genre": "black/death/war metal",
               "place": "Finland",
               "spotify": null,
-              "bandcamp": "https://hellspawnwarmonger.bandcamp.com/album/the-black-luciferian"
+              "bandcamp": "https://hellspawnwarmonger.bandcamp.com/album/the-black-luciferian",
+              "youtube": "https://www.youtube.com/watch?v=v30usb-Ke_o"
             },
             {
               "band": "Insómnia Pálida",
@@ -477,7 +481,8 @@
               "genre": "depressive black metal",
               "place": "Chile",
               "spotify": null,
-              "bandcamp": "https://lifeoverr.bandcamp.com/album/please-forgive-me-2"
+              "bandcamp": "https://lifeoverr.bandcamp.com/album/please-forgive-me-2",
+              "youtube": "https://www.youtube.com/watch?v=JhhsfUJLOus"
             },
             {
               "band": "Lucidez",
@@ -522,7 +527,8 @@
               "genre": "black metal",
               "place": "Georgia",
               "spotify": null,
-              "bandcamp": "https://mortastra.bandcamp.com/album/intoxicated-by-emptiness"
+              "bandcamp": "https://mortastra.bandcamp.com/album/intoxicated-by-emptiness",
+              "youtube": "https://www.youtube.com/watch?v=1LxP83wLcy0"
             },
             {
               "band": "Myrkureymd",
@@ -540,7 +546,7 @@
               "genre": "black metal",
               "place": "France",
               "spotify": "https://open.spotify.com/album/4bfcysETXraE4yzTzOjxNx",
-              "bandcamp": null
+              "bandcamp": "https://mystiicalorder.bandcamp.com/album/beyond-the-eternal"
             },
             {
               "band": "Necronautical",
@@ -710,7 +716,7 @@
               "date": "12/01",
               "genre": "black metal",
               "place": "USA",
-              "spotify": null,
+              "spotify": "https://open.spotify.com/album/6BJf1gQ31GZ5JdzoR1QFSh",
               "bandcamp": null
             },
             {
@@ -800,7 +806,7 @@
               "date": "12/04",
               "genre": "black metal",
               "place": "USA",
-              "spotify": null,
+              "spotify": "https://open.spotify.com/album/6ZvloV2G3YbWVeOXwBf1pU",
               "bandcamp": "https://transylvanianrecordings.bandcamp.com/album/sempervirens-arboreal-memories"
             },
             {
@@ -810,7 +816,7 @@
               "genre": "black metal",
               "place": "Italy",
               "spotify": "https://open.spotify.com/album/5notlIRiFR8DoulxkLRGqo",
-              "bandcamp": null
+              "bandcamp": "https://esercitodellachiesadorata.bandcamp.com/album/of-swans-and-children"
             },
             {
               "band": "Septum Piercing",
@@ -836,7 +842,7 @@
               "date": "12/03",
               "genre": "symphonic black metal",
               "place": "Finland",
-              "spotify": null,
+              "spotify": "https://open.spotify.com/album/72sFQBiKo8TXvc7GYF1TBE",
               "bandcamp": "https://silentmillenia.bandcamp.com/album/nightmare-enthroned"
             },
             {
@@ -855,7 +861,8 @@
               "genre": "black/doom metal",
               "place": "Belarus",
               "spotify": "https://open.spotify.com/album/6qiDIKQRmeCRZSoZHHMdbO",
-              "bandcamp": "https://slavazima.bandcamp.com/album/smiarotny"
+              "bandcamp": "https://slavazima.bandcamp.com/album/smiarotny",
+              "youtube": "https://www.youtube.com/watch?v=8xNUohT4guk"
             },
             {
               "band": "Storm King",
@@ -909,7 +916,7 @@
               "genre": "black metal",
               "place": "Brazil",
               "spotify": "https://open.spotify.com/album/2JOsU1TZgy8H2yAKKnSu3Y",
-              "bandcamp": null
+              "bandcamp": "https://thornywoods.bandcamp.com/album/dendro-dreams"
             },
             {
               "band": "Tillhygge",
@@ -936,7 +943,7 @@
               "genre": "black metal",
               "place": "USA",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://trollcraft.bandcamp.com/album/trollcraft"
             },
             {
               "band": "Velkorath",
@@ -954,7 +961,8 @@
               "genre": "melodic/progressive black metal",
               "place": "Italy",
               "spotify": "https://open.spotify.com/album/0oLUiopWtd0I3XbwPPwPFQ",
-              "bandcamp": "https://voidchantbm.bandcamp.com/album/threnody-of-stars"
+              "bandcamp": "https://voidchantbm.bandcamp.com/album/threnody-of-stars",
+              "youtube": "https://www.youtube.com/watch?v=RrXxnVNdu14"
             },
             {
               "band": "Välde",
@@ -963,7 +971,8 @@
               "genre": "black metal",
               "place": "Sweden",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://vaelde.bandcamp.com/album/demo-2026-2",
+              "youtube": "https://www.youtube.com/watch?v=69oLLXRNpE8"
             },
             {
               "band": "Wald",
@@ -990,7 +999,7 @@
               "genre": "raw black metal",
               "place": "Brazil",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://aclockworkappleproduction.bandcamp.com/album/entre-as-ru-nas-among-the-ruins"
             },
             {
               "band": "Звёздный Храм",
@@ -1025,7 +1034,7 @@
               "date": "12/05",
               "genre": "black metal",
               "place": "Russia",
-              "spotify": null,
+              "spotify": "https://open.spotify.com/album/7aNQFxELAFXMbRN6h4fMHm",
               "bandcamp": "https://akromusto.bandcamp.com/album/get-out-knives-ep"
             },
             {
@@ -1124,8 +1133,9 @@
               "date": "12/05",
               "genre": "black metal",
               "place": "Romania",
-              "spotify": null,
-              "bandcamp": "https://kaltgraum.bandcamp.com/album/izvoare-de-singe"
+              "spotify": "https://open.spotify.com/album/48gerkXVPJwu6aBmY0vl0B",
+              "bandcamp": "https://kaltgraum.bandcamp.com/album/izvoare-de-singe",
+              "youtube": "https://www.youtube.com/watch?v=Xw6llaCI0LU"
             },
             {
               "band": "Krov Satani",
@@ -1179,7 +1189,7 @@
               "genre": "black/post-metal",
               "place": "Sweden",
               "spotify": "https://open.spotify.com/album/53qIY4UtMzhMtxFqHL8AQK",
-              "bandcamp": null
+              "bandcamp": "https://wijra.bandcamp.com/album/avskildheten"
             },
             {
               "band": "Wizard's Altar",
@@ -1188,7 +1198,8 @@
               "genre": "black metal",
               "place": "USA",
               "spotify": null,
-              "bandcamp": "https://wizardsaltar.bandcamp.com/album/lake-of-fire"
+              "bandcamp": "https://wizardsaltar.bandcamp.com/album/lake-of-fire",
+              "youtube": "https://www.youtube.com/watch?v=LbEEP3NrKcA"
             }
           ]
         },
@@ -1238,7 +1249,8 @@
               "genre": "melodic death/black metal",
               "place": "Finland",
               "spotify": "https://open.spotify.com/album/6K7qC3RH2Dxj5qeIxcrZs0",
-              "bandcamp": null
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=kwtX0Pl25Nk"
             },
             {
               "band": "Armorgory",
@@ -1265,7 +1277,7 @@
               "genre": "death metal",
               "place": "Spain",
               "spotify": "https://open.spotify.com/album/1Pj9D4Nilc8JpyUdzSGamA",
-              "bandcamp": null
+              "bandcamp": "https://xtreemmusic.bandcamp.com/album/eminence-in-putrescence-2026-redux"
             },
             {
               "band": "Casket Sealed Shut",
@@ -1283,7 +1295,7 @@
               "genre": "death metal",
               "place": "USA",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://cemeteryrot.bandcamp.com/album/decomposing-bodies-upon-the-altar-of-sacrifice"
             },
             {
               "band": "Cry of the Nile",
@@ -1346,7 +1358,8 @@
               "genre": "death metal",
               "place": "USA",
               "spotify": "https://open.spotify.com/album/3I8WWvW6Phk9WApyHsAsNA",
-              "bandcamp": "https://goutedcorpse.bandcamp.com/album/grave-failure"
+              "bandcamp": "https://goutedcorpse.bandcamp.com/album/grave-failure",
+              "youtube": "https://www.youtube.com/watch?v=9x7XNL4pBl0"
             },
             {
               "band": "Haxprocess",
@@ -1391,7 +1404,8 @@
               "genre": "death/black metal",
               "place": "UK",
               "spotify": null,
-              "bandcamp": "https://maskedeadrecords.bandcamp.com/album/eschatology-of-abduction"
+              "bandcamp": "https://maskedeadrecords.bandcamp.com/album/eschatology-of-abduction",
+              "youtube": "https://www.youtube.com/watch?v=fQ2Uwb_03h4"
             },
             {
               "band": "Ingrowing",
@@ -1400,7 +1414,7 @@
               "genre": "death metal/grindcore",
               "place": "Czechia",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://obsceneproductions.bandcamp.com/album/disbalance"
             },
             {
               "band": "Ishtar Terra",
@@ -1508,7 +1522,8 @@
               "genre": "death metal",
               "place": "Brazil",
               "spotify": null,
-              "bandcamp": "https://nightmareslaughter.bandcamp.com/album/v-v-l-g-a-t-a-e"
+              "bandcamp": "https://nightmareslaughter.bandcamp.com/album/v-v-l-g-a-t-a-e",
+              "youtube": "https://www.youtube.com/watch?v=AMAXGqTyEuw"
             },
             {
               "band": "Permafrost",
@@ -1589,7 +1604,7 @@
               "genre": "brutal death metal/grindcore",
               "place": "USA",
               "spotify": "https://open.spotify.com/album/3nhDMbTpZ908LUzjw3CYcT",
-              "bandcamp": null
+              "bandcamp": "https://stagnantcesspool.bandcamp.com/album/eye-for-an-eye"
             },
             {
               "band": "State:Chaos",
@@ -1607,7 +1622,7 @@
               "genre": "death metal",
               "place": "Chile",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://sulphuricdeath.bandcamp.com/album/demo-mmxxvi"
             },
             {
               "band": "Suppuration",
@@ -1616,7 +1631,7 @@
               "genre": "brutal death metal",
               "place": "Colombia",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://mutilatedrecords.bandcamp.com/album/bloodthirsty-and-putrid-rituals"
             },
             {
               "band": "Sztori",
@@ -1625,7 +1640,8 @@
               "genre": "atmospheric death metal",
               "place": "Malaysia",
               "spotify": null,
-              "bandcamp": "https://sztori.bandcamp.com/album/pandemonium"
+              "bandcamp": "https://sztori.bandcamp.com/album/pandemonium",
+              "youtube": "https://www.youtube.com/watch?v=BrIs_9TxbuM"
             },
             {
               "band": "The Vomiting Dinosaurs",
@@ -1669,7 +1685,7 @@
               "date": "12/01",
               "genre": "brutal death metal",
               "place": "Ukraine",
-              "spotify": null,
+              "spotify": "https://open.spotify.com/album/22kHzUXMUvMGS5pUgEX3dz",
               "bandcamp": "https://morehate.bandcamp.com/album/marasmic-triumph"
             },
             {
@@ -1688,7 +1704,7 @@
               "genre": "death metal",
               "place": "Romania",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://vorus.bandcamp.com/album/of-visions-conjured-lp-2026"
             },
             {
               "band": "Vér",
@@ -1706,7 +1722,7 @@
               "genre": "death/thrash metal",
               "place": "France",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://watem.bandcamp.com/album/mutilate-his-brain"
             },
             {
               "band": "Zlotvor",
@@ -1768,7 +1784,7 @@
               "date": "12/04",
               "genre": "avant-garde death metal",
               "place": "USA",
-              "spotify": null,
+              "spotify": "https://open.spotify.com/album/0mkvGQ5OS8doQk44xmuJoe",
               "bandcamp": "https://phanes1.bandcamp.com/album/involution-demo-2026"
             },
             {
@@ -1914,7 +1930,8 @@
               "genre": "doom/black/sludge metal",
               "place": "UK",
               "spotify": "https://open.spotify.com/album/5mCzWsdYW025kXWOnRn65x",
-              "bandcamp": "https://sbm-dsbm.bandcamp.com/album/suicidal-black-mass"
+              "bandcamp": "https://sbm-dsbm.bandcamp.com/album/suicidal-black-mass",
+              "youtube": "https://www.youtube.com/watch?v=ThoK_QvvLIA"
             },
             {
               "band": "Burning Wizard",
@@ -1932,7 +1949,8 @@
               "genre": "death/sludge metal",
               "place": "Australia",
               "spotify": null,
-              "bandcamp": "https://cullcutter.bandcamp.com/album/hermit"
+              "bandcamp": "https://cullcutter.bandcamp.com/album/hermit",
+              "youtube": "https://www.youtube.com/watch?v=EK0FlkKhFKI"
             },
             {
               "band": "Dos Brujos",
@@ -1983,7 +2001,7 @@
               "genre": "black metal/ambient",
               "place": "USA",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://abandonalllight.bandcamp.com/album/abandon-all-light-2"
             },
             {
               "band": "Aldaçı",
@@ -1991,8 +2009,9 @@
               "date": "11/21",
               "genre": "black metal",
               "place": "Turkey",
-              "spotify": null,
-              "bandcamp": null
+              "spotify": "https://open.spotify.com/album/33UrQolSzwytdDbbbmqrKe",
+              "bandcamp": "https://aldaci.bandcamp.com/album/karg",
+              "youtube": "https://www.youtube.com/watch?v=v9emeKljxuU"
             },
             {
               "band": "Amarteya",
@@ -2001,7 +2020,7 @@
               "genre": "raw black metal",
               "place": "Philippines",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://amarteya.bandcamp.com/album/incandescence-of-seething-antiquity"
             },
             {
               "band": "Angst",
@@ -2010,7 +2029,7 @@
               "genre": "industrial/blackened doom metal/electronic",
               "place": "Netherlands",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://themonstergateexperiments.bandcamp.com/album/maw-ov-hell"
             },
             {
               "band": "Aodon",
@@ -2019,7 +2038,7 @@
               "genre": "atmospheric black metal",
               "place": "France",
               "spotify": "https://open.spotify.com/album/5wAyUtHPinTCPoV4rw8Vk0",
-              "bandcamp": null
+              "bandcamp": "https://aodon-label.bandcamp.com/album/khamsin"
             },
             {
               "band": "Apostasy",
@@ -2037,7 +2056,7 @@
               "genre": "black metal",
               "place": "International",
               "spotify": "https://open.spotify.com/album/5LCRCz01egtTeiV7ATnqi9",
-              "bandcamp": null
+              "bandcamp": "https://primitivearchive.bandcamp.com/album/astral-lore-ii"
             },
             {
               "band": "Battle of Eylau",
@@ -2046,7 +2065,7 @@
               "genre": "raw black metal",
               "place": "Belgium",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://battleofeylau.bandcamp.com/album/arcole"
             },
             {
               "band": "Benighted in Sodom",
@@ -2064,7 +2083,7 @@
               "genre": "black metal",
               "place": "USA",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://bethlil.bandcamp.com/album/black-crypts-of-necrostrigoii-ep"
             },
             {
               "band": "Black Birch",
@@ -2073,7 +2092,7 @@
               "genre": "atmospheric black metal",
               "place": "Sweden",
               "spotify": "https://open.spotify.com/album/001fnUNDhsaiX0DC8CMyOk",
-              "bandcamp": null
+              "bandcamp": "https://blackbirch.bandcamp.com/album/grief-2"
             },
             {
               "band": "Blasphemaniac",
@@ -2081,7 +2100,7 @@
               "date": "11/25",
               "genre": "black/thrash metal",
               "place": "Brazil",
-              "spotify": null,
+              "spotify": "https://open.spotify.com/album/26ZIyGFJWJf2v9Wf5Fvuo3",
               "bandcamp": "https://adirondackblackmass.bandcamp.com/album/ataque-diab-lico-a-sacralidade-brasileira"
             },
             {
@@ -2091,7 +2110,8 @@
               "genre": "post-black metal",
               "place": "Germany",
               "spotify": "https://open.spotify.com/album/5Ymz8BrcRxYC0uS9ZB9Mha",
-              "bandcamp": null
+              "bandcamp": "https://blessermusic.bandcamp.com/album/verdant-ashes",
+              "youtube": "https://www.youtube.com/watch?v=rcaPEAAeS2I"
             },
             {
               "band": "Bolgar",
@@ -2099,7 +2119,7 @@
               "date": "11/23",
               "genre": "black metal",
               "place": "Bulgaria",
-              "spotify": null,
+              "spotify": "https://open.spotify.com/album/4EjSrvtNM1Utu8J9o6eIsJ",
               "bandcamp": null
             },
             {
@@ -2118,7 +2138,7 @@
               "genre": "avant-garde black metal",
               "place": "Poland",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://callo.bandcamp.com/album/zanim-minie-ciemno"
             },
             {
               "band": "Calvary",
@@ -2136,7 +2156,7 @@
               "genre": "black/thrash metal",
               "place": "Spain",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://cortezainhumana.bandcamp.com/album/criatura-il-xica"
             },
             {
               "band": "Däahl",
@@ -2172,7 +2192,7 @@
               "genre": "black/doom metal",
               "place": "Portugal",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://deepagony.bandcamp.com/album/and-metal-for-all"
             },
             {
               "band": "Deikapitation",
@@ -2189,7 +2209,7 @@
               "date": "11/25",
               "genre": "black metal",
               "place": "USA",
-              "spotify": null,
+              "spotify": "https://open.spotify.com/album/4BdaG8qJ9eWz9YXMtQK3ok",
               "bandcamp": null
             },
             {
@@ -2199,7 +2219,7 @@
               "genre": "black metal",
               "place": "Netherlands",
               "spotify": "https://open.spotify.com/album/0fYIOLTlppcVOny7oPuvV0",
-              "bandcamp": null
+              "bandcamp": "https://despiritualized.bandcamp.com/album/compassion"
             },
             {
               "band": "Devastator",
@@ -2208,7 +2228,8 @@
               "genre": "black/thrash metal",
               "place": "UK",
               "spotify": "https://open.spotify.com/album/0GO6CvedFULbqzzOPxtFPs",
-              "bandcamp": null
+              "bandcamp": "https://devastatorband.bandcamp.com/album/goathammer",
+              "youtube": "https://www.youtube.com/watch?v=bLa2CsLyaVI"
             },
             {
               "band": "Disembody",
@@ -2217,7 +2238,7 @@
               "genre": "black/thrash metal",
               "place": "Finland",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://disembodyband.bandcamp.com/album/samhain-rehearsal"
             },
             {
               "band": "Dragonthorn",
@@ -2226,7 +2247,8 @@
               "genre": "atmospheric/symphonic black metal",
               "place": "Finland",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://dragonthorn1.bandcamp.com/album/mysteries-of-the-north",
+              "youtube": "https://www.youtube.com/watch?v=9a1zdI_GVjw"
             },
             {
               "band": "Echoes",
@@ -2235,7 +2257,7 @@
               "genre": "atmospheric/post-black metal",
               "place": "Indonesia",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://echoescrust.bandcamp.com/album/a-quiet-unrest-2"
             },
             {
               "band": "Eeuwig",
@@ -2244,7 +2266,8 @@
               "genre": "black/doom/death metal",
               "place": "Netherlands",
               "spotify": "https://open.spotify.com/album/6ga7fsKEgeGgVKHWobiipX",
-              "bandcamp": null
+              "bandcamp": "https://eeuwig.bandcamp.com/album/older-than-fire-and-prayer",
+              "youtube": "https://www.youtube.com/watch?v=V2ONSpOVS0E"
             },
             {
               "band": "Einsamkeit",
@@ -2253,7 +2276,7 @@
               "genre": "black metal/ambient",
               "place": "Costa Rica",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://einsamkeitcr.bandcamp.com/album/the-memory-of-the-land"
             },
             {
               "band": "Eradicated Desecration",
@@ -2262,7 +2285,8 @@
               "genre": "black metal",
               "place": "India",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://eradicateddesecration.bandcamp.com/album/winterbane-ashes-of-existence",
+              "youtube": "https://www.youtube.com/watch?v=aWwJqlMZkXQ"
             },
             {
               "band": "Fir Bolg",
@@ -2271,7 +2295,7 @@
               "genre": "black metal",
               "place": "France",
               "spotify": "https://open.spotify.com/album/1BDmtPiI8Zt5HQadvFekU5",
-              "bandcamp": null
+              "bandcamp": "https://schwarzdornproduction.bandcamp.com/album/triskelion"
             },
             {
               "band": "Flagg",
@@ -2280,7 +2304,7 @@
               "genre": "black metal",
               "place": "Finland",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://flaggofficial.bandcamp.com/album/death-sermon"
             },
             {
               "band": "Från",
@@ -2289,7 +2313,7 @@
               "genre": "depressive black metal",
               "place": "Italy",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://frandsbm.bandcamp.com/album/held"
             },
             {
               "band": "Gnosis Abaddon",
@@ -2306,8 +2330,9 @@
               "date": "11/26",
               "genre": "atmospheric black metal/ambient",
               "place": "Hungary",
-              "spotify": null,
-              "bandcamp": null
+              "spotify": "https://open.spotify.com/album/1TEr6LiQId3OWD4l75iAcv",
+              "bandcamp": "https://gormoth1219.bandcamp.com/album/d-rvir-g",
+              "youtube": "https://www.youtube.com/watch?v=mttI_C34Trw"
             },
             {
               "band": "Hasturizm",
@@ -2324,8 +2349,8 @@
               "date": "11/21",
               "genre": "depressive black metal",
               "place": "Chile",
-              "spotify": null,
-              "bandcamp": null
+              "spotify": "https://open.spotify.com/album/2tiBhxmjwu3fWN2IKLNN0S",
+              "bandcamp": "https://heartbreakdsbm.bandcamp.com/album/our-farewell"
             },
             {
               "band": "Heathen Heretic",
@@ -2333,7 +2358,7 @@
               "date": "11/21",
               "genre": "melodic black/death metal",
               "place": "Switzerland",
-              "spotify": null,
+              "spotify": "https://open.spotify.com/album/0DKMiZgffHPLQuWbBbOoWo",
               "bandcamp": "https://heathenheretic.bandcamp.com/album/swallowed-by-the-night"
             },
             {
@@ -2343,7 +2368,7 @@
               "genre": "atmospheric black metal",
               "place": "Austria",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://avhedone.bandcamp.com/album/t-a-m-d-t-lamina-glacialis"
             },
             {
               "band": "Helvthre",
@@ -2352,7 +2377,7 @@
               "genre": "raw black metal",
               "place": "Canada",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://helvthre.bandcamp.com/album/the-first-hatred"
             },
             {
               "band": "Het Einde der Tijden",
@@ -2361,7 +2386,7 @@
               "genre": "experimental black metal/techno",
               "place": "Netherlands",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://themonstergateexperiments.bandcamp.com/album/massagraf"
             },
             {
               "band": "Hetman",
@@ -2370,7 +2395,8 @@
               "genre": "pagan/black metal",
               "place": "Ukraine",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=awEQOOVqTOQ"
             },
             {
               "band": "Hierophant",
@@ -2388,7 +2414,7 @@
               "genre": "raw black metal",
               "place": "Finland",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://ikuinentotuus.bandcamp.com/album/demo-ii"
             },
             {
               "band": "Ildganger",
@@ -2397,7 +2423,7 @@
               "genre": "raw black metal",
               "place": "Denmark",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://ildganger.bandcamp.com/album/hringaz"
             },
             {
               "band": "Kalt Vindur",
@@ -2406,7 +2432,8 @@
               "genre": "progressive black/doom metal",
               "place": "Poland",
               "spotify": "https://open.spotify.com/album/0UTF49GIwkKDEn21VOmI62",
-              "bandcamp": "https://kaltvindur.bandcamp.com/album/the-void-of-time"
+              "bandcamp": "https://kaltvindur.bandcamp.com/album/the-void-of-time",
+              "youtube": "https://www.youtube.com/watch?v=aTwAGxe8eOc"
             },
             {
               "band": "Koagulerade",
@@ -2415,7 +2442,8 @@
               "genre": "raw/depressive black metal",
               "place": "Chile",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://koagulerade.bandcamp.com/album/narbentage",
+              "youtube": "https://www.youtube.com/watch?v=Caa9nmt52zY"
             },
             {
               "band": "Lava Invocator",
@@ -2423,8 +2451,9 @@
               "date": "11/27",
               "genre": "black metal",
               "place": "Ukraine",
-              "spotify": null,
-              "bandcamp": null
+              "spotify": "https://open.spotify.com/album/4U9l5XLqdcPIYyCvgsNDip",
+              "bandcamp": "https://lavainvocator.bandcamp.com/album/oblivion",
+              "youtube": "https://www.youtube.com/watch?v=lDhUHI5gK_I"
             },
             {
               "band": "Les Journaux d'un Lypémane",
@@ -2433,7 +2462,7 @@
               "genre": "depressive/post-black metal",
               "place": "France",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://lesjournauxdunlypmane.bandcamp.com/album/et-pour-les-si-cles-des-si-cles"
             },
             {
               "band": "Leviathan",
@@ -2442,7 +2471,7 @@
               "genre": "black metal/dark ambient",
               "place": "USA",
               "spotify": "https://open.spotify.com/album/6VzgZvdcOWpJIuxBf4X5L3",
-              "bandcamp": null
+              "bandcamp": "https://trvlvthn.bandcamp.com/album/die-to-this"
             },
             {
               "band": "Maldoror",
@@ -2451,7 +2480,7 @@
               "genre": "raw black metal",
               "place": "France",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://vulturesbloodrecords.bandcamp.com/album/chantacruel"
             },
             {
               "band": "Malignus",
@@ -2460,7 +2489,7 @@
               "genre": "black metal",
               "place": "Ecuador",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://malignus1.bandcamp.com/album/the-path-of-the-reckoning"
             },
             {
               "band": "Manes",
@@ -2469,7 +2498,7 @@
               "genre": "avant-garde black metal/electronic",
               "place": "Norway",
               "spotify": "https://open.spotify.com/album/35Xl9H81AEIGS1PH8E0oBu",
-              "bandcamp": null
+              "bandcamp": "https://avantgardemusic.bandcamp.com/album/to-burn-is-to-shine"
             },
             {
               "band": "Marquis de Sade",
@@ -2478,7 +2507,7 @@
               "genre": "black metal",
               "place": "USA",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://marquisdesade.bandcamp.com/album/tainted-sanctuaries"
             },
             {
               "band": "Mauf",
@@ -2487,7 +2516,7 @@
               "genre": "black metal/punk",
               "place": "Spain",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://mauf.bandcamp.com/album/ambahut-2"
             },
             {
               "band": "Meat Parade",
@@ -2496,7 +2525,7 @@
               "genre": "black metal, hardcore/punk",
               "place": "UK",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://meatparade.bandcamp.com/album/fnord"
             },
             {
               "band": "Mészárlás",
@@ -2532,7 +2561,7 @@
               "genre": "black metal",
               "place": "Puerto Rico",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://perpetualist.bandcamp.com/album/perpetualist-as-chaos"
             },
             {
               "band": "Nemlethe",
@@ -2550,7 +2579,7 @@
               "genre": "black/death metal",
               "place": "UK",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://nierty.bandcamp.com/album/the-scouring"
             },
             {
               "band": "Nordic Hate",
@@ -2559,7 +2588,7 @@
               "genre": "black/speed metal",
               "place": "Poland",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://nordichate.bandcamp.com/album/cios-zemsty"
             },
             {
               "band": "Nyrak",
@@ -2586,7 +2615,7 @@
               "genre": "raw black metal/dungeon synth",
               "place": "USA",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://occultmountain.bandcamp.com/album/through-fields-of-blood-and-snow"
             },
             {
               "band": "Odious Devotion",
@@ -2613,7 +2642,7 @@
               "genre": "atmospheric/depressive black metal",
               "place": "Netherlands",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://themonstergateexperiments.bandcamp.com/album/bijwerkingen"
             },
             {
               "band": "Onvrede",
@@ -2622,7 +2651,7 @@
               "genre": "atmospheric/depressive black metal",
               "place": "Netherlands",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://themonstergateexperiments.bandcamp.com/album/funeral-machine"
             },
             {
               "band": "Onvrede",
@@ -2631,7 +2660,7 @@
               "genre": "atmospheric/depressive black metal",
               "place": "Netherlands",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://themonstergateexperiments.bandcamp.com/album/lijdensweg"
             },
             {
               "band": "Onvrede",
@@ -2640,7 +2669,7 @@
               "genre": "atmospheric/depressive black metal",
               "place": "Netherlands",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://themonstergateexperiments.bandcamp.com/album/wanbeleid"
             },
             {
               "band": "Ordo Karnivorum",
@@ -2657,8 +2686,8 @@
               "date": "11/22",
               "genre": "black metal",
               "place": "Poland",
-              "spotify": null,
-              "bandcamp": null
+              "spotify": "https://open.spotify.com/album/5kaFcg23ezufVgwDXI6Xwl",
+              "bandcamp": "https://primitiaedormientium.bandcamp.com/album/spear-of-destiny"
             },
             {
               "band": "Pulsar",
@@ -2676,7 +2705,8 @@
               "genre": "black/thrash metal",
               "place": "Japan",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://sacrifice666.bandcamp.com/album/demo-26",
+              "youtube": "https://www.youtube.com/watch?v=IBaErh06nR0"
             },
             {
               "band": "Satanic Holocaust Winds",
@@ -2685,7 +2715,7 @@
               "genre": "raw black metal",
               "place": "Canada",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://morbidemporium.bandcamp.com/album/in-that-moment-i-found-the-hidden-key-3"
             },
             {
               "band": "Shrine of Eligos",
@@ -2712,7 +2742,8 @@
               "genre": "black metal",
               "place": "Canada",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=7IsZ8FMxZRs"
             },
             {
               "band": "Slugg",
@@ -2721,7 +2752,7 @@
               "genre": "black metal",
               "place": "Russia",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://msproductions.bandcamp.com/album/darkness-hustle-day"
             },
             {
               "band": "Sorrm",
@@ -2739,7 +2770,8 @@
               "genre": "raw black metal",
               "place": "USA",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://submersed1.bandcamp.com/album/shapeless-void-of-the-deep",
+              "youtube": "https://www.youtube.com/watch?v=n2CruDUmW7c"
             },
             {
               "band": "Sum Lights",
@@ -2747,8 +2779,8 @@
               "date": "11/22",
               "genre": "black/death metal",
               "place": "Germany",
-              "spotify": null,
-              "bandcamp": null
+              "spotify": "https://open.spotify.com/album/0jzr3YenOeZLdwdX0oRaX6",
+              "bandcamp": "https://sumlights.bandcamp.com/album/obverting-polarity"
             },
             {
               "band": "Suzerain",
@@ -2766,7 +2798,7 @@
               "genre": "black metal",
               "place": "Denmark",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://svaekling666.bandcamp.com/album/det-som-trives-i-m-rket"
             },
             {
               "band": "Sythe",
@@ -2774,8 +2806,8 @@
               "date": "11/25",
               "genre": "progressive black/death metal",
               "place": "USA",
-              "spotify": null,
-              "bandcamp": null
+              "spotify": "https://open.spotify.com/album/3PjFo7dURl3yRUe2xlUZuO",
+              "bandcamp": "https://sytheband.bandcamp.com/album/leechbirth"
             },
             {
               "band": "Tentateur",
@@ -2783,8 +2815,8 @@
               "date": "11/21",
               "genre": "black metal/shoegaze",
               "place": "Russia",
-              "spotify": null,
-              "bandcamp": null
+              "spotify": "https://open.spotify.com/album/24wBP9HX1Fp6o9h0JAhG2h",
+              "bandcamp": "https://tentateur.bandcamp.com/album/mirrors-reflections"
             },
             {
               "band": "The Aeons Torn",
@@ -2793,7 +2825,7 @@
               "genre": "atmospheric black/doom metal",
               "place": "Germany",
               "spotify": "https://open.spotify.com/album/4CLekgKUPnfooL4Xht0B5A",
-              "bandcamp": null
+              "bandcamp": "https://thecrawlingchaosrecords.bandcamp.com/album/void-artefakkts"
             },
             {
               "band": "Tired of Life",
@@ -2802,7 +2834,7 @@
               "genre": "depressive black metal",
               "place": "UK",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://tiredoflifedsbm.bandcamp.com/album/demo-2026"
             },
             {
               "band": "Totenschlag",
@@ -2810,8 +2842,8 @@
               "date": "11/23",
               "genre": "black/death metal",
               "place": "USA",
-              "spotify": null,
-              "bandcamp": null
+              "spotify": "https://open.spotify.com/album/0DAOrOt4fMu0oc1vhXMnkc",
+              "bandcamp": "https://totenschlag.bandcamp.com/album/the-last-law-of-war"
             },
             {
               "band": "Triumphal Vengeance",
@@ -2819,8 +2851,8 @@
               "date": "11/26",
               "genre": "black metal",
               "place": "Chile",
-              "spotify": null,
-              "bandcamp": null
+              "spotify": "https://open.spotify.com/album/6WQWSjUsOayEhVEX1hnHTK",
+              "bandcamp": "https://triumphalvengeance.bandcamp.com/album/phosphoressence-triad"
             },
             {
               "band": "Trollmoon",
@@ -2828,8 +2860,8 @@
               "date": "11/25",
               "genre": "atmospheric black metal",
               "place": "USA",
-              "spotify": null,
-              "bandcamp": null
+              "spotify": "https://open.spotify.com/album/3Mh0RNCHl7qLW6bkJB6peN",
+              "bandcamp": "https://hellhymnrecords.bandcamp.com/album/drinking-the-dripping-ichor-of-the-trollmoons-dooming-dusk"
             },
             {
               "band": "Ukuelig",
@@ -2855,8 +2887,8 @@
               "date": "11/24",
               "genre": "melodic black/death metal",
               "place": "Sweden",
-              "spotify": null,
-              "bandcamp": null
+              "spotify": "https://open.spotify.com/album/5y81nJ60MqKOuA0tWNOvgz",
+              "bandcamp": "https://vananidr.bandcamp.com/album/of-pagan-blood"
             },
             {
               "band": "Vile Remains",
@@ -2865,7 +2897,7 @@
               "genre": "black metal",
               "place": "USA",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://vileremains.bandcamp.com/album/skywards-our-eternal-gaze"
             },
             {
               "band": "Vinterstillet",
@@ -2874,7 +2906,7 @@
               "genre": "atmospheric black metal",
               "place": "Hungary",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://vinterstillet.bandcamp.com/album/monoton-t-l-2"
             },
             {
               "band": "Viscerialis",
@@ -2892,7 +2924,7 @@
               "genre": "black metal",
               "place": "Serbia",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://volfdrag.bandcamp.com/album/all-seen-all-said"
             },
             {
               "band": "Volfdrag",
@@ -2901,7 +2933,7 @@
               "genre": "black metal",
               "place": "Serbia",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://volfdrag.bandcamp.com/album/imitation-of-truth"
             },
             {
               "band": "Withered Land",
@@ -2910,7 +2942,8 @@
               "genre": "epic symphonic black metal",
               "place": "Belarus",
               "spotify": "https://open.spotify.com/album/30gpW8qHSHwvFjbWImK8cd",
-              "bandcamp": null
+              "bandcamp": "https://witheredland.bandcamp.com/album/piesni-vietru",
+              "youtube": "https://www.youtube.com/watch?v=A6L2BfeynIw"
             },
             {
               "band": "Пламень Мрака",
@@ -2928,7 +2961,7 @@
               "genre": "black metal/hardcore",
               "place": "Italy",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://odiosordo.bandcamp.com/album/effimera"
             }
           ]
         },
@@ -2942,7 +2975,7 @@
               "genre": "melodic death/thrash metal",
               "place": "USA",
               "spotify": "https://open.spotify.com/album/6irOovjDHzEq4z9Aoanlkw",
-              "bandcamp": null
+              "bandcamp": "https://altersoul1.bandcamp.com/album/origins"
             },
             {
               "band": "Amputator",
@@ -2951,7 +2984,7 @@
               "genre": "death/thrash metal",
               "place": "Germany",
               "spotify": "https://open.spotify.com/album/0z9kAKS5Il4HuvH1vfq4be",
-              "bandcamp": null
+              "bandcamp": "https://amputatorthrash.bandcamp.com/album/artillery"
             },
             {
               "band": "Blasphemous Command",
@@ -2960,7 +2993,8 @@
               "genre": "death/black metal",
               "place": "Argentina",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=I8wgLLWrUZA"
             },
             {
               "band": "Bleed in Peace",
@@ -2968,8 +3002,8 @@
               "date": "11/21",
               "genre": "groove/death metal",
               "place": "USA",
-              "spotify": null,
-              "bandcamp": null
+              "spotify": "https://open.spotify.com/album/28j6cpXOigKA62b2ibMkpE",
+              "bandcamp": "https://bleedinpeace.bandcamp.com/album/controlled-implosion"
             },
             {
               "band": "Breeding Chaos",
@@ -2977,8 +3011,8 @@
               "date": "11/27",
               "genre": "melodic death metal",
               "place": "France",
-              "spotify": null,
-              "bandcamp": null
+              "spotify": "https://open.spotify.com/album/64jDJqxiLuiPfIIsUr9HrN",
+              "bandcamp": "https://breedingchaos.bandcamp.com/album/dimensional-demise"
             },
             {
               "band": "Bubblegum Religion",
@@ -2986,7 +3020,7 @@
               "date": "11/23",
               "genre": "death/groove metal",
               "place": "USA",
-              "spotify": null,
+              "spotify": "https://open.spotify.com/album/79vdzADjQUR8Mq2XvCUXQR",
               "bandcamp": null
             },
             {
@@ -2996,7 +3030,7 @@
               "genre": "death metal",
               "place": "Russia",
               "spotify": "https://open.spotify.com/album/6ohywQpB1j4P5Eb3HisUxI",
-              "bandcamp": null
+              "bandcamp": "https://cadavercarnivore.bandcamp.com/album/darkest-effigy-of-anathemic-desires"
             },
             {
               "band": "Carnal Savagery",
@@ -3005,7 +3039,7 @@
               "genre": "death metal",
               "place": "Sweden",
               "spotify": "https://open.spotify.com/album/35d6Gkq17HVVY6DGrdZZTC",
-              "bandcamp": null
+              "bandcamp": "https://carnalsavagery.bandcamp.com/album/sickening-acts-of-barbarity"
             },
             {
               "band": "Caustic Cadaver",
@@ -3022,8 +3056,8 @@
               "date": "11/23",
               "genre": "slam/brutal death metal",
               "place": "USA",
-              "spotify": null,
-              "bandcamp": null
+              "spotify": "https://open.spotify.com/album/0fgPz8ED42HBpoQSl7aygz",
+              "bandcamp": "https://chemicalology.bandcamp.com/album/vaporous-reptilian-transmutation"
             },
             {
               "band": "Colonialist",
@@ -3032,7 +3066,7 @@
               "genre": "death/doom metal",
               "place": "Canada",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://colonialist.bandcamp.com/album/physical-removal"
             },
             {
               "band": "Contrarian",
@@ -3059,7 +3093,7 @@
               "genre": "death metal",
               "place": "France",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://nihilisticholocaustrecs.bandcamp.com/album/cryptic-grave-awake-in-a-grave"
             },
             {
               "band": "Death & Legacy",
@@ -3077,7 +3111,7 @@
               "genre": "brutal death metal",
               "place": "Australia",
               "spotify": "https://open.spotify.com/album/5kDNxzCkR6XgHoiEggMQOv",
-              "bandcamp": null
+              "bandcamp": "https://deliquesceau.bandcamp.com/album/dis-harmony"
             },
             {
               "band": "Energumen",
@@ -3086,7 +3120,7 @@
               "genre": "black/death metal",
               "place": "Switzerland",
               "spotify": "https://open.spotify.com/album/2I55luCcFGF0jNJ4QRp393",
-              "bandcamp": null
+              "bandcamp": "https://osmoseproductions.bandcamp.com/album/dissolution-impulse"
             },
             {
               "band": "Enflesh",
@@ -3103,7 +3137,7 @@
               "date": "11/23",
               "genre": "slam/brutal death metal",
               "place": "Russia",
-              "spotify": null,
+              "spotify": "https://open.spotify.com/album/3oUvPHRCaZp3yujTQ7oMnd",
               "bandcamp": "https://inheritedsufferingrecords.bandcamp.com/album/fluids-of-torments-thanatomorphose"
             },
             {
@@ -3113,7 +3147,7 @@
               "genre": "doom/death metal",
               "place": "Unknown",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://bannedbands.bandcamp.com/album/reaching-for-the-darkness"
             },
             {
               "band": "Foul Body Autopsy",
@@ -3122,7 +3156,7 @@
               "genre": "death/melodic death metal",
               "place": "UK",
               "spotify": "https://open.spotify.com/album/6MN8bSOg5eYEaqQzp0a8XR",
-              "bandcamp": null
+              "bandcamp": "https://foulbodyautopsyofficial.bandcamp.com/album/between-the-worlds-we-made"
             },
             {
               "band": "Homunculus",
@@ -3131,7 +3165,7 @@
               "genre": "experimental black/death metal",
               "place": "USA",
               "spotify": "https://open.spotify.com/album/5gwYoVg0Zd86Xk0b0gekgq",
-              "bandcamp": null
+              "bandcamp": "https://homunculus666.bandcamp.com/album/cathedral-of-nine-mouths"
             },
             {
               "band": "Impetus",
@@ -3140,7 +3174,8 @@
               "genre": "death/thrash/groove metal",
               "place": "Australia",
               "spotify": "https://open.spotify.com/album/1V5eiFhwtGvNiePLbc73Vt",
-              "bandcamp": null
+              "bandcamp": "https://impetus-aus.bandcamp.com/album/to-heave-the-outer-rim",
+              "youtube": "https://www.youtube.com/watch?v=11v8FQ7-fWA"
             },
             {
               "band": "Intrepid",
@@ -3158,7 +3193,7 @@
               "genre": "death metal",
               "place": "Germany",
               "spotify": "https://open.spotify.com/album/4DAt4PI1NccUNcrCr51TIQ",
-              "bandcamp": null
+              "bandcamp": "https://maulerdeath.bandcamp.com/album/matriphagy"
             },
             {
               "band": "Mausolent",
@@ -3167,7 +3202,8 @@
               "genre": "death metal",
               "place": "Costa Rica",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://mausolent.bandcamp.com/album/morbid-incarnation",
+              "youtube": "https://www.youtube.com/watch?v=LABV9BBfV-Y"
             },
             {
               "band": "Mortivorum",
@@ -3176,7 +3212,7 @@
               "genre": "death/thrash metal",
               "place": "Spain",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://mortivorum.bandcamp.com/album/sepulchral-mutilation"
             },
             {
               "band": "Mutated Infection",
@@ -3185,7 +3221,7 @@
               "genre": "blackened death metal",
               "place": "Sweden",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://mutatedinfection.bandcamp.com/album/you"
             },
             {
               "band": "Necrofagore",
@@ -3193,8 +3229,9 @@
               "date": "11/27",
               "genre": "death metal",
               "place": "Peru",
-              "spotify": null,
-              "bandcamp": null
+              "spotify": "https://open.spotify.com/album/30H1iqiKzHTc8ohiw6gkHu",
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=9wbpIVfbMm8"
             },
             {
               "band": "Necromutilator",
@@ -3203,7 +3240,7 @@
               "genre": "black/death/thrash metal",
               "place": "Italy",
               "spotify": "https://open.spotify.com/album/11dT85EKzvr627icjEanPy",
-              "bandcamp": null
+              "bandcamp": "https://osmoseproductions.bandcamp.com/album/the-annihilation-chalice"
             },
             {
               "band": "Necroshade",
@@ -3212,7 +3249,7 @@
               "genre": "death metal",
               "place": "France",
               "spotify": "https://open.spotify.com/album/2f9NhpaFrPwKpWsZpgDiJ7",
-              "bandcamp": null
+              "bandcamp": "https://necroshadedm.bandcamp.com/album/the-last-dawn"
             },
             {
               "band": "Nightmare Slaughter",
@@ -3221,7 +3258,7 @@
               "genre": "death metal",
               "place": "Brazil",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://nightmareslaughter.bandcamp.com/album/summi-pontificis-hedonismus"
             },
             {
               "band": "Ophis",
@@ -3230,7 +3267,7 @@
               "genre": "death/doom metal",
               "place": "Germany",
               "spotify": "https://open.spotify.com/album/2hhs3UoPrL6ewcksw4J37k",
-              "bandcamp": null
+              "bandcamp": "https://ophis.bandcamp.com/album/encased-in-deathlike-layers"
             },
             {
               "band": "Patriarcha",
@@ -3238,8 +3275,9 @@
               "date": "11/22",
               "genre": "melodic death metal",
               "place": "Slovakia",
-              "spotify": null,
-              "bandcamp": "https://patriarcha.bandcamp.com/album/enyo"
+              "spotify": "https://open.spotify.com/album/7AQ4OCzc0Mqce1Xm6Lex3H",
+              "bandcamp": "https://patriarcha.bandcamp.com/album/enyo",
+              "youtube": "https://www.youtube.com/watch?v=59U5wSAyyP0"
             },
             {
               "band": "Pooyan Ahmadi",
@@ -3256,8 +3294,8 @@
               "date": "11/27",
               "genre": "melodic death metal",
               "place": "Germany",
-              "spotify": null,
-              "bandcamp": null
+              "spotify": "https://open.spotify.com/album/0Y3CygPsksxGIdfjK0vNgZ",
+              "bandcamp": "https://ravenpath.bandcamp.com/album/wasted-world"
             },
             {
               "band": "Rhynn",
@@ -3266,7 +3304,7 @@
               "genre": "death/thrash metal",
               "place": "Russia",
               "spotify": "https://open.spotify.com/album/2pMXkYrWp6gqoVnbDb2iAx",
-              "bandcamp": null
+              "bandcamp": "https://avantgardemusic.bandcamp.com/album/king-of-nothing"
             },
             {
               "band": "Sami Anttila",
@@ -3275,7 +3313,7 @@
               "genre": "melodic death/groove metal",
               "place": "Finland",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://samianttila.bandcamp.com/album/skullblade"
             },
             {
               "band": "Sathanas",
@@ -3284,7 +3322,7 @@
               "genre": "blackened death metal",
               "place": "USA",
               "spotify": "https://open.spotify.com/album/6GVFsAm3RXiw4iJ1Kzn6SG",
-              "bandcamp": null
+              "bandcamp": "https://sathanas666.bandcamp.com/album/hand-of-armageddon"
             },
             {
               "band": "Savage",
@@ -3293,7 +3331,8 @@
               "genre": "death metal",
               "place": "Netherlands",
               "spotify": "https://open.spotify.com/album/5UDuS9SWF95OW5ygnGzKCb",
-              "bandcamp": null
+              "bandcamp": "https://savagedeathmetal.bandcamp.com/album/malignant-reveries",
+              "youtube": "https://www.youtube.com/watch?v=av-t-hgWY7E"
             },
             {
               "band": "Sonum",
@@ -3302,7 +3341,7 @@
               "genre": "black/death metal",
               "place": "Italy",
               "spotify": "https://open.spotify.com/album/2bI5md99ILsCDZIU6xFp3r",
-              "bandcamp": null
+              "bandcamp": "https://sonum.bandcamp.com/album/bewitched-by-evil-2026"
             },
             {
               "band": "Tallulah",
@@ -3310,7 +3349,7 @@
               "date": "11/21",
               "genre": "death/thrash metal",
               "place": "France",
-              "spotify": null,
+              "spotify": "https://open.spotify.com/album/4TMsU1Vl06omdA6Kmi6tEm",
               "bandcamp": null
             },
             {
@@ -3319,8 +3358,9 @@
               "date": "11/27",
               "genre": "melodic death metal",
               "place": "Mexico",
-              "spotify": null,
-              "bandcamp": null
+              "spotify": "https://open.spotify.com/album/0vmmL94XBySRGpOnFMZ2Ip",
+              "bandcamp": "https://ulthima.bandcamp.com/album/midnights-call",
+              "youtube": "https://www.youtube.com/watch?v=SSDs-FiY-T0"
             },
             {
               "band": "UnderRot",
@@ -3329,7 +3369,7 @@
               "genre": "brutal death metal",
               "place": "USA",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://officialunderrot.bandcamp.com/album/how-to-slam-for-dumbasses"
             },
             {
               "band": "Velodensity",
@@ -3337,7 +3377,7 @@
               "date": "11/25",
               "genre": "brutal death metal",
               "place": "Vietnam",
-              "spotify": null,
+              "spotify": "https://open.spotify.com/album/0dhUB1GAKfQeIhHBVp50z5",
               "bandcamp": null
             },
             {
@@ -3356,7 +3396,8 @@
               "genre": "death metal",
               "place": "Mexico",
               "spotify": null,
-              "bandcamp": "https://zokguano.bandcamp.com/album/v-stagos-del-abismo"
+              "bandcamp": "https://zokguano.bandcamp.com/album/v-stagos-del-abismo",
+              "youtube": "https://www.youtube.com/watch?v=qSvlt0L-yP8"
             },
             {
               "band": "PeelingFlesh",
@@ -3388,7 +3429,7 @@
               "genre": "death metal/grindcore",
               "place": "USA",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://dead-voices.bandcamp.com/album/bludgeoning-system-demo"
             },
             {
               "band": "Erosion",
@@ -3397,7 +3438,7 @@
               "genre": "blackened crust punk/grindcore/sludge metal",
               "place": "Canada",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://mechanizedapparatusrevolt.bandcamp.com/album/heinous-depredations"
             },
             {
               "band": "Extreme Nightmare Terror",
@@ -3415,7 +3456,7 @@
               "genre": "brutal death metal/grindcore",
               "place": "USA",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://funeralceremony666.bandcamp.com/album/hung-on-the-hook"
             },
             {
               "band": "Funeral Fumes",
@@ -3451,7 +3492,7 @@
               "genre": "death metal/grindcore/powerviolence",
               "place": "Indonesia",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://primalrotgrind.bandcamp.com/album/demo-mmxxvi"
             },
             {
               "band": "Purge of Relics",
@@ -3459,7 +3500,7 @@
               "date": "11/22",
               "genre": "death metal/grindcore",
               "place": "USA",
-              "spotify": null,
+              "spotify": "https://open.spotify.com/album/0GYzqwfKRp5UTXONkQ2Sfk",
               "bandcamp": "https://purgeofrelics.bandcamp.com/album/living-life-under-the-weight-of-impending-death"
             },
             {
@@ -3469,7 +3510,7 @@
               "genre": "grindcore/goregrind",
               "place": "Canada",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://shithomunculus.bandcamp.com/album/shithomunculus-ep"
             },
             {
               "band": "Tottal Tømming",
@@ -3478,7 +3519,7 @@
               "genre": "grindcore",
               "place": "Norway",
               "spotify": "https://open.spotify.com/album/4xlmLsHnQnskKypB1tlvsR",
-              "bandcamp": null
+              "bandcamp": "https://tottaltomming.bandcamp.com/album/mareritt-2"
             },
             {
               "band": "Toxic Monstrosity",
@@ -3496,7 +3537,7 @@
               "genre": "grindcore",
               "place": "France",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://wave-collider.bandcamp.com/album/wave-collider-v-instrumental-album"
             }
           ]
         },
@@ -3510,7 +3551,8 @@
               "genre": "funeral doom metal",
               "place": "Bulgaria",
               "spotify": "https://open.spotify.com/album/0O0U49UdrdHIP42Xh1K8J8",
-              "bandcamp": null
+              "bandcamp": "https://destructionoforion.bandcamp.com/album/dimensions-of-chaos",
+              "youtube": "https://www.youtube.com/watch?v=PL1lYJ_ALlc"
             },
             {
               "band": "Leadhate",
@@ -3537,7 +3579,8 @@
               "genre": "sludge/death metal",
               "place": "UK",
               "spotify": "https://open.spotify.com/album/2vjvuArufYqn91Hqy0vPhD",
-              "bandcamp": null
+              "bandcamp": "https://monovoiduk.bandcamp.com/album/dissolving-the-brain",
+              "youtube": "https://www.youtube.com/watch?v=oOj5RZQ1Xn8"
             },
             {
               "band": "Rise Above Dead",
@@ -3546,7 +3589,7 @@
               "genre": "sludge/post-metal",
               "place": "Italy",
               "spotify": "https://open.spotify.com/album/6Nf5lW4d5Zg3M7uV8PB2BE",
-              "bandcamp": null
+              "bandcamp": "https://riseabovedead.bandcamp.com/album/voidmass"
             },
             {
               "band": "Sarlic Bliss",
@@ -3555,7 +3598,7 @@
               "genre": "blackened doom metal",
               "place": "Germany",
               "spotify": "https://open.spotify.com/album/5COl5GpstllJIsvTMblWm5",
-              "bandcamp": null
+              "bandcamp": "https://sarlicbliss.bandcamp.com/album/melodies-of-a-dying-dawn"
             },
             {
               "band": "Ssslothhh",
@@ -3564,7 +3607,7 @@
               "genre": "atmospheric sludge metal",
               "place": "Indonesia",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://consumedmagazine.bandcamp.com/album/vestige-by-ssslothhh"
             },
             {
               "band": "Void Sinker",
@@ -3573,7 +3616,7 @@
               "genre": "sludge/drone/doom metal",
               "place": "Italy",
               "spotify": null,
-              "bandcamp": null
+              "bandcamp": "https://voidsinker.bandcamp.com/album/float"
             },
             {
               "band": "Ylva",
