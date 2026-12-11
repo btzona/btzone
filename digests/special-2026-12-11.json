@@ -1,0 +1,230 @@
+{
+  "jrod": [
+    {
+      "band": "Imburnal",
+      "album": "Imburnal",
+      "date": "12/08",
+      "genre": "deathcore",
+      "country": "Philippines",
+      "spotify": null,
+      "bandcamp": "https://imburnal.bandcamp.com/album/imburnal",
+      "youtube": null
+    },
+    {
+      "band": "Revanchist",
+      "album": "Hostage of the Unsaid",
+      "date": "12/11",
+      "genre": "death/thrash metal/deathcore",
+      "country": "Germany",
+      "spotify": null,
+      "bandcamp": null,
+      "youtube": null
+    },
+    {
+      "band": "The Mosley Effect",
+      "album": "Wraith",
+      "date": "12/07",
+      "genre": "progressive metal/deathcore/djent",
+      "country": "USA",
+      "spotify": null,
+      "bandcamp": "https://tme216.bandcamp.com/album/wraith",
+      "youtube": null
+    },
+    {
+      "band": "Skin Harvest",
+      "album": "Beneath Human Skin",
+      "date": "12/08",
+      "genre": "brutal deathcore",
+      "country": "Germany",
+      "spotify": null,
+      "bandcamp": "https://skinharvest.bandcamp.com/album/beneath-human-skin",
+      "youtube": null
+    },
+    {
+      "band": "Abomination Putridus",
+      "album": "Last Survivor of the Nostromo",
+      "date": "12/11",
+      "genre": "brutal deathcore",
+      "country": "USA",
+      "spotify": null,
+      "bandcamp": null,
+      "youtube": null
+    },
+    {
+      "band": "Anointing of the Sick",
+      "album": "God Money (EP)",
+      "date": "12/07",
+      "genre": "slam / deathcore",
+      "country": "Philippines",
+      "spotify": null,
+      "bandcamp": "https://anointingofthesick.bandcamp.com/album/god-money",
+      "youtube": null
+    }
+  ],
+  "lenny": [
+    {
+      "band": "John Czernecki",
+      "album": "The Celtic Cross",
+      "date": "12/08",
+      "genre": "doom/stoner metal/rock",
+      "country": "USA",
+      "spotify": null,
+      "bandcamp": "https://atomicola.bandcamp.com/album/the-celtic-cross",
+      "youtube": null
+    },
+    {
+      "band": "Soulers",
+      "album": "Desperation III",
+      "date": "12/09",
+      "genre": "drone/doom/stoner metal",
+      "country": "Canada",
+      "spotify": null,
+      "bandcamp": "https://soulers.bandcamp.com/album/desperation-iii",
+      "youtube": null
+    },
+    {
+      "band": "Lordship",
+      "album": "The Killing Fields",
+      "date": "12/10",
+      "genre": "stoner/sludge/doom metal",
+      "country": "USA",
+      "spotify": null,
+      "bandcamp": "https://lordshipofficial.bandcamp.com/album/the-killing-fields",
+      "youtube": null
+    },
+    {
+      "band": "Book of Wyrms",
+      "album": "Megacelestial",
+      "date": "12/11",
+      "genre": "psychedelic stoner/doom metal",
+      "country": "USA",
+      "spotify": "https://open.spotify.com/album/4OlyRd87bUhVBX5LoWS3W5",
+      "bandcamp": "https://bookofwyrms.bandcamp.com/album/megacelestial",
+      "youtube": null
+    },
+    {
+      "band": "Bright Curse",
+      "album": "Fatum",
+      "date": "12/11",
+      "genre": "psychedelic doom/stoner metal",
+      "country": "UK",
+      "spotify": null,
+      "bandcamp": "https://ripplemusic.bandcamp.com/album/fatum",
+      "youtube": null
+    },
+    {
+      "band": "Sergeant Thunderhoof",
+      "album": "Hot Hits, Heavy Hooves",
+      "date": "12/11",
+      "genre": "psychedelic stoner/doom metal",
+      "country": "UK",
+      "spotify": "https://open.spotify.com/album/3kWX3ttqWXMT4fEHCtfMW5",
+      "bandcamp": "https://sergeantthunderhoof.bandcamp.com/album/hot-hits-heavy-hooves",
+      "youtube": null
+    },
+    {
+      "band": "Rising Fuzz",
+      "album": "Fuzz and Her Embrace",
+      "date": "12/11",
+      "genre": "doom/stoner metal/rock",
+      "country": "Singapore",
+      "spotify": null,
+      "bandcamp": "https://risingfuzz.bandcamp.com/album/fuzz-and-her-embrace",
+      "youtube": null
+    },
+    {
+      "band": "Lady Lizard / A Broken Design",
+      "album": "Turned to Stone: Chapter 11 (split)",
+      "date": "12/11",
+      "genre": "doom / sludge / stoner metal",
+      "country": "Malta",
+      "spotify": "https://open.spotify.com/album/4VJl48lvMhOuXZxlXYuoBA",
+      "bandcamp": "https://ladylizard.bandcamp.com/album/lady-lizard",
+      "youtube": null
+    },
+    {
+      "band": "Llanto Brujo",
+      "album": "Ritual de la muerte y el vacío",
+      "date": "12/09",
+      "genre": "stoner/groove metal",
+      "country": "Mexico",
+      "spotify": null,
+      "bandcamp": "https://llantobrujo.bandcamp.com/album/ritual-de-la-muerte-y-el-vac-o",
+      "youtube": null
+    },
+    {
+      "band": "Deville",
+      "album": "Deville",
+      "date": "12/11",
+      "genre": "stoner rock/metal",
+      "country": "Sweden",
+      "spotify": "https://open.spotify.com/album/7zngKBUJH4FD0FRn1W7s7j",
+      "bandcamp": "https://sixteentimes.bandcamp.com/album/deville-2",
+      "youtube": null
+    }
+  ],
+  "deutschrap": [
+    {
+      "band": "102 Boyz",
+      "album": "Baggersee (EP)",
+      "date": "12/10",
+      "genre": "Deutschrap / Street rap",
+      "country": "Germany",
+      "spotify": "https://open.spotify.com/album/4vYuO5XHWsbw1thBMENWXb",
+      "youtube": null,
+      "bandcamp": null
+    },
+    {
+      "band": "Bonez MC & RAF Camora",
+      "album": "Palmen aus Plastik 10",
+      "date": "12/07",
+      "genre": "Deutschrap / Trap",
+      "country": "Germany",
+      "spotify": "https://open.spotify.com/album/7xrlTzov5hHcNG5czqyU3j",
+      "youtube": null,
+      "bandcamp": null
+    },
+    {
+      "band": "YLGX",
+      "album": "WUTGELEITET",
+      "date": "12/10",
+      "genre": "Deutschrap",
+      "country": "Germany",
+      "spotify": "https://open.spotify.com/album/3ManVqUwMrG1VJLGdMXKUJ",
+      "youtube": null,
+      "bandcamp": null
+    },
+    {
+      "band": "DeeVoe, Pusher, Oska030 & Kaki",
+      "album": "NON STOP",
+      "date": "12/11",
+      "genre": "Deutschrap",
+      "country": "Germany",
+      "spotify": "https://open.spotify.com/album/42SamURGfaW3ZVfJjfXTsY",
+      "youtube": null,
+      "bandcamp": null
+    },
+    {
+      "band": "Nizi19 & Lucio101",
+      "album": "1019 Vol. 2",
+      "date": "12/10",
+      "genre": "Deutschrap / Drill",
+      "country": "Germany",
+      "spotify": "https://open.spotify.com/album/28uPezA1UAlqjKLnfZxQo1",
+      "youtube": null,
+      "bandcamp": null
+    }
+  ],
+  "sahiphop": [
+    {
+      "band": "KindlyNxsh",
+      "album": "STFU!",
+      "date": "12/11",
+      "genre": "Johannesburg trap",
+      "country": "South Africa",
+      "spotify": "https://open.spotify.com/album/4TGy3GDqAae56An4dAwQYW",
+      "youtube": null,
+      "bandcamp": null
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 {
   "title": "Baroque AF",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-11",
   "window": {
     "from": "2026-06-01",
-    "to": "2026-12-04"
+    "to": "2026-12-11"
   },
   "composers": [
     {
@@ -72,6 +72,21 @@
       "pinned": true,
       "wiki": "https://en.wikipedia.org/wiki/Francesco_Geminiani",
       "releases": [
+        {
+          "artist": "Berliner Barock Solisten",
+          "album": "Cremona 3 - Violin Concertos - Tartini; Concerti Grossi",
+          "date": "2026-12-04",
+          "form": "Geminiani concerti grossi with Tartini concertos",
+          "country": "Germany",
+          "label": "Haenssler Classic",
+          "spotify": null,
+          "bandcamp": null,
+          "youtube": null,
+          "composers": [
+            "Geminiani",
+            "Tartini"
+          ]
+        },
         {
           "artist": "Gregor Quendel",
           "album": "Violin Sonata by Francesco Geminiani - Arranged for Piano",
@@ -427,6 +442,24 @@
       "pinned": false,
       "releases": [
         {
+          "artist": "Guillaume Villeneuve, Luc Beauséjour",
+          "album": "Ange et folie",
+          "date": "2026-12-04",
+          "form": "Biber Passacaglia, Corelli La Folia and other violin sonatas",
+          "country": "Canada",
+          "label": "ATMA Classique",
+          "spotify": "https://open.spotify.com/album/6X2jQglAWJ58LE8pg4GdoS",
+          "bandcamp": null,
+          "youtube": null,
+          "composers": [
+            "Biber",
+            "Corelli",
+            "Rameau",
+            "Eccles",
+            "Mondonville"
+          ]
+        },
+        {
           "artist": "Apeiron Baroque",
           "album": "Apeiron Baroque",
           "date": "2026-09-27",
@@ -552,20 +585,6 @@
         "Purcell",
         "Motta",
         "Cousser"
-      ]
-    },
-    {
-      "artist": "Philipp Tutzer",
-      "album": "Telemann: 12 Fantasias for solo bassoon",
-      "date": "2026-06-10",
-      "form": "Telemann flute fantasias on bassoon",
-      "country": "Italy",
-      "label": "Daiki Sound",
-      "spotify": null,
-      "bandcamp": null,
-      "youtube": null,
-      "composers": [
-        "Telemann"
       ]
     }
   ]

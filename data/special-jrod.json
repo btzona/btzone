@@ -1,4 +1,68 @@
 {
+  "2026-12-11": {
+    "releases": [
+      {
+        "band": "Abomination Putridus",
+        "album": "Last Survivor of the Nostromo",
+        "date": "12/11",
+        "genre": "brutal deathcore",
+        "country": "USA",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": null
+      },
+      {
+        "band": "Anointing of the Sick",
+        "album": "God Money (EP)",
+        "date": "12/07",
+        "genre": "slam / deathcore",
+        "country": "Philippines",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": "https://anointingofthesick.bandcamp.com/album/god-money"
+      },
+      {
+        "band": "Imburnal",
+        "album": "Imburnal",
+        "date": "12/08",
+        "genre": "deathcore",
+        "country": "Philippines",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": "https://imburnal.bandcamp.com/album/imburnal"
+      },
+      {
+        "band": "Revanchist",
+        "album": "Hostage of the Unsaid",
+        "date": "12/11",
+        "genre": "death/thrash metal/deathcore",
+        "country": "Germany",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": null
+      },
+      {
+        "band": "Skin Harvest",
+        "album": "Beneath Human Skin",
+        "date": "12/08",
+        "genre": "brutal deathcore",
+        "country": "Germany",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": "https://skinharvest.bandcamp.com/album/beneath-human-skin"
+      },
+      {
+        "band": "The Mosley Effect",
+        "album": "Wraith",
+        "date": "12/07",
+        "genre": "progressive metal/deathcore/djent",
+        "country": "USA",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": "https://tme216.bandcamp.com/album/wraith"
+      }
+    ]
+  },
   "2026-12-04": {
     "releases": [
       {
