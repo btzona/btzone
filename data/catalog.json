@@ -5,8 +5,8 @@
       "title": "Week of Dec 6–11, 2026",
       "kind": "friday",
       "sort": "2026-12-11",
-      "blurb": "140 releases · black metal, crust / grind, death metal, sludge / doom",
-      "sources": "Heavy Blog Is Heavy (Release Roundup 12/11), Heavy Music HQ release calendar, Metal Archives (releases, genres and countries), Bandcamp, Spotify.",
+      "blurb": "143 releases · black metal, crust / grind, death metal, sludge / doom",
+      "sources": "Heavy Blog Is Heavy (Release Roundup 12/11), Heavy Music HQ release calendar, Metal Archives (releases, genres and countries), Bandcamp, Spotify. Heavy Blog Is Heavy release roundup, Heavy Music HQ calendar, Metal Archives, label pages.",
       "sections": [
         {
           "genre": "BLACK METAL",
@@ -667,6 +667,24 @@
               "place": "Unknown",
               "spotify": null,
               "bandcamp": "https://xaocband.bandcamp.com/album/glory-to-the-nation"
+            },
+            {
+              "band": "Druadan Forest",
+              "album": "North",
+              "date": "12/11",
+              "genre": "atmospheric black metal/dungeon synth",
+              "place": "Finland",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Umbra Conscientia",
+              "album": "The Shine of Thagirion",
+              "date": "12/09",
+              "genre": "black metal",
+              "place": "Costa Rica",
+              "spotify": null,
+              "bandcamp": null
             }
           ]
         },
@@ -1145,6 +1163,16 @@
               "place": "Romania",
               "spotify": "https://open.spotify.com/album/0DXGbP7RXSVPewaVbYlSPH",
               "bandcamp": "https://zarathos.bandcamp.com/album/alignment-of-chaos"
+            },
+            {
+              "band": "Dissect The Masses",
+              "album": "A Vile Disfigurement",
+              "date": "12/11",
+              "genre": "blackened technical death metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": "https://dissectthemasses-label.bandcamp.com/album/a-vile-disfigurement",
+              "youtube": "https://www.youtube.com/watch?v=ZPaxvITLcTk"
             }
           ]
         },

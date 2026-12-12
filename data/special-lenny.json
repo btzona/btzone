@@ -2,6 +2,16 @@
   "2026-12-11": {
     "releases": [
       {
+        "band": "Black Solstice",
+        "album": "VV",
+        "date": "12/11",
+        "genre": "stoner/doom rock",
+        "country": "Unknown",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": "https://blacksolstice.bandcamp.com/album/vv"
+      },
+      {
         "band": "Book of Wyrms",
         "album": "Megacelestial",
         "date": "12/11",
@@ -32,6 +42,16 @@
         "bandcamp": "https://sixteentimes.bandcamp.com/album/deville-2"
       },
       {
+        "band": "Gozer",
+        "album": "Twilight Fortress",
+        "date": "12/11",
+        "genre": "heavy rock/stoner rock",
+        "country": "USA",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": null
+      },
+      {
         "band": "John Czernecki",
         "album": "The Celtic Cross",
         "date": "12/08",
@@ -40,6 +60,16 @@
         "spotify": null,
         "youtube": null,
         "bandcamp": "https://atomicola.bandcamp.com/album/the-celtic-cross"
+      },
+      {
+        "band": "King Keebler",
+        "album": "Order of the Keebler Temple (EP)",
+        "date": "12/11",
+        "genre": "stoner/sludge prog",
+        "country": "Unknown",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": "https://kingkeebler.bandcamp.com/album/order-of-the-keebler-temple"
       },
       {
         "band": "Lady Lizard / A Broken Design",
