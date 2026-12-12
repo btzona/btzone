@@ -1,0 +1,34 @@
+{
+  "lenny": [
+    {
+      "band": "Black Solstice",
+      "album": "VV",
+      "date": "12/11",
+      "genre": "stoner/doom rock",
+      "country": null,
+      "spotify": null,
+      "youtube": null,
+      "bandcamp": "https://blacksolstice.bandcamp.com/album/vv"
+    },
+    {
+      "band": "Gozer",
+      "album": "Twilight Fortress",
+      "date": "12/11",
+      "genre": "heavy rock/stoner rock",
+      "country": "USA",
+      "spotify": null,
+      "youtube": null,
+      "bandcamp": null
+    },
+    {
+      "band": "King Keebler",
+      "album": "Order of the Keebler Temple (EP)",
+      "date": "12/11",
+      "genre": "stoner/sludge prog",
+      "country": null,
+      "spotify": null,
+      "youtube": null,
+      "bandcamp": "https://kingkeebler.bandcamp.com/album/order-of-the-keebler-temple"
+    }
+  ]
+}
