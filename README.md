@@ -2,7 +2,9 @@
 
 A public, week-over-week archive of Bryan Timmins's extreme metal release digests: black metal, death metal, grind, crust, sludge, and doom. Each week is a static page. Album titles link out when that week's note had a link.
 
-**Public site:** https://btzona.github.io/btzone/
+**Public site:** https://extrememetalreport.com/
+
+`www.extrememetalreport.com` redirects to that apex. A root [`CNAME`](CNAME) file contains `extrememetalreport.com` and nothing else. GitHub Pages reads it from the deployed site and serves the apex. The www hostname is not a second file: once its DNS record points at GitHub Pages, Pages redirects it to the apex. Page and asset links are relative, so the same files also open under `https://btzona.github.io/btzone/` while DNS is switching over.
 
 The index lists weeks newest first. Under the title, genre labels filter the page (Black, Death, Grind · Crust, Sludge · Doom, Experimental). On a week page it shows that style and scrolls to the first matching `>> GENRE <<` section. On the index it keeps the weeks that include the genre and lists those releases across weeks. A week page groups releases under `>> GENRE <<` headings. Each line reads:
 
@@ -23,13 +25,13 @@ A Saturday catch-up is not its own card or page. A band and album already on tha
 
 ## Pages
 
-The site is plain HTML, CSS, and one small script. GitHub Pages does not need a build. `index.html` is at the repository root, with week pages in `weeks/`. `.nojekyll` is committed so Pages serves the files as they are.
+The site is plain HTML, CSS, and one small script. GitHub Pages does not need a build. `index.html` is at the repository root, with week pages in `weeks/`. `.nojekyll` is committed so Pages serves the files as they are. `CNAME` is committed beside them so the custom domain is part of the published root.
 
 Publish from the `main` branch, folder `/` (root):
 
 **Settings → Pages → Build and deployment → Source → Deploy from a branch → `main` → `/ (root)` → Save.**
 
-The same files can be published by GitHub Actions. [`.github/workflows/pages.yml`](.github/workflows/pages.yml) copies the committed HTML to Pages and calls `configure-pages` with `enablement: true`. Creating the Pages site the first time needs a token with `pages: write` and `administration: write`. The default `GITHUB_TOKEN` can deploy after the site exists; it cannot create it. If the workflow fails on that permission, use the branch setting above once, or set the source to GitHub Actions and re-run the workflow.
+The same files can be published by GitHub Actions. [`.github/workflows/pages.yml`](.github/workflows/pages.yml) copies the committed HTML, `.nojekyll`, and `CNAME` into the Pages artifact and calls `configure-pages` with `enablement: true`. The workflow checks that the artifact's `CNAME` is exactly `extrememetalreport.com`. A deploy that omitted that file would drop the custom domain on the next publish. Creating the Pages site the first time needs a token with `pages: write` and `administration: write`. The default `GITHUB_TOKEN` can deploy after the site exists; it cannot create it. If the workflow fails on that permission, use the branch setting above once, or set the source to GitHub Actions and re-run the workflow.
 
 ## Add a week
 

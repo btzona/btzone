@@ -1,5 +1,8 @@
 # Publish the already-built HTML. There is no site generator in this job.
 # Every root-level HTML page and the weeks/ pages are committed on main.
+# The root CNAME file (extrememetalreport.com) is copied into the artifact.
+# GitHub Pages reads that file on deploy and serves the apex domain.
+# www.extrememetalreport.com redirects to the apex once its DNS points here.
 #
 # Creating a Pages site the first time needs a token with pages:write and
 # administration:write. The default GITHUB_TOKEN can deploy after Pages exists,
@@ -41,8 +44,10 @@ jobs:
         run: |
           rm -rf _site
           mkdir -p _site
-          cp *.html favicon.svg .nojekyll _site/
+          cp *.html favicon.svg .nojekyll CNAME _site/
           cp -a css js img weeks _site/
+          test -s _site/CNAME
+          grep -qx 'extrememetalreport.com' _site/CNAME
 
       - name: Configure GitHub Pages
         id: pages
@@ -103,4 +108,4 @@ jobs:
           echo "GitHub refused to create the Pages site with this token."
           echo "Turn it on once: Settings → Pages → Deploy from a branch → main → / (root)."
           echo "Or set the source to GitHub Actions and re-run this workflow."
-          echo "The HTML is already on main. The public URL will be https://btzona.github.io/btzone/"
+          echo "The HTML is already on main. The public URL is https://extrememetalreport.com/"
