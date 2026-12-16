@@ -1,8 +1,10 @@
 /**
  * Side lists for J-Rod Core, Lenny's Stoner Corner, Deutschrap, and Mzansi Drill & Trap,
- * plus the Jamaica Top 40 chart and the Baroque AF page. Stored apart from data/catalog.json.
+ * plus the Jamaica Top 40 chart, the Baroque AF page, and the Buddy Rich page.
+ * Stored apart from data/catalog.json.
  * The week lists are one object per week slug. The chart is one current snapshot.
  * Baroque AF is one rolling six-month file, not a week list.
+ * Buddy Rich is one site page. It is not a week list and is not part of the weekly digest.
  */
 
 import { readFileSync, writeFileSync } from "node:fs";
@@ -80,6 +82,15 @@ export const BAROQUE = {
   title: "Baroque AF",
   tagline: "New Baroque recordings, filed by composer, plus the odd stuff.",
   description: "New Baroque recordings, filed by composer, plus the odd stuff.",
+};
+
+export const BUDDY_RICH = {
+  id: "buddyrich",
+  file: "special-buddy-rich.json",
+  page: "buddy-rich.html",
+  title: "Buddy Rich",
+  tagline: "Drummer and big-band leader, 1917–1987.",
+  description: "Buddy Rich, drummer and big-band leader.",
 };
 
 const BAROQUE_INTRO =
@@ -916,6 +927,156 @@ ${attributions(`<a href="index.html">All weeks</a>`)}`;
   });
 }
 
+function readBuddyRich() {
+  try {
+    const data = JSON.parse(readFileSync(listPath(BUDDY_RICH), "utf8"));
+    if (!data || typeof data !== "object" || Array.isArray(data)) {
+      throw new Error(`${BUDDY_RICH.file} must be an object`);
+    }
+    return data;
+  } catch (err) {
+    if (err.code === "ENOENT") return { images: [], paragraphs: [], albums: [] };
+    throw err;
+  }
+}
+
+function buddyCaption(image) {
+  const credit = escapeHtml(image.credit || "");
+  const commons = String(image.commons || "").trim();
+  const commonsLink = /^https:\/\/commons\.wikimedia\.org\/wiki\/File:[^#?\s]+$/.test(commons)
+    ? `<a href="${escapeHtml(commons)}">Wikimedia Commons</a>`
+    : "Wikimedia Commons";
+  const licenseName = String(image.license || "").trim();
+  const licenseUrl = String(image.license_url || "").trim();
+  const license =
+    licenseName && /^https:\/\/creativecommons\.org\//.test(licenseUrl)
+      ? `<a href="${escapeHtml(licenseUrl)}">${escapeHtml(licenseName)}</a>`
+      : escapeHtml(licenseName);
+  const lead = escapeHtml(image.caption || "");
+  return `${lead} Photo by ${credit}, ${license}, via ${commonsLink}.`;
+}
+
+function renderBuddyImage(image, hero) {
+  const src = String(image.src || "").trim();
+  if (!src || src.includes("..") || src.startsWith("/") || /^https?:/i.test(src)) return "";
+  const width = Number(image.width) || "";
+  const height = Number(image.height) || "";
+  const size = width && height ? ` width="${width}" height="${height}"` : "";
+  const frame = hero ? "buddy-frame hero" : "buddy-frame";
+  return `<figure class="${frame}">
+  <img src="${escapeHtml(src)}" alt="${escapeHtml(image.alt || "")}"${size}>
+  <figcaption>${buddyCaption(image)}</figcaption>
+</figure>`;
+}
+
+function renderBuddyAlbum(album) {
+  const spotify = cleanUrl(album.spotify, "spotify");
+  const title = `<span class="album">${escapeHtml(album.title || "")}</span>`;
+  const year = `<span class="date">${escapeHtml(String(album.year || ""))}</span>`;
+  const link = spotify ? renderOutlinks({ spotify }) : "";
+  return `<li class="rel">${title}<span class="sep"> - </span>${year}${link}</li>`;
+}
+
+export function renderBuddyRichPage(page, data, families) {
+  const images = (Array.isArray(data.images) ? data.images : []).filter((image) => image && image.src);
+  const paragraphs = (Array.isArray(data.paragraphs) ? data.paragraphs : [])
+    .map((text) => String(text || "").trim())
+    .filter(Boolean);
+  const albums = (Array.isArray(data.albums) ? data.albums : [])
+    .map((album) => ({
+      title: String((album && album.title) || "").trim(),
+      year: Number(album && album.year),
+      spotify: album && album.spotify,
+    }))
+    .filter((album) => album.title && Number.isInteger(album.year))
+    .sort((a, b) => a.year - b.year || a.title.localeCompare(b.title, "en", { sensitivity: "base" }));
+  const wiki = cleanWiki(data.wiki, page.title);
+  const shots = images.map((image, index) => renderBuddyImage(image, index === 0)).filter(Boolean).join("\n");
+  const copy = paragraphs.map((text) => `<p>${escapeHtml(text)}</p>`).join("\n  ");
+  const wikiLine = wiki ? `<p class="buddy-wiki"><a href="${escapeHtml(wiki)}">Wikipedia</a></p>` : "";
+  const list = albums.length
+    ? `<ul class="releases">\n${albums.map(renderBuddyAlbum).join("\n")}\n  </ul>`
+    : `<p class="empty">No albums on this page yet.</p>`;
+  const body = `<style>
+.buddy-frame { margin: 1.1rem 0 0; }
+.buddy-frame img {
+  display: block;
+  width: 100%;
+  height: 16rem;
+  object-fit: cover;
+  object-position: center 42%;
+  border: 1px solid #3f3f42;
+}
+.buddy-frame.hero img { object-position: center 46%; }
+.buddy-frame figcaption {
+  color: #c9c3b6;
+  font-size: 0.85rem;
+  margin-top: 0.28rem;
+}
+.buddy-frame figcaption a,
+.buddy-frame figcaption a:link,
+.buddy-frame figcaption a:visited,
+.buddy-frame figcaption a:active,
+.buddy-wiki a,
+.buddy-wiki a:link,
+.buddy-wiki a:visited,
+.buddy-wiki a:active {
+  color: #c5c1b8;
+  font-weight: 400;
+  text-decoration-color: #8e8a84;
+}
+.buddy-wiki a,
+.buddy-wiki a:link,
+.buddy-wiki a:visited,
+.buddy-wiki a:active {
+  color: #e6c15a;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: #a6843a;
+  text-underline-offset: 0.16em;
+}
+.buddy-frame figcaption a:hover,
+.buddy-frame figcaption a:focus {
+  color: #e6e2da;
+}
+.buddy-wiki a:hover,
+.buddy-wiki a:focus {
+  color: #ffe7a3;
+  text-decoration-style: dotted;
+  text-decoration-color: #ffe7a3;
+}
+@media (max-width: 640px) {
+  .buddy-frame img,
+  .buddy-frame.hero img { height: 12rem; }
+}
+</style>
+<header class="mast">
+  <p class="home-row">
+    <a class="wordmark" href="index.html">Extreme Metal Release Report</a>
+    <a class="back" href="index.html">← All weeks</a>
+  </p>
+  <h1 class="side-title">${escapeHtml(page.title)}</h1>
+</header>
+${navRow(genreNav("index.html", families), "", page.id)}
+<p class="lede">${escapeHtml(page.tagline)}</p>
+${shots}
+<main id="content">
+  ${copy}
+  ${wikiLine}
+  <section class="special-week" id="albums">
+  <h2>Albums</h2>
+  ${list}
+</section>
+</main>
+${attributions(`<a href="index.html">All weeks</a>`)}`;
+  return pageShell({
+    title: page.title,
+    description: page.description,
+    depth: 0,
+    body,
+  });
+}
+
 export function writeSpecialPages() {
   const families = catalogFamilies(readCatalogWeeks());
   const counts = [];
@@ -936,6 +1097,10 @@ export function writeSpecialPages() {
     (baroque.composers || []).reduce((sum, card) => sum + ((card && card.releases) || []).length, 0) +
     (baroque.curiosities || []).length;
   counts.push(`${BAROQUE.title}: ${baroqueTotal}`);
+  const buddy = readBuddyRich();
+  writeFileSync(join(root, BUDDY_RICH.page), renderBuddyRichPage(BUDDY_RICH, buddy, families));
+  const buddyAlbums = Array.isArray(buddy.albums) ? buddy.albums.length : 0;
+  counts.push(`${BUDDY_RICH.title}: ${buddyAlbums}`);
   console.log(`Rebuilt side lists (${counts.join("; ")}).`);
 }
 

@@ -82,7 +82,7 @@ node scripts/add-week.mjs --rebuild
 
 ## Side lists
 
-J-Rod Core, Lenny's Stoner Corner, Deutschrap, Mzansi Drill & Trap, Jamaica Top 40, and Baroque AF are separate pages, not part of the weekly counts or the genre filters. The first four live in `data/special-jrod.json`, `data/special-lenny.json`, `data/special-deutschrap.json`, and `data/special-sa-hiphop.json`, one object per week slug. The week heading is the same label the archive already uses for that slug.
+J-Rod Core, Lenny's Stoner Corner, Deutschrap, Mzansi Drill & Trap, Jamaica Top 40, Baroque AF, and Buddy Rich are separate pages, not part of the weekly counts or the genre filters. The first four live in `data/special-jrod.json`, `data/special-lenny.json`, `data/special-deutschrap.json`, and `data/special-sa-hiphop.json`, one object per week slug. The week heading is the same label the archive already uses for that slug.
 
 Rebuild the pages from those files:
 
@@ -110,11 +110,19 @@ His favorites are pinned and stay on the page even when the window is empty: Bib
 
 A gold violin pill labeled Baroque AF sits in the header on every page.
 
+### Buddy Rich
+
+Buddy Rich is a site page for the drummer and big-band leader, not a week list. The data file is `data/special-buddy-rich.json`: photographs, two short paragraphs, a Wikipedia link, and albums. Each album line is the title, the year, and a gold Spotify label when that album URL is set. The page is not merged by `scripts/add-special.mjs` and it is not part of the weekly digest.
+
+A gold drum pill labeled Buddy Rich sits in the header on every page, with the other side-list pills.
+
+`node scripts/build-special.mjs` rewrites this page with the other side lists.
+
 ```bash
 node scripts/update-baroque.mjs path/to/baroque.json
 ```
 
-`node scripts/build-special.mjs` rewrites that chart page with the other side lists. `node scripts/add-week.mjs --rebuild` and `node scripts/build-weeks.mjs` rewrite the side-list pages too, including Jamaica Top 40 and Baroque AF, and they keep those tags in the header of every page.
+`node scripts/build-special.mjs` rewrites that chart page with the other side lists. `node scripts/add-week.mjs --rebuild` and `node scripts/build-weeks.mjs` rewrite the side-list pages too, including Jamaica Top 40, Baroque AF, and Buddy Rich, and they keep those tags in the header of every page.
 
 ## Picture
 

@@ -16,6 +16,8 @@
  * not replaced. These rows are not added to data/catalog.json.
  * Jamaica Top 40 is a ranked chart. Replace it with
  * scripts/update-jamaica-top40.mjs instead of this command.
+ * Baroque AF and Buddy Rich are site pages, not week lists.
+ * This command does not read them and does not put them in the weekly digest.
  */
 
 import { readFileSync } from "node:fs";
