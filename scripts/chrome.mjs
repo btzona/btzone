@@ -142,7 +142,37 @@ export function attributions(lead) {
 </footer>`;
 }
 
-export function pageShell({ title, description, depth, body, catalog = false }) {
+const SITE_ORIGIN = "https://extrememetalreport.com";
+const SITE_NAME = "Extreme Metal Release Report";
+const PREVIEW_IMAGE = `${SITE_ORIGIN}/images/og-preview.png`;
+const PREVIEW_WIDTH = "1200";
+const PREVIEW_HEIGHT = "630";
+
+export function pageUrl(path) {
+  const clean = String(path || "").replace(/^\/+/, "");
+  if (!clean || clean === "index.html") return `${SITE_ORIGIN}/`;
+  return `${SITE_ORIGIN}/${clean}`;
+}
+
+export function linkPreview({ title, description, path }) {
+  const pageTitle = title || SITE_NAME;
+  const summary = description || "Week-over-week extreme metal release digests.";
+  const url = pageUrl(path);
+  return `<meta property="og:site_name" content="${escapeHtml(SITE_NAME)}">
+<meta property="og:title" content="${escapeHtml(pageTitle)}">
+<meta property="og:description" content="${escapeHtml(summary)}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="${escapeHtml(url)}">
+<meta property="og:image" content="${PREVIEW_IMAGE}">
+<meta property="og:image:width" content="${PREVIEW_WIDTH}">
+<meta property="og:image:height" content="${PREVIEW_HEIGHT}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${escapeHtml(pageTitle)}">
+<meta name="twitter:image" content="${PREVIEW_IMAGE}">
+<meta name="apple-mobile-web-app-title" content="${escapeHtml(SITE_NAME)}">`;
+}
+
+export function pageShell({ title, description, depth, body, catalog = false, path }) {
   const prefix = depth ? "../" : "";
   return `<!DOCTYPE html>
 <html lang="en">
@@ -153,6 +183,7 @@ export function pageShell({ title, description, depth, body, catalog = false }) 
 <meta name="theme-color" content="#070708">
 <title>${escapeHtml(title)}</title>
 <meta name="description" content="${escapeHtml(description)}">
+${linkPreview({ title, description, path })}
 <link rel="icon" href="${prefix}favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${prefix}css/style.css">
 </head>
@@ -160,6 +191,33 @@ export function pageShell({ title, description, depth, body, catalog = false }) 
 <a class="skip" href="#content">Skip to the releases</a>
 ${body}
 <script src="${prefix}js/site.js"></script>
+</body>
+</html>
+`;
+}
+
+export function movedWeekPage(fromSlug, toSlug) {
+  const target = `${toSlug}.html`;
+  const title = "Moved · BT's Extreme Metal Release Report";
+  const description = "This week lives on another page.";
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="0; url=${target}">
+<link rel="canonical" href="${target}">
+<title>${escapeHtml(title)}</title>
+<meta name="description" content="${escapeHtml(description)}">
+${linkPreview({ title, description, path: `weeks/${fromSlug}.html` })}
+<style>
+  body { margin: 1.5rem; background: #070708; color: #f4f1ea; font: 16px/1.5 sans-serif; }
+  a, a:link, a:visited, a:hover, a:active, a:focus { color: #d7d0c4; }
+</style>
+<script>location.replace(${JSON.stringify(target)})</script>
+</head>
+<body>
+<p><a href="${target}">This week moved.</a></p>
 </body>
 </html>
 `;

@@ -46,6 +46,7 @@ import {
   familiesFor,
   familiesIn,
   genreNav,
+  movedWeekPage,
   navRow,
   pageShell,
   renderOutlinks,
@@ -291,6 +292,7 @@ ${attributions("Reports compiled by Bryan Timmins.")}`;
       "Week-over-week extreme metal release digests: black, death, grind, crust, sludge, and doom.",
     depth: 0,
     catalog: true,
+    path: "index.html",
     body,
   });
 }
@@ -371,6 +373,7 @@ ${attributions(`<a href="../index.html">All weeks</a>`)}`;
     description: `${week.title}. ${count} extreme metal releases.`,
     depth: 1,
     catalog: true,
+    path: `weeks/${week.slug}.html`,
     body,
   });
 }
@@ -415,30 +418,7 @@ function renderAll(catalog) {
     writeFileSync(join(weeksDir, `${week.slug}.html`), renderWeek(week, weeks, families));
   }
   for (const [from, to] of Object.entries(redirects)) {
-    const target = `${to}.html`;
-    writeFileSync(
-      join(weeksDir, `${from}.html`),
-      `<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="refresh" content="0; url=${target}">
-<link rel="canonical" href="${target}">
-<title>Moved · BT's Extreme Metal Release Report</title>
-<meta name="description" content="This week lives on another page.">
-<style>
-  body { margin: 1.5rem; background: #070708; color: #f4f1ea; font: 16px/1.5 sans-serif; }
-  a, a:link, a:visited, a:hover, a:active, a:focus { color: #d7d0c4; }
-</style>
-<script>location.replace(${JSON.stringify(target)})</script>
-</head>
-<body>
-<p><a href="${target}">This week moved.</a></p>
-</body>
-</html>
-`
-    );
+    writeFileSync(join(weeksDir, `${from}.html`), movedWeekPage(from, to));
   }
   writeSpecialPages();
   console.log(

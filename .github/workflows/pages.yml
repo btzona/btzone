@@ -45,9 +45,10 @@ jobs:
           rm -rf _site
           mkdir -p _site
           cp *.html favicon.svg .nojekyll CNAME _site/
-          cp -a css js img weeks _site/
+          cp -a css js img images weeks _site/
           test -s _site/CNAME
           grep -qx 'extrememetalreport.com' _site/CNAME
+          test -s _site/images/og-preview.png
 
       - name: Configure GitHub Pages
         id: pages
