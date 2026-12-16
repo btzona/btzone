@@ -280,6 +280,7 @@ ${attributions(`<a href="index.html">All weeks</a>`)}`;
     title: `${list.title} · BT's Extreme Metal Release Report`,
     description: list.description,
     depth: 0,
+    path: list.page,
     body,
   });
 }
@@ -411,6 +412,7 @@ ${attributions(`<a href="index.html">All weeks</a>`)}`;
     title: chart.title,
     description: chart.description,
     depth: 0,
+    path: chart.page,
     body,
   });
 }
@@ -923,6 +925,7 @@ ${attributions(`<a href="index.html">All weeks</a>`)}`;
     title: page.title,
     description: page.description,
     depth: 0,
+    path: page.page,
     body,
   });
 }
@@ -969,11 +972,29 @@ function renderBuddyImage(image, hero) {
 </figure>`;
 }
 
-function renderBuddyAlbum(album) {
+function buddyListenUrl(album) {
   const spotify = cleanUrl(album.spotify, "spotify");
+  if (spotify) return { spotify };
+  const video = cleanUrl(album.youtube, "youtube");
+  if (video) return { youtube: video };
+  const raw = String(album.youtube || "").trim();
+  try {
+    const parsed = new URL(raw);
+    const host = parsed.hostname.toLowerCase().replace(/^www\./, "");
+    const list = parsed.searchParams.get("list") || "";
+    if ((host === "youtube.com" || host === "music.youtube.com") && parsed.pathname === "/playlist" && /^[\w-]{6,}$/.test(list)) {
+      return { youtube: `https://www.youtube.com/playlist?list=${list}` };
+    }
+  } catch {
+    return {};
+  }
+  return {};
+}
+
+function renderBuddyAlbum(album) {
   const title = `<span class="album">${escapeHtml(album.title || "")}</span>`;
   const year = `<span class="date">${escapeHtml(String(album.year || ""))}</span>`;
-  const link = spotify ? renderOutlinks({ spotify }) : "";
+  const link = renderOutlinks(buddyListenUrl(album));
   return `<li class="rel">${title}<span class="sep"> - </span>${year}${link}</li>`;
 }
 
@@ -987,6 +1008,7 @@ export function renderBuddyRichPage(page, data, families) {
       title: String((album && album.title) || "").trim(),
       year: Number(album && album.year),
       spotify: album && album.spotify,
+      youtube: album && album.youtube,
     }))
     .filter((album) => album.title && Number.isInteger(album.year))
     .sort((a, b) => a.year - b.year || a.title.localeCompare(b.title, "en", { sensitivity: "base" }));
@@ -1073,6 +1095,7 @@ ${attributions(`<a href="index.html">All weeks</a>`)}`;
     title: page.title,
     description: page.description,
     depth: 0,
+    path: page.page,
     body,
   });
 }
