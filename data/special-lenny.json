@@ -1,4 +1,38 @@
 {
+  "2026-12-18": {
+    "releases": [
+      {
+        "band": "Aunt Cynthia's Cabin",
+        "album": "Aunt Cynthia's Cabin",
+        "date": "12/18",
+        "genre": "desert rock / heavy psych",
+        "country": "USA",
+        "spotify": "https://open.spotify.com/album/33AX5wePGHTXfkzk09ZSc3",
+        "youtube": null,
+        "bandcamp": null
+      },
+      {
+        "band": "Psalm",
+        "album": "Psalm",
+        "date": "12/15",
+        "genre": "sludge / stoner-doom metal",
+        "country": "USA",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": null
+      },
+      {
+        "band": "Soulers",
+        "album": "Desperation IV",
+        "date": "12/16",
+        "genre": "doom / drone / stoner metal",
+        "country": "Canada",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": null
+      }
+    ]
+  },
   "2026-12-11": {
     "releases": [
       {
