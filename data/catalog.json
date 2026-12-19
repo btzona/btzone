@@ -1,6 +1,403 @@
 {
   "weeks": [
     {
+      "slug": "2026-12-18",
+      "title": "Week of Dec 13–18, 2026",
+      "kind": "friday",
+      "sort": "2026-12-18",
+      "blurb": "39 releases · black metal, crust / grind, death metal, sludge / doom",
+      "sources": "Metal Collision (weekly releases), Metal War (Weekly War 12/18), Heavy Music HQ release calendar, Nine Circles (Initial Descent 12/14–20), Hammer & Hail, The Razor's Edge, VM-Underground, Blessed Altar Zine, Extreminal, Spotify, official band/label YouTube channels.",
+      "sections": [
+        {
+          "genre": "BLACK METAL",
+          "releases": [
+            {
+              "band": "Acharniae",
+              "album": "The Auspicious Era of Humanity",
+              "date": "12/18",
+              "genre": "black metal",
+              "place": "Germany",
+              "spotify": "https://open.spotify.com/album/0mz2utT847wiR3AfLvTMOe",
+              "bandcamp": null
+            },
+            {
+              "band": "Anne Tapt",
+              "album": "A Gentle Glow",
+              "date": "12/16",
+              "genre": "ambient/atmospheric black metal",
+              "place": "Italy",
+              "spotify": "https://open.spotify.com/album/0Y4lkO4Ag4XaHiOUmhD4H5",
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=d8WzCnsgBAw"
+            },
+            {
+              "band": "Askeesi",
+              "album": "მზე შენია, ბარბალ დოლაშ!",
+              "date": "12/18",
+              "genre": "ambient/atmospheric black metal",
+              "place": "Georgia",
+              "spotify": "https://open.spotify.com/album/3rs5fYMwgJFsSY14zjjaTy",
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=LZQbFFnHm6A"
+            },
+            {
+              "band": "Bestial Siege",
+              "album": "Golgotha Blasphemy (EP)",
+              "date": "12/18",
+              "genre": "black/death metal",
+              "place": "Finland",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Black Altar",
+              "album": "XXX Years ov Rituals Upon the Black Altar – 1996–2026",
+              "date": "12/15",
+              "genre": "black metal",
+              "place": "Poland",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Elderwood",
+              "album": "Ceremonial",
+              "date": "12/18",
+              "genre": "atmospheric folk/black metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Fraxinus",
+              "album": "Fraxinus (EP)",
+              "date": "12/18",
+              "genre": "atmospheric black metal",
+              "place": "USA",
+              "spotify": "https://open.spotify.com/album/0Y2mfDZUGQk4MQ6xRY50hg",
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=8pueWjv5_Ek"
+            },
+            {
+              "band": "Grollheim / Nocturnal Empyrean",
+              "album": "Engraved by Lugubrious Torment (Split)",
+              "date": "12/18",
+              "genre": "raw black metal",
+              "place": "Chile",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Herne",
+              "album": "What the Mists of Time Forever Cloak",
+              "date": "12/18",
+              "genre": "pagan black metal",
+              "place": "UK",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Karner",
+              "album": "Zebrest:Zintrest",
+              "date": "12/17",
+              "genre": "black/death metal",
+              "place": "Austria",
+              "spotify": "https://open.spotify.com/album/4yDcjfH38S0nfOrusQo9hV",
+              "bandcamp": null
+            },
+            {
+              "band": "Knife",
+              "album": "Into Your Nightmare",
+              "date": "12/18",
+              "genre": "blackened speed metal / punk",
+              "place": "Germany",
+              "spotify": "https://open.spotify.com/album/1Mc3F8VYOu84UGsZfWbwNf",
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=_ZXxAZFfOSg"
+            },
+            {
+              "band": "Marduk",
+              "album": "Ewig lebt der toten Tatenruhm",
+              "date": "12/18",
+              "genre": "black metal",
+              "place": "Sweden",
+              "spotify": "https://open.spotify.com/album/2SkRsSh0Jg9HnNRfyfbAsl",
+              "bandcamp": null
+            },
+            {
+              "band": "Silence Oath",
+              "album": "Wailing Echoes in the Mist Eternal",
+              "date": "12/18",
+              "genre": "atmospheric/symphonic black metal",
+              "place": "Italy",
+              "spotify": "https://open.spotify.com/album/6zXunIG3lqj8SpzRaHGCJl",
+              "bandcamp": null
+            },
+            {
+              "band": "SKXM",
+              "album": "Empire of Ashes",
+              "date": "12/18",
+              "genre": "black metal / punk",
+              "place": "Germany",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Szivilizs",
+              "album": "Totätänzer",
+              "date": "12/17",
+              "genre": "medieval black metal",
+              "place": "Switzerland",
+              "spotify": null,
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=VgqcuKkRH94"
+            },
+            {
+              "band": "Transmigration",
+              "album": "Transmigration (EP)",
+              "date": "12/18",
+              "genre": "black metal",
+              "place": "Switzerland",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Vanthory",
+              "album": "Perpetual Tales of Infernal Darkness (EP)",
+              "date": "12/18",
+              "genre": "black/death metal",
+              "place": "Austria",
+              "spotify": "https://open.spotify.com/album/1rtJfHby3pLhdoKXviCYM0",
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=lhT2FPgm79U"
+            },
+            {
+              "band": "Veenlijk",
+              "album": "Waar alle hoop verzuipt",
+              "date": "12/17",
+              "genre": "black metal",
+              "place": "Netherlands",
+              "spotify": "https://open.spotify.com/album/6soHBqqGjZ9Op5D7G60VWT",
+              "bandcamp": null
+            },
+            {
+              "band": "Wampyric Bloodcult",
+              "album": "Absolute Wampyric Desolation",
+              "date": "12/18",
+              "genre": "vampyric black metal",
+              "place": "Greece",
+              "spotify": null,
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=M6gsHFl7ldI"
+            },
+            {
+              "band": "Артилерийскиятъ огънь",
+              "album": "Древните Учения на Кръвта",
+              "date": "12/17",
+              "genre": "black metal",
+              "place": "Bulgaria",
+              "spotify": null,
+              "bandcamp": null
+            }
+          ]
+        },
+        {
+          "genre": "CRUST / GRIND",
+          "releases": [
+            {
+              "band": "Sanguinary Execution",
+              "album": "Defacement Corpses on Rivers",
+              "date": "12/14",
+              "genre": "brutal death metal / grindcore",
+              "place": "Ecuador",
+              "spotify": "https://open.spotify.com/album/5XZPKxJzj0V8ZK6fsRX5jm",
+              "bandcamp": null
+            },
+            {
+              "band": "Violent Testimony",
+              "album": "Annihilate (EP)",
+              "date": "12/16",
+              "genre": "grindcore / death-thrash",
+              "place": "USA",
+              "spotify": "https://open.spotify.com/album/5Hl7lrfAgeJOkCxLlNZL2P",
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=WNiULjCbI3o"
+            }
+          ]
+        },
+        {
+          "genre": "DEATH METAL",
+          "releases": [
+            {
+              "band": "After Death",
+              "album": "Echoes of a Fractured Mind",
+              "date": "12/13",
+              "genre": "progressive death metal",
+              "place": "Norway",
+              "spotify": "https://open.spotify.com/album/0t2CHTQ0gd4Js9Yavo00V9",
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=xofy2OSG3gU"
+            },
+            {
+              "band": "Altar of I",
+              "album": "Apotheosis",
+              "date": "12/18",
+              "genre": "melodic/progressive death metal",
+              "place": "Austria",
+              "spotify": "https://open.spotify.com/album/7Kh4KHyrsmGKUYO4NkF3gC",
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=Q5p3VX3pdCg"
+            },
+            {
+              "band": "Bloody Invasion",
+              "album": "Schattenmemoiren",
+              "date": "12/18",
+              "genre": "blackened death metal",
+              "place": "Germany",
+              "spotify": "https://open.spotify.com/album/1ph8R4Ew4Su8f9PVQhkF8j",
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=4oZ5Zmix2Io"
+            },
+            {
+              "band": "Catatonic Profanation",
+              "album": "Anatomical Decay (EP)",
+              "date": "12/18",
+              "genre": "brutal death metal",
+              "place": "USA",
+              "spotify": "https://open.spotify.com/album/1D5mFnvmAE5bIajQ6VSNmm",
+              "bandcamp": null
+            },
+            {
+              "band": "Depreciation",
+              "album": "Life Downfall",
+              "date": "12/18",
+              "genre": "death metal / hardcore punk",
+              "place": "Iran",
+              "spotify": "https://open.spotify.com/album/3hX8ed9sFMCsd5gaoTtny0",
+              "bandcamp": null
+            },
+            {
+              "band": "Morbidity",
+              "album": "Cemetery Onslaught",
+              "date": "12/18",
+              "genre": "old-school death metal",
+              "place": "USA",
+              "spotify": "https://open.spotify.com/album/2ki65Ge2GXdzSvNVqbM08F",
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=F5KZvQAPBS4"
+            },
+            {
+              "band": "Morticide",
+              "album": "Morticide",
+              "date": "12/18",
+              "genre": "death metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=FJXdwSNuwB8"
+            },
+            {
+              "band": "Red Syndicate",
+              "album": "The Goriest Experiences",
+              "date": "12/15",
+              "genre": "death metal",
+              "place": "Uruguay",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "The Contemplation",
+              "album": "In Embrace of Pain",
+              "date": "12/18",
+              "genre": "progressive death metal",
+              "place": "International",
+              "spotify": "https://open.spotify.com/album/39xOcgGWxomaXWCaRwaJxl",
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=0j9aa2HgFXU"
+            },
+            {
+              "band": "Torii",
+              "album": "Despaire",
+              "date": "12/18",
+              "genre": "death metal / progressive black metal",
+              "place": "USA",
+              "spotify": "https://open.spotify.com/album/0tof1KejCsmhxi9lhiHoMF",
+              "bandcamp": null
+            },
+            {
+              "band": "兀突骨",
+              "album": "Live at WildSide Tokyo",
+              "date": "12/16",
+              "genre": "death metal",
+              "place": "Japan",
+              "spotify": null,
+              "bandcamp": null
+            }
+          ]
+        },
+        {
+          "genre": "SLUDGE / DOOM",
+          "releases": [
+            {
+              "band": "Birushanah",
+              "album": "対極ノ戯",
+              "date": "12/16",
+              "genre": "doom / experimental sludge metal",
+              "place": "Japan",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Der Cherep",
+              "album": "Cenotaph (EP)",
+              "date": "12/17",
+              "genre": "industrial doom metal",
+              "place": "Russia",
+              "spotify": "https://open.spotify.com/album/37GXBrvaW7ADupsfcuxBVD",
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=2F3yJQPzdVo"
+            },
+            {
+              "band": "Goliath",
+              "album": "Simiarchy (EP)",
+              "date": "12/18",
+              "genre": "sludge metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Psalm",
+              "album": "Psalm",
+              "date": "12/15",
+              "genre": "sludge / stoner-doom metal",
+              "place": "USA",
+              "spotify": null,
+              "bandcamp": null
+            },
+            {
+              "band": "Sastruggi",
+              "album": "Echoes From The Deep Valley",
+              "date": "12/18",
+              "genre": "progressive sludge metal",
+              "place": "France",
+              "spotify": "https://open.spotify.com/album/2LAfo3cOqaChjVabnu9Gu5",
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=vg2LE7o1XYo"
+            },
+            {
+              "band": "Soulers",
+              "album": "Desperation IV",
+              "date": "12/16",
+              "genre": "doom / drone / stoner metal",
+              "place": "Canada",
+              "spotify": null,
+              "bandcamp": null
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "2026-12-11",
       "title": "Week of Dec 6–11, 2026",
       "kind": "friday",

@@ -1,10 +1,18 @@
 {
-  "as_of": "2026-12-11",
-  "updated_label": "Dec 11, 2026",
+  "as_of": "2026-12-18",
+  "updated_label": "Dec 18, 2026",
   "source": "Apple Music Top Songs Jamaica",
   "tracks": [
     {
       "rank": 1,
+      "artist": "SQUASH",
+      "title": "Shame On You (FDO)",
+      "subgenre": "trap dancehall",
+      "spotify": "https://open.spotify.com/track/4Sk1BMwwkcY70lY9MPGSpc",
+      "youtube": "https://www.youtube.com/watch?v=ZpCegSZwM7s"
+    },
+    {
+      "rank": 2,
       "artist": "Malie Donn",
       "title": "Vancleef Pt 2",
       "subgenre": "dancehall",
@@ -12,7 +20,7 @@
       "youtube": "https://www.youtube.com/watch?v=h-I8brindNc"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "artist": "Malie Donn",
       "title": "Van Cleef Pt 3",
       "subgenre": "dancehall",
@@ -20,28 +28,20 @@
       "youtube": "https://www.youtube.com/watch?v=o3RBJpzx3CY"
     },
     {
-      "rank": 3,
-      "artist": "Masicka",
-      "title": "Peppa Pot",
-      "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/7GA7sP7LFWOi0lPs2ySWTc",
-      "youtube": null
+      "rank": 4,
+      "artist": "Skippa & Solitary",
+      "title": "Gold Coin",
+      "subgenre": "trap dancehall",
+      "spotify": "https://open.spotify.com/track/4ekj4PoBbaYgRhaYzcDZEe",
+      "youtube": "https://www.youtube.com/watch?v=TQUHZNljHFc"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "artist": "Malie Donn",
       "title": "Van Cleef",
       "subgenre": "dancehall",
       "spotify": "https://open.spotify.com/track/6bjkO1d4c5lt6iBlvUxZHe",
       "youtube": "https://www.youtube.com/watch?v=XsGS0d2xLXA"
-    },
-    {
-      "rank": 5,
-      "artist": "Masicka",
-      "title": "Lullaby",
-      "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/16vMdlo6HoARR0d2Em6FmY",
-      "youtube": null
     },
     {
       "rank": 6,
@@ -54,9 +54,9 @@
     {
       "rank": 7,
       "artist": "Masicka",
-      "title": "From This World",
+      "title": "Peppa Pot",
       "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/5hGQ3qOuMDgdih4p3LGeZv",
+      "spotify": "https://open.spotify.com/track/7GA7sP7LFWOi0lPs2ySWTc",
       "youtube": null
     },
     {
@@ -69,6 +69,14 @@
     },
     {
       "rank": 9,
+      "artist": "Masicka",
+      "title": "Lullaby",
+      "subgenre": "dancehall",
+      "spotify": "https://open.spotify.com/track/16vMdlo6HoARR0d2Em6FmY",
+      "youtube": null
+    },
+    {
+      "rank": 10,
       "artist": "Masicka & Kraff Gad",
       "title": "Honor Roll",
       "subgenre": "dancehall",
@@ -76,7 +84,7 @@
       "youtube": "https://www.youtube.com/watch?v=T1l40QqoBj4"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "artist": "Masicka & Damian \"Jr. Gong\" Marley",
       "title": "1 Psalm",
       "subgenre": "reggae",
@@ -84,23 +92,7 @@
       "youtube": "https://www.youtube.com/watch?v=_zZaC5hcHRo"
     },
     {
-      "rank": 11,
-      "artist": "Masicka",
-      "title": "Front Runner",
-      "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/5ZwIT4EzPXHQs2EJh76uaF",
-      "youtube": null
-    },
-    {
       "rank": 12,
-      "artist": "Masicka",
-      "title": "Claat It",
-      "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/4FZpbBCUUqcf1YuaSqcKAO",
-      "youtube": null
-    },
-    {
-      "rank": 13,
       "artist": "Skillibeng & Skippa",
       "title": "GTA VI",
       "subgenre": "trap dancehall",
@@ -108,12 +100,20 @@
       "youtube": null
     },
     {
-      "rank": 14,
+      "rank": 13,
       "artist": "Masicka",
-      "title": "Rise",
+      "title": "From This World",
       "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/16wwhsEykfWyGONnkZftDp",
+      "spotify": "https://open.spotify.com/track/5hGQ3qOuMDgdih4p3LGeZv",
       "youtube": null
+    },
+    {
+      "rank": 14,
+      "artist": "antuwang & Malie Donn",
+      "title": "Adios Pt. 2",
+      "subgenre": "dancehall",
+      "spotify": "https://open.spotify.com/track/1g9jv7aFF4HbtQ6DoEXQ01",
+      "youtube": "https://www.youtube.com/watch?v=fxC-wP7gTaI"
     },
     {
       "rank": 15,
@@ -125,43 +125,43 @@
     },
     {
       "rank": 16,
-      "artist": "antuwang & Malie Donn",
-      "title": "Adios Pt. 2",
-      "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/1g9jv7aFF4HbtQ6DoEXQ01",
-      "youtube": "https://www.youtube.com/watch?v=fxC-wP7gTaI"
-    },
-    {
-      "rank": 17,
-      "artist": "Cashmare",
-      "title": "AuraFarm",
-      "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/0wZaRtJlTVu3kGWG9vI8Ot",
-      "youtube": null
-    },
-    {
-      "rank": 18,
-      "artist": "Masicka",
-      "title": "Dangerous (feat. Stalk Ashley)",
-      "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/6fusTW96sODPpSD7ageA3R",
-      "youtube": null
-    },
-    {
-      "rank": 19,
-      "artist": "Masicka",
-      "title": "Tesla",
-      "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/6Jx6RBV3IDiUeoLGM78EKB",
-      "youtube": null
-    },
-    {
-      "rank": 20,
       "artist": "Skippa",
       "title": "Go",
       "subgenre": "dancehall",
       "spotify": "https://open.spotify.com/track/0B3kd2l7RBaB7MpCOxdT9q",
       "youtube": "https://www.youtube.com/watch?v=JBnPdgS_gjw"
+    },
+    {
+      "rank": 17,
+      "artist": "Masicka",
+      "title": "Front Runner",
+      "subgenre": "dancehall",
+      "spotify": "https://open.spotify.com/track/5ZwIT4EzPXHQs2EJh76uaF",
+      "youtube": null
+    },
+    {
+      "rank": 18,
+      "artist": "Skippa",
+      "title": "Glocks and Chips",
+      "subgenre": "dancehall",
+      "spotify": "https://open.spotify.com/track/4l2vC8UUR2QC6hkdmVPkcJ",
+      "youtube": "https://www.youtube.com/watch?v=wTtGd0gE3Ag"
+    },
+    {
+      "rank": 19,
+      "artist": "Skippa",
+      "title": "Ray Charles",
+      "subgenre": "trap dancehall",
+      "spotify": "https://open.spotify.com/track/6SmMJVSa4mf3RHtuOaJcQ7",
+      "youtube": "https://www.youtube.com/watch?v=VTHeLUspvXY"
+    },
+    {
+      "rank": 20,
+      "artist": "Masicka",
+      "title": "Tyrant",
+      "subgenre": "dancehall",
+      "spotify": "https://open.spotify.com/track/3tg7f1g7sosVDO5pyRwhUL",
+      "youtube": "https://www.youtube.com/watch?v=AGonQbpNooU"
     },
     {
       "rank": 21,
@@ -173,54 +173,6 @@
     },
     {
       "rank": 22,
-      "artist": "Skippa",
-      "title": "Ray Charles",
-      "subgenre": "trap dancehall",
-      "spotify": "https://open.spotify.com/track/6SmMJVSa4mf3RHtuOaJcQ7",
-      "youtube": "https://www.youtube.com/watch?v=VTHeLUspvXY"
-    },
-    {
-      "rank": 23,
-      "artist": "Masicka",
-      "title": "Oak Tree",
-      "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/5i46IzA7K6GUPkivfYFyCC",
-      "youtube": null
-    },
-    {
-      "rank": 24,
-      "artist": "Masicka",
-      "title": "Shakazulu",
-      "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/1yoZKBQoNsOqqP8N6yqc2L",
-      "youtube": null
-    },
-    {
-      "rank": 25,
-      "artist": "Feloni19 & DJ Mac",
-      "title": "Starbucks",
-      "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/1AOLVeecBNvdxWW3dH6JOr",
-      "youtube": "https://www.youtube.com/watch?v=kEx_KvqUwqQ"
-    },
-    {
-      "rank": 26,
-      "artist": "Skippa",
-      "title": "Glocks and Chips",
-      "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/4l2vC8UUR2QC6hkdmVPkcJ",
-      "youtube": "https://www.youtube.com/watch?v=wTtGd0gE3Ag"
-    },
-    {
-      "rank": 27,
-      "artist": "Intence",
-      "title": "BABA BU",
-      "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/1y2RSumv1EM708mCSnxL6M",
-      "youtube": "https://www.youtube.com/watch?v=_1sE4mh6UEo"
-    },
-    {
-      "rank": 28,
       "artist": "Malie Donn",
       "title": "Cups Up",
       "subgenre": "dancehall",
@@ -228,7 +180,23 @@
       "youtube": "https://www.youtube.com/watch?v=_7OrZfivZqE"
     },
     {
-      "rank": 29,
+      "rank": 23,
+      "artist": "SQUASH & Masicka",
+      "title": "16",
+      "subgenre": "dancehall",
+      "spotify": "https://open.spotify.com/track/6a2bbkZZmaRulYMHyxrGhZ",
+      "youtube": "https://www.youtube.com/watch?v=MPLmRaDQDWA"
+    },
+    {
+      "rank": 24,
+      "artist": "Masicka",
+      "title": "Claat It",
+      "subgenre": "dancehall",
+      "spotify": "https://open.spotify.com/track/4FZpbBCUUqcf1YuaSqcKAO",
+      "youtube": null
+    },
+    {
+      "rank": 25,
       "artist": "Skippa",
       "title": "Detox",
       "subgenre": "dancehall",
@@ -236,63 +204,15 @@
       "youtube": "https://www.youtube.com/watch?v=ERKJg6uvHtM"
     },
     {
-      "rank": 30,
-      "artist": "Merkz",
-      "title": "Rich Mf (feat. Feloni19)",
+      "rank": 26,
+      "artist": "Cashmare",
+      "title": "AuraFarm",
       "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/6P1VYxso3jZlY56ymm7KOL",
-      "youtube": "https://www.youtube.com/watch?v=-yPOXETtQk8"
-    },
-    {
-      "rank": 31,
-      "artist": "Masicka",
-      "title": "Boasty",
-      "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/5QNkPqJgBEVWp8cOvYnudA",
+      "spotify": "https://open.spotify.com/track/0wZaRtJlTVu3kGWG9vI8Ot",
       "youtube": null
     },
     {
-      "rank": 32,
-      "artist": "Masicka",
-      "title": "Tyrant",
-      "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/3tg7f1g7sosVDO5pyRwhUL",
-      "youtube": "https://www.youtube.com/watch?v=AGonQbpNooU"
-    },
-    {
-      "rank": 33,
-      "artist": "DJ Mac, Merkz & CrashDummy",
-      "title": "LockSmith",
-      "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/3bOAtqtA3tYyeAt9ZUzfie",
-      "youtube": "https://www.youtube.com/watch?v=utqYStytL3w"
-    },
-    {
-      "rank": 34,
-      "artist": "Masicka",
-      "title": "Spend",
-      "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/20FHUSGwnO0CjNJwYcsIUl",
-      "youtube": null
-    },
-    {
-      "rank": 35,
-      "artist": "Merkz",
-      "title": "Retard",
-      "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/1Kx73zPkTGIC2rTYlAZ7BL",
-      "youtube": "https://www.youtube.com/watch?v=R1y4E4A0xAA"
-    },
-    {
-      "rank": 36,
-      "artist": "Masicka",
-      "title": "Cross The Waters",
-      "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/2iL2Et0T8pjcAK6b1YwZiv",
-      "youtube": null
-    },
-    {
-      "rank": 37,
+      "rank": 27,
       "artist": "Shaneil Muir",
       "title": "Tap E Noise",
       "subgenre": "dancehall",
@@ -300,7 +220,31 @@
       "youtube": null
     },
     {
-      "rank": 38,
+      "rank": 28,
+      "artist": "Feloni19 & DJ Mac",
+      "title": "Starbucks",
+      "subgenre": "dancehall",
+      "spotify": "https://open.spotify.com/track/1AOLVeecBNvdxWW3dH6JOr",
+      "youtube": "https://www.youtube.com/watch?v=kEx_KvqUwqQ"
+    },
+    {
+      "rank": 29,
+      "artist": "Merkz",
+      "title": "Retard",
+      "subgenre": "dancehall",
+      "spotify": "https://open.spotify.com/track/1Kx73zPkTGIC2rTYlAZ7BL",
+      "youtube": "https://www.youtube.com/watch?v=R1y4E4A0xAA"
+    },
+    {
+      "rank": 30,
+      "artist": "Eddy G Bomba",
+      "title": "Dudus",
+      "subgenre": "dancehall",
+      "spotify": "https://open.spotify.com/track/2at3VO8W2yn0CNEzPV5DXx",
+      "youtube": "https://www.youtube.com/watch?v=XfUunc_YPqA"
+    },
+    {
+      "rank": 31,
       "artist": "Merkz",
       "title": "Size up Time",
       "subgenre": "dancehall",
@@ -308,20 +252,76 @@
       "youtube": "https://www.youtube.com/watch?v=nLi_KR8IeN8"
     },
     {
-      "rank": 39,
-      "artist": "Guava & Steel Chest",
-      "title": "Aye",
+      "rank": 32,
+      "artist": "Masicka",
+      "title": "Dangerous (feat. Stalk Ashley)",
       "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/2jxF5Upen40jUf1MOo1jX4",
-      "youtube": "https://www.youtube.com/watch?v=uA8WOa6ks38"
+      "spotify": "https://open.spotify.com/track/6fusTW96sODPpSD7ageA3R",
+      "youtube": null
+    },
+    {
+      "rank": 33,
+      "artist": "Masicka",
+      "title": "Rise",
+      "subgenre": "dancehall",
+      "spotify": "https://open.spotify.com/track/16wwhsEykfWyGONnkZftDp",
+      "youtube": null
+    },
+    {
+      "rank": 34,
+      "artist": "Masicka",
+      "title": "Oak Tree",
+      "subgenre": "dancehall",
+      "spotify": "https://open.spotify.com/track/5i46IzA7K6GUPkivfYFyCC",
+      "youtube": null
+    },
+    {
+      "rank": 35,
+      "artist": "Merkz",
+      "title": "Rich Mf (feat. Feloni19)",
+      "subgenre": "dancehall",
+      "spotify": "https://open.spotify.com/track/6P1VYxso3jZlY56ymm7KOL",
+      "youtube": "https://www.youtube.com/watch?v=-yPOXETtQk8"
+    },
+    {
+      "rank": 36,
+      "artist": "Masicka",
+      "title": "Shakazulu",
+      "subgenre": "dancehall",
+      "spotify": "https://open.spotify.com/track/1yoZKBQoNsOqqP8N6yqc2L",
+      "youtube": null
+    },
+    {
+      "rank": 37,
+      "artist": "Intence",
+      "title": "BABA BU",
+      "subgenre": "dancehall",
+      "spotify": "https://open.spotify.com/track/1y2RSumv1EM708mCSnxL6M",
+      "youtube": "https://www.youtube.com/watch?v=_1sE4mh6UEo"
+    },
+    {
+      "rank": 38,
+      "artist": "Masicka",
+      "title": "Tesla",
+      "subgenre": "dancehall",
+      "spotify": "https://open.spotify.com/track/6Jx6RBV3IDiUeoLGM78EKB",
+      "youtube": null
+    },
+    {
+      "rank": 39,
+      "artist": "Masicka",
+      "title": "Boasty",
+      "subgenre": "dancehall",
+      "spotify": "https://open.spotify.com/track/5QNkPqJgBEVWp8cOvYnudA",
+      "youtube": null
     },
     {
       "rank": 40,
-      "artist": "Feloni19 & Cash Code",
-      "title": "How Often",
+      "artist": "Masicka",
+      "title": "Suicide Note",
       "subgenre": "dancehall",
-      "spotify": "https://open.spotify.com/track/0B1v9O35MfZSUpmzzQ83D2",
-      "youtube": "https://www.youtube.com/watch?v=t63pLkf5WQ8"
+      "spotify": "https://open.spotify.com/track/3pxyhIYbscDOOA8ZiksLQL",
+      "youtube": "https://www.youtube.com/watch?v=7GTpVlKkztc"
     }
   ]
 }

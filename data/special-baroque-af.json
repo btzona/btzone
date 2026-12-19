@@ -1,9 +1,9 @@
 {
   "title": "Baroque AF",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-18",
   "window": {
-    "from": "2026-06-01",
-    "to": "2026-12-11"
+    "from": "2026-06-18",
+    "to": "2026-12-18"
   },
   "composers": [
     {
@@ -217,6 +217,17 @@
       "pinned": false,
       "wiki": "https://en.wikipedia.org/wiki/George_Frideric_Handel",
       "releases": [
+        {
+          "artist": "Bach Collegium San Diego, Rubén Valenzuela",
+          "album": "Handel: El Mesías, HWV 56",
+          "date": "2026-12-11",
+          "form": "Handel oratorio (Spanish adaptation)",
+          "country": "USA",
+          "label": "Rezurrection Recordz",
+          "spotify": "https://open.spotify.com/album/6bzlJFNcR7RPbqgVKWAWXq",
+          "bandcamp": null,
+          "youtube": null
+        },
         {
           "artist": "Jakub Józef Orliński, Sabine Devieilhe, Il Pomo d'Oro",
           "album": "Giulio Cesare in Egitto",
