@@ -9,7 +9,7 @@
         "country": "USA",
         "spotify": "https://open.spotify.com/album/6EqHcqgd9CKaTrA3KlC7xt",
         "youtube": null,
-        "bandcamp": null
+        "bandcamp": "https://invokernc.bandcamp.com/album/annihilation-amendment"
       }
     ]
   },
@@ -23,7 +23,7 @@
         "country": "USA",
         "spotify": null,
         "youtube": null,
-        "bandcamp": null
+        "bandcamp": "https://abominationputridus.bandcamp.com/album/last-survivor-of-the-nostromo"
       },
       {
         "band": "Anointing of the Sick",
@@ -31,7 +31,7 @@
         "date": "12/07",
         "genre": "slam / deathcore",
         "country": "Philippines",
-        "spotify": null,
+        "spotify": "https://open.spotify.com/album/47tgOP7krRiWJ5Wt9coaZL",
         "youtube": null,
         "bandcamp": "https://anointingofthesick.bandcamp.com/album/god-money"
       },
@@ -51,8 +51,8 @@
         "date": "12/11",
         "genre": "death/thrash metal/deathcore",
         "country": "Germany",
-        "spotify": null,
-        "youtube": null,
+        "spotify": "https://open.spotify.com/album/6esuLVnID6KA1FH8aSGPhO",
+        "youtube": "https://www.youtube.com/watch?v=LY3KYyVJDyw",
         "bandcamp": null
       },
       {
@@ -61,7 +61,7 @@
         "date": "12/08",
         "genre": "brutal deathcore",
         "country": "Germany",
-        "spotify": null,
+        "spotify": "https://open.spotify.com/album/0tFSAY6YJzirnrkKVCutLg",
         "youtube": null,
         "bandcamp": "https://skinharvest.bandcamp.com/album/beneath-human-skin"
       },
