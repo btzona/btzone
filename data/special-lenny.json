@@ -9,7 +9,7 @@
         "country": "USA",
         "spotify": "https://open.spotify.com/album/33AX5wePGHTXfkzk09ZSc3",
         "youtube": null,
-        "bandcamp": null
+        "bandcamp": "https://auntcynthiascabin.bandcamp.com/album/aunt-cynthias-cabin"
       },
       {
         "band": "Psalm",
@@ -17,9 +17,9 @@
         "date": "12/15",
         "genre": "sludge / stoner-doom metal",
         "country": "USA",
-        "spotify": null,
+        "spotify": "https://open.spotify.com/album/76KpeEta2H1qxw1bkUH6FK",
         "youtube": null,
-        "bandcamp": null
+        "bandcamp": "https://psalm666.bandcamp.com/album/psalm"
       },
       {
         "band": "Soulers",
@@ -29,7 +29,7 @@
         "country": "Canada",
         "spotify": null,
         "youtube": null,
-        "bandcamp": null
+        "bandcamp": "https://soulers.bandcamp.com/album/desperation-iv"
       }
     ]
   },
@@ -41,7 +41,7 @@
         "date": "12/11",
         "genre": "stoner/doom rock",
         "country": "Unknown",
-        "spotify": null,
+        "spotify": "https://open.spotify.com/album/15BsqlGy86Bbw5mdSRrwhg",
         "youtube": null,
         "bandcamp": "https://blacksolstice.bandcamp.com/album/vv"
       },
@@ -81,9 +81,9 @@
         "date": "12/11",
         "genre": "heavy rock/stoner rock",
         "country": "USA",
-        "spotify": null,
+        "spotify": "https://open.spotify.com/album/2OIHa5tvReI2F6KTR0G2qZ",
         "youtube": null,
-        "bandcamp": null
+        "bandcamp": "https://gozer4.bandcamp.com/album/twilight-fortress"
       },
       {
         "band": "John Czernecki",
@@ -101,7 +101,7 @@
         "date": "12/11",
         "genre": "stoner/sludge prog",
         "country": "Unknown",
-        "spotify": null,
+        "spotify": "https://open.spotify.com/album/2DErcOHw3UGL2lOe4Jjxat",
         "youtube": null,
         "bandcamp": "https://kingkeebler.bandcamp.com/album/order-of-the-keebler-temple"
       },
@@ -121,7 +121,7 @@
         "date": "12/09",
         "genre": "stoner/groove metal",
         "country": "Mexico",
-        "spotify": null,
+        "spotify": "https://open.spotify.com/album/7DhhKOlSFK37rGPguRoZGT",
         "youtube": null,
         "bandcamp": "https://llantobrujo.bandcamp.com/album/ritual-de-la-muerte-y-el-vac-o"
       },
@@ -131,7 +131,7 @@
         "date": "12/10",
         "genre": "stoner/sludge/doom metal",
         "country": "USA",
-        "spotify": null,
+        "spotify": "https://open.spotify.com/album/3oiSbFunopJPdH4hXrwHDu",
         "youtube": null,
         "bandcamp": "https://lordshipofficial.bandcamp.com/album/the-killing-fields"
       },
@@ -141,7 +141,7 @@
         "date": "12/11",
         "genre": "doom/stoner metal/rock",
         "country": "Singapore",
-        "spotify": null,
+        "spotify": "https://open.spotify.com/album/3EXVu1YrPyWvmD88m0Kj4v",
         "youtube": null,
         "bandcamp": "https://risingfuzz.bandcamp.com/album/fuzz-and-her-embrace"
       },
@@ -152,7 +152,7 @@
         "genre": "psychedelic stoner/doom metal",
         "country": "UK",
         "spotify": "https://open.spotify.com/album/3kWX3ttqWXMT4fEHCtfMW5",
-        "youtube": null,
+        "youtube": "https://www.youtube.com/watch?v=M0LRUHwgHeU",
         "bandcamp": "https://sergeantthunderhoof.bandcamp.com/album/hot-hits-heavy-hooves"
       },
       {
