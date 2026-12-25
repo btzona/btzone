@@ -1,9 +1,9 @@
 {
   "title": "Baroque AF",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-25",
   "window": {
-    "from": "2026-06-18",
-    "to": "2026-12-18"
+    "from": "2026-06-25",
+    "to": "2026-12-25"
   },
   "composers": [
     {
@@ -47,24 +47,7 @@
       "dates": "1695-1764",
       "pinned": true,
       "wiki": "https://en.wikipedia.org/wiki/Pietro_Locatelli",
-      "releases": [
-        {
-          "artist": "Jonathan Nubel, Le Moment Baroque",
-          "album": "Alle lacrime - Concerti grossi in the legacy of Corelli",
-          "date": "2026-06-19",
-          "form": "Locatelli concerti grossi",
-          "country": "Switzerland",
-          "label": "Claves",
-          "spotify": "https://open.spotify.com/album/6voPIXfuDPRbFucZj1w3bg",
-          "bandcamp": null,
-          "youtube": null,
-          "composers": [
-            "Locatelli",
-            "Avison",
-            "Sammartini"
-          ]
-        }
-      ]
+      "releases": []
     },
     {
       "name": "Geminiani",
@@ -308,17 +291,6 @@
           "spotify": "https://open.spotify.com/album/7CV6fdcmicie59JyH5wzty",
           "bandcamp": null,
           "youtube": null
-        },
-        {
-          "artist": "Marie Lys, Gaétan Jarry, Orchestre de l'Opéra Royal",
-          "album": "Inexorable amour - Cantates virtuoses",
-          "date": "2026-06-19",
-          "form": "Handel cantatas",
-          "country": "Switzerland / France",
-          "label": "Château de Versailles Spectacles",
-          "spotify": "https://open.spotify.com/album/2j1WKNTBK3pzeUexMNpsTT",
-          "bandcamp": null,
-          "youtube": "https://www.youtube.com/watch?v=ohhZjQTHxbA"
         }
       ]
     },
