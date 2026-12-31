@@ -21,6 +21,7 @@ const BUDDIES = [
   { id: "jamaica", href: "jamaica-top40.html", label: "Jamaica Top 40", glyph: "flag-jm", tone: "tone-silver" },
   { id: "baroque", href: "baroque-af.html", label: "Baroque AF", glyph: "violin", tone: "tone-gold" },
   { id: "buddyrich", href: "buddy-rich.html", label: "Buddy Rich", glyph: "drum", tone: "tone-gold" },
+  { id: "sacred", href: "sacred-extremity.html", label: "Sacred Extremity", glyph: "cross", tone: "tone-gold" },
 ];
 
 const skull = `<svg class="buddy-glyph" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M8 1.15C5.25 1.15 3.05 3.2 3.05 5.75c0 1.48.68 2.72 1.55 3.42V11c0 .5.4.9.9.9h.85v1.35c0 .38.32.7.7.7h1.9c.38 0 .7-.32.7-.7V11.9h.85c.5 0 .9-.4.9-.9V9.17c.87-.7 1.55-1.94 1.55-3.42 0-2.55-2.2-4.6-4.95-4.6zM6.15 5.45a1.12 1.12 0 1 0 .02 2.24 1.12 1.12 0 0 0-.02-2.24zm3.7 0a1.12 1.12 0 1 0 .02 2.24 1.12 1.12 0 0 0-.02-2.24zM7.15 9.05h1.7v.8h-1.7v-.8z"/></svg>`;
@@ -37,7 +38,9 @@ const violin = `<svg class="buddy-glyph" viewBox="0 0 16 16" width="14" height="
 
 const drum = `<svg class="buddy-glyph" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M1.35 2.7 6.15 6.7"/><path d="M14.65 2.35 9.55 6.7"/><ellipse cx="8" cy="7.35" rx="4.15" ry="1.45"/><path d="M3.85 7.45v4.15c0 1.05 1.85 1.9 4.15 1.9s4.15-.85 4.15-1.9V7.45"/></g></svg>`;
 
-const glyphs = { skull, amp, violin, drum, "flag-de": flagDe, "flag-za": flagZa, "flag-jm": flagJm };
+const cross = `<svg class="buddy-glyph" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7.15 1.2h1.7v4.05H13.1v1.7H8.85V14.8H7.15V6.95H2.9v-1.7h4.25z"/></svg>`;
+
+const glyphs = { skull, amp, violin, drum, cross, "flag-de": flagDe, "flag-za": flagZa, "flag-jm": flagJm };
 
 export function escapeHtml(value) {
   return String(value)
@@ -112,7 +115,7 @@ export function buddyNav(prefix, current) {
     const tone = buddy.tone ? ` class="${buddy.tone}"` : "";
     return `<a${tone} href="${escapeHtml(prefix)}${buddy.href}"${here}>${glyphs[buddy.glyph]}<span>${escapeHtml(buddy.label)}</span></a>`;
   }).join("\n    ");
-  return `<nav class="buddy-nav" aria-label="J-Rod, Lenny, Deutschrap, Mzansi Drill &amp; Trap, Jamaica Top 40, Baroque AF, and Buddy Rich">
+  return `<nav class="buddy-nav" aria-label="J-Rod, Lenny, Deutschrap, Mzansi Drill &amp; Trap, Jamaica Top 40, Baroque AF, Buddy Rich, and Sacred Extremity">
     ${links}
   </nav>`;
 }
@@ -133,12 +136,13 @@ const playlist = `<section class="listen" id="listen" aria-label="Listen">
   </div>
 </section>`;
 
-export function attributions(lead) {
+export function attributions(lead, extra) {
+  const more = Array.isArray(extra) ? extra.filter(Boolean).map((line) => `\n  <p>${line}</p>`).join("") : "";
   return `${playlist}
 <footer id="attributions">
   <p>${lead}</p>
   <h2>Attributions</h2>
-  <p>${credit}</p>
+  <p>${credit}</p>${more}
 </footer>`;
 }
 

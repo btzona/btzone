@@ -1,10 +1,12 @@
 /**
  * Side lists for J-Rod Core, Lenny's Stoner Corner, Deutschrap, and Mzansi Drill & Trap,
- * plus the Jamaica Top 40 chart, the Baroque AF page, and the Buddy Rich page.
+ * plus the Jamaica Top 40 chart, the Baroque AF page, the Buddy Rich page,
+ * and Sacred Extremity.
  * Stored apart from data/catalog.json.
  * The week lists are one object per week slug. The chart is one current snapshot.
  * Baroque AF is one rolling six-month file, not a week list.
- * Buddy Rich is one site page. It is not a week list and is not part of the weekly digest.
+ * Buddy Rich and Sacred Extremity are site pages. They are not week lists
+ * and are not part of the weekly digest.
  */
 
 import { readFileSync, writeFileSync } from "node:fs";
@@ -91,6 +93,15 @@ export const BUDDY_RICH = {
   title: "Buddy Rich",
   tagline: "Drummer and big-band leader, 1917–1987.",
   description: "Buddy Rich, drummer and big-band leader.",
+};
+
+export const SACRED = {
+  id: "sacred",
+  file: "special-sacred-extremity.json",
+  page: "sacred-extremity.html",
+  title: "Sacred Extremity",
+  tagline: "Extreme metal with faith at its core: unblack metal, Christian death metal, and the paths of India and Buddhism.",
+  description: "Extreme metal with faith at its core: unblack metal, Christian death metal, and the paths of India and Buddhism.",
 };
 
 const BAROQUE_INTRO =
@@ -1100,6 +1111,224 @@ ${attributions(`<a href="index.html">All weeks</a>`)}`;
   });
 }
 
+function readSacred() {
+  try {
+    const data = JSON.parse(readFileSync(listPath(SACRED), "utf8"));
+    if (!data || typeof data !== "object" || Array.isArray(data)) {
+      throw new Error(`${SACRED.file} must be an object`);
+    }
+    return data;
+  } catch (err) {
+    if (err.code === "ENOENT") return { title: SACRED.title, tagline: SACRED.tagline, sections: [], new_releases: [] };
+    throw err;
+  }
+}
+
+function sacredYoutube(value) {
+  const video = cleanUrl(value, "youtube");
+  if (video) return video;
+  const raw = String(value || "").trim();
+  try {
+    const parsed = new URL(raw);
+    const host = parsed.hostname.toLowerCase().replace(/^www\./, "");
+    const list = parsed.searchParams.get("list") || "";
+    if ((host === "youtube.com" || host === "music.youtube.com") && parsed.pathname === "/playlist" && /^[\w-]{6,}$/.test(list)) {
+      return `https://www.youtube.com/playlist?list=${list}`;
+    }
+  } catch {
+    return null;
+  }
+  return null;
+}
+
+function sacredLinks(row) {
+  const spotify = cleanUrl(row && row.spotify, "spotify");
+  const bandcamp = cleanUrl(row && row.bandcamp, "bandcamp");
+  return {
+    spotify: spotify || null,
+    bandcamp: bandcamp || null,
+    youtube: sacredYoutube(row && row.youtube),
+  };
+}
+
+function sacredImage(image) {
+  if (!image || typeof image !== "object") return null;
+  const src = String(image.src || "").trim();
+  if (!src || src.includes("..") || src.startsWith("/") || /^https?:/i.test(src)) return null;
+  return image;
+}
+
+function sacredCaptionCredit(image) {
+  const credit = String(image.credit || "").trim();
+  const commons = String(image.commons || "").trim();
+  const commonsLink = /^https:\/\/commons\.wikimedia\.org\/wiki\/File:[^#?\s]+$/.test(commons)
+    ? `<a href="${escapeHtml(commons)}">Wikimedia Commons</a>`
+    : "Wikimedia Commons";
+  const licenseName = String(image.license || "").trim();
+  const licenseUrl = String(image.license_url || "").trim();
+  const license =
+    licenseName && /^https:\/\/creativecommons\.org\//.test(licenseUrl)
+      ? `<a href="${escapeHtml(licenseUrl)}">${escapeHtml(licenseName)}</a>`
+      : escapeHtml(licenseName);
+  const lead = escapeHtml(image.caption || "");
+  const photo = credit ? ` Photo by ${escapeHtml(credit)}, ${license}, via ${commonsLink}.` : ` ${license}, via ${commonsLink}.`;
+  return `${lead}${photo}`;
+}
+
+function renderSacredImage(image) {
+  const shot = sacredImage(image);
+  if (!shot) return "";
+  const width = Number(shot.width) || "";
+  const height = Number(shot.height) || "";
+  const size = width && height ? ` width="${width}" height="${height}"` : "";
+  const caption = String(shot.caption || "").trim();
+  const fig = caption ? `\n  <figcaption>${escapeHtml(caption)}</figcaption>` : "";
+  return `<figure class="sacred-frame">
+  <img src="${escapeHtml(shot.src)}" alt="${escapeHtml(shot.alt || "")}"${size}>${fig}
+</figure>`;
+}
+
+function renderSacredAlbum(album) {
+  const title = `<span class="album">${escapeHtml(album.title || "")} (${escapeHtml(String(album.year || ""))})</span>`;
+  const genre = `<span class="style">${escapeHtml(publicGenre(album.genre || ""))}</span>`;
+  return `<li class="rel">${title}<span class="sep"> - </span>${genre}${renderOutlinks(sacredLinks(album))}</li>`;
+}
+
+function renderSacredBandName(band) {
+  const name = escapeHtml(band.name || "");
+  const wiki = cleanWiki(band.wiki, band.name);
+  if (!wiki) return `<span class="name">${name}</span>`;
+  return `<a class="name wiki" href="${escapeHtml(wiki)}" target="_blank" rel="noopener noreferrer">${name}</a>`;
+}
+
+function renderSacredBand(band) {
+  const albums = Array.isArray(band.albums) ? band.albums : [];
+  const list = albums.length
+    ? `<ul class="releases">\n${albums.map(renderSacredAlbum).join("\n")}\n  </ul>`
+    : "";
+  const photo = renderSacredImage(band.image);
+  const meta = [band.country, band.active, band.tag]
+    .map((part) => String(part || "").trim())
+    .filter(Boolean)
+    .map((part) => escapeHtml(part))
+    .join(" · ");
+  const description = String(band.description || "").trim();
+  return `<section class="composer-card sacred-band">
+  <h3>${renderSacredBandName(band)}</h3>
+  ${meta ? `<p class="sacred-meta">${meta}</p>` : ""}
+  ${description ? `<p class="sacred-blurb">${escapeHtml(description)}</p>` : ""}
+  ${photo}
+  ${list}
+</section>`;
+}
+
+function renderSacredRelease(release) {
+  const album = `<span class="album">${escapeHtml(release.album || "")}</span>`;
+  const tag = String(release.tag || "").trim();
+  const tagHtml = tag ? `<span class="sep"> - </span><span class="style">${escapeHtml(tag)}</span>` : "";
+  return `<li class="rel"><span class="band">${escapeHtml(release.band || "")}</span><span class="sep"> - </span>${album}<span class="sep"> - </span><span class="date">${escapeHtml(formatMdY(release.date))}</span><span class="sep"> - </span><span class="style">${escapeHtml(publicGenre(release.genre || ""))}</span><span class="sep"> - </span><span class="place">${escapeHtml(release.country || "")}</span>${tagHtml}${renderOutlinks(sacredLinks(release))}</li>`;
+}
+
+function bySacredDate(a, b) {
+  const left = String(a.date || "");
+  const right = String(b.date || "");
+  if (left === right) return 0;
+  return left < right ? -1 : 1;
+}
+
+export function renderSacredPage(page, data, families) {
+  const releases = [...(Array.isArray(data.new_releases) ? data.new_releases : [])].sort(bySacredDate);
+  const sections = Array.isArray(data.sections) ? data.sections : [];
+  const credits = [];
+  for (const section of sections) {
+    for (const band of section.bands || []) {
+      const image = sacredImage(band && band.image);
+      if (image) credits.push(sacredCaptionCredit(image));
+    }
+  }
+  const news = releases.length
+    ? `<ul class="releases">\n${releases.map(renderSacredRelease).join("\n")}\n  </ul>`
+    : `<p class="empty">No new releases on this page yet.</p>`;
+  const sectionHtml = sections
+    .map((section) => {
+      const bands = Array.isArray(section.bands) ? section.bands : [];
+      const blurb = String(section.blurb || "").trim();
+      return `<section class="special-week" id="${escapeHtml(section.id || "")}">
+  <h2>${escapeHtml(section.name || "")}</h2>
+  ${blurb ? `<p class="sacred-section-blurb">${escapeHtml(blurb)}</p>` : ""}
+${bands.map(renderSacredBand).join("\n")}
+</section>`;
+    })
+    .join("\n");
+  const body = `<style>
+.sacred-band h3 a.wiki,
+.sacred-band h3 a.wiki:link,
+.sacred-band h3 a.wiki:visited,
+.sacred-band h3 a.wiki:active {
+  color: #e6c15a;
+  font-weight: inherit;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: #a6843a;
+  text-underline-offset: 0.16em;
+}
+.sacred-band h3 a.wiki:hover,
+.sacred-band h3 a.wiki:focus {
+  color: #ffe7a3;
+  text-decoration-style: dotted;
+  text-decoration-color: #ffe7a3;
+}
+.sacred-meta,
+.sacred-blurb,
+.sacred-section-blurb {
+  color: #c9c3b6;
+  margin: 0.15rem 0 0.45rem;
+}
+.sacred-section-blurb { margin: 0.2rem 0 0.8rem; }
+.sacred-frame { margin: 0.7rem 0 0.55rem; }
+.sacred-frame img {
+  display: block;
+  width: 100%;
+  height: 16rem;
+  object-fit: cover;
+  object-position: center 32%;
+  border: 1px solid #3f3f42;
+}
+.sacred-frame figcaption {
+  color: #c9c3b6;
+  font-size: 0.85rem;
+  margin-top: 0.28rem;
+}
+@media (max-width: 640px) {
+  .sacred-frame img { height: 12rem; }
+}
+</style>
+<header class="mast">
+  <p class="home-row">
+    <a class="wordmark" href="index.html">Extreme Metal Release Report</a>
+    <a class="back" href="index.html">← All weeks</a>
+  </p>
+  <h1 class="side-title">${escapeHtml(page.title)}</h1>
+</header>
+${navRow(genreNav("index.html", families), "", page.id)}
+<p class="lede">${escapeHtml(page.tagline)}</p>
+<main id="content">
+  <section class="special-week" id="new-releases">
+  <h2>New Releases</h2>
+  ${news}
+</section>
+${sectionHtml}
+</main>
+${attributions(`<a href="index.html">All weeks</a>`, credits)}`;
+  return pageShell({
+    title: page.title,
+    description: page.description,
+    depth: 0,
+    path: page.page,
+    body,
+  });
+}
+
 export function writeSpecialPages() {
   const families = catalogFamilies(readCatalogWeeks());
   const counts = [];
@@ -1124,6 +1353,10 @@ export function writeSpecialPages() {
   writeFileSync(join(root, BUDDY_RICH.page), renderBuddyRichPage(BUDDY_RICH, buddy, families));
   const buddyAlbums = Array.isArray(buddy.albums) ? buddy.albums.length : 0;
   counts.push(`${BUDDY_RICH.title}: ${buddyAlbums}`);
+  const sacred = readSacred();
+  writeFileSync(join(root, SACRED.page), renderSacredPage(SACRED, sacred, families));
+  const sacredBands = (sacred.sections || []).reduce((sum, section) => sum + ((section && section.bands) || []).length, 0);
+  counts.push(`${SACRED.title}: ${sacredBands}`);
   console.log(`Rebuilt side lists (${counts.join("; ")}).`);
 }
 
