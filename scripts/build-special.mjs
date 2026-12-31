@@ -3,9 +3,10 @@
  * Rebuild the side-list pages from data/special-jrod.json,
  * data/special-lenny.json, data/special-deutschrap.json,
  * data/special-sa-hiphop.json, the Jamaica Top 40 chart in
- * data/special-jamaica-top40.json, Baroque AF, and the Buddy Rich page
- * in data/special-buddy-rich.json. Idempotent: the same files produce the same HTML.
- * Buddy Rich is a site page. It is not part of the weekly digest.
+ * data/special-jamaica-top40.json, Baroque AF, the Buddy Rich page
+ * in data/special-buddy-rich.json, and Sacred Extremity in
+ * data/special-sacred-extremity.json. Idempotent: the same files produce the same HTML.
+ * Buddy Rich and Sacred Extremity are site pages. They are not part of the weekly digest.
  *
  *   node scripts/build-special.mjs
  *

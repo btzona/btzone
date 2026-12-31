@@ -1,0 +1,1927 @@
+{
+  "title": "Sacred Extremity",
+  "tagline": "Extreme metal with faith at its core: unblack metal, Christian death metal, and the paths of India and Buddhism.",
+  "sections": [
+    {
+      "id": "unblack-metal",
+      "name": "Unblack Metal",
+      "blurb": "Black metal with Christian lyrics: the same frost and fury, turned toward the light.",
+      "bands": [
+        {
+          "name": "Horde",
+          "country": "Australia",
+          "active": "1994, 2006–2012",
+          "tag": "unblack metal",
+          "description": "Jayson Sherlock's one-man strike that named the genre: raw black metal aimed straight at Satan.",
+          "wiki": "https://en.wikipedia.org/wiki/Horde_(band)",
+          "image": {
+            "src": "images/sacred-extremity/horde-eor-2013.jpg",
+            "alt": "Horde performing at Elements of Rock in 2013",
+            "width": 1280,
+            "height": 791,
+            "caption": "Horde live at Elements of Rock, 2013.",
+            "credit": "Lahminewski Lab",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "commons": "https://commons.wikimedia.org/wiki/File:Horde_EoR13_3.jpg"
+          },
+          "albums": [
+            {
+              "title": "Hellig Usvart",
+              "year": 1994,
+              "genre": "unblack metal",
+              "spotify": "https://open.spotify.com/album/0UWQBXvqiWH7qm4CkpjOk4",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Antestor",
+          "country": "Norway",
+          "active": "1993–present",
+          "tag": "unblack metal",
+          "description": "The Norwegian pioneers of Christian black metal, from death-doom roots to cold, sorrowful black metal.",
+          "wiki": "https://en.wikipedia.org/wiki/Antestor",
+          "image": {
+            "src": "images/sacred-extremity/antestor-eor-2011.jpg",
+            "alt": "Antestor members Lars Stokstad and Thor Georg Buer at Elements of Rock, 2011",
+            "width": 1280,
+            "height": 1754,
+            "caption": "Antestor at Elements of Rock, 2011.",
+            "credit": "Lahminewski Lab",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "commons": "https://commons.wikimedia.org/wiki/File:Lars_Stokstad_%26_Thor_Georg_Buer_EoR2011.jpg"
+          },
+          "albums": [
+            {
+              "title": "The Return of the Black Death",
+              "year": 1998,
+              "genre": "unblack metal",
+              "spotify": "https://open.spotify.com/album/73kJM9AeQlpsrkaenk3Mru",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Martyrium",
+              "year": 2000,
+              "genre": "unblack metal",
+              "spotify": "https://open.spotify.com/album/2Bqwx8V8gpCXg0x6bAiWFh",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "The Forsaken",
+              "year": 2005,
+              "genre": "symphonic unblack metal",
+              "spotify": "https://open.spotify.com/album/4HCZZ4oCSCO7iYlGC6OZvG",
+              "bandcamp": "https://antestor.bandcamp.com/album/the-forsaken",
+              "youtube": null
+            },
+            {
+              "title": "Omen",
+              "year": 2012,
+              "genre": "unblack metal",
+              "spotify": "https://open.spotify.com/album/5MyeNbAYtAXYn9s2BDB22k",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Crimson Moonlight",
+          "country": "Sweden",
+          "active": "1997–present",
+          "tag": "unblack metal",
+          "description": "Swedish black metal that grew from primitive demo rawness into grand, melodic, symphonic darkness.",
+          "wiki": "https://en.wikipedia.org/wiki/Crimson_Moonlight",
+          "image": {
+            "src": "images/sacred-extremity/crimson-moonlight-eor-2017.jpg",
+            "alt": "Crimson Moonlight performing at Elements of Rock, 2017",
+            "width": 1280,
+            "height": 1920,
+            "caption": "Crimson Moonlight at Elements of Rock, 2017.",
+            "credit": "Lahminewski Lab",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "commons": "https://commons.wikimedia.org/wiki/File:EoR_Crimson_Moonlight_2017_01.jpg"
+          },
+          "albums": [
+            {
+              "title": "The Covenant Progress",
+              "year": 2003,
+              "genre": "symphonic unblack metal",
+              "spotify": "https://open.spotify.com/album/4TpqDyuijFcUF1qTtrDhQf",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Veil of Remembrance",
+              "year": 2005,
+              "genre": "melodic unblack metal",
+              "spotify": "https://open.spotify.com/album/4OWqh1qjlxOL6EIvoWzTA0",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Divine Darkness",
+              "year": 2016,
+              "genre": "melodic black/death metal",
+              "spotify": "https://open.spotify.com/album/19ud5gT5p4QqKuqEA38YTJ",
+              "bandcamp": "https://crimsonmoonlight.bandcamp.com/album/divine-darkness",
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Drottnar",
+          "country": "Norway",
+          "active": "1996–present",
+          "tag": "unblack metal",
+          "description": "Technical, militant Norwegian black metal with a strange, severe edge.",
+          "wiki": "https://en.wikipedia.org/wiki/Drottnar",
+          "image": {
+            "src": "images/sacred-extremity/drottnar-eor-2019.jpg",
+            "alt": "Drottnar performing at Elements of Rock, 2019",
+            "width": 1280,
+            "height": 720,
+            "caption": "Drottnar at Elements of Rock, 2019.",
+            "credit": "Lahminewski Lab",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "commons": "https://commons.wikimedia.org/wiki/File:DROTTNAR_EoR_2019_02.jpg"
+          },
+          "albums": [
+            {
+              "title": "Welterwerk",
+              "year": 2006,
+              "genre": "technical unblack metal",
+              "spotify": "https://open.spotify.com/album/4RmziWaS3di6ceDwKOhfTL",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Stratum",
+              "year": 2012,
+              "genre": "technical unblack metal",
+              "spotify": "https://open.spotify.com/album/6iaBgh2jYzrsLUa2Ny0Euh",
+              "bandcamp": "https://drottnar.bandcamp.com/album/stratum",
+              "youtube": null
+            },
+            {
+              "title": "Monolith",
+              "year": 2019,
+              "genre": "technical unblack metal",
+              "spotify": "https://open.spotify.com/album/4LY5hOpYfl1UxR446xQ7Ey",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Admonish",
+          "country": "Sweden",
+          "active": "1994–1999, 2002–present",
+          "tag": "unblack metal",
+          "description": "Sweden's first Christian black metal band, melodic and wintry, with only a pair of EPs to its name.",
+          "wiki": "https://en.wikipedia.org/wiki/Admonish_(band)",
+          "image": null,
+          "albums": [
+            {
+              "title": "Den yttersta tiden (EP)",
+              "year": 2005,
+              "genre": "melodic unblack metal",
+              "spotify": "https://open.spotify.com/album/33FTZgU64NbA0upIJBGxRe",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Insnärjd (EP)",
+              "year": 2007,
+              "genre": "melodic unblack metal",
+              "spotify": "https://open.spotify.com/album/0RL5Gt53M7YrhdNxPsOaXY",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Slechtvalk",
+          "country": "Netherlands",
+          "active": "2000–present",
+          "tag": "unblack metal",
+          "description": "Epic Dutch black metal built on fantasy battles, war hymns and Christian themes.",
+          "wiki": "https://en.wikipedia.org/wiki/Slechtvalk",
+          "image": {
+            "src": "images/sacred-extremity/slechtvalk-occultfest-2010.jpg",
+            "alt": "Slechtvalk performing at Occultfest 2010",
+            "width": 1280,
+            "height": 853,
+            "caption": "Slechtvalk at Occultfest, 2010.",
+            "credit": "Silver Spoon",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "commons": "https://commons.wikimedia.org/wiki/File:Occultfest_2010_-_SAT_-_Slechtvalk_-_10.JPG"
+          },
+          "albums": [
+            {
+              "title": "The War That Plagues the Lands",
+              "year": 2002,
+              "genre": "epic unblack metal",
+              "spotify": "https://open.spotify.com/album/4VumZMN8QmI03hSjn5jg5I",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "At the Dawn of War",
+              "year": 2005,
+              "genre": "epic unblack metal",
+              "spotify": "https://open.spotify.com/album/38tdAI5f2x8Ml57owMMjLC",
+              "bandcamp": "https://slechtvalk.bandcamp.com/album/at-the-dawn-of-war",
+              "youtube": null
+            },
+            {
+              "title": "Where Wandering Shadows and Mists Collide",
+              "year": 2016,
+              "genre": "epic unblack metal",
+              "spotify": "https://open.spotify.com/album/3v4PIeAJS88rk6tlsg0yo3",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "At Death's Gate",
+              "year": 2024,
+              "genre": "epic unblack metal",
+              "spotify": "https://open.spotify.com/album/2oFQM9SzFTzHBtct4xxfcP",
+              "bandcamp": "https://slechtvalk.bandcamp.com/album/at-deaths-gate",
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Holy Blood",
+          "country": "Ukraine",
+          "active": "1999–present",
+          "tag": "unblack metal",
+          "description": "Kyiv folk black and melodic death metal with Slavic melodies and Christian lyrics.",
+          "wiki": "https://en.wikipedia.org/wiki/Holy_Blood_(band)",
+          "image": null,
+          "albums": [
+            {
+              "title": "The Wanderer",
+              "year": 2002,
+              "genre": "folk unblack metal",
+              "spotify": "https://open.spotify.com/album/2YhwGozQa6C7EcKeGBlQVz",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Waves Are Dancing",
+              "year": 2005,
+              "genre": "folk unblack metal",
+              "spotify": "https://open.spotify.com/album/7GTnv93FiyqexllkNHU6Zy",
+              "bandcamp": "https://visionofgodrecords.bandcamp.com/album/waves-are-dancing-remastered-folk-black-unblack-metal",
+              "youtube": null
+            },
+            {
+              "title": "Day of Vengeance",
+              "year": 2014,
+              "genre": "folk unblack metal",
+              "spotify": "https://open.spotify.com/album/7KQQTzZEUprCMOKekbrxwi",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Voice of Blood",
+              "year": 2019,
+              "genre": "folk unblack metal",
+              "spotify": "https://open.spotify.com/album/5XIwVFsA06fLLJblN0dGyH",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Frost Like Ashes",
+          "country": "USA",
+          "active": "2001–2011, 2019–present",
+          "tag": "unblack metal",
+          "description": "Kansas City black metal with death and thrash bite, harsh vocals and a hard-line Christian message.",
+          "wiki": "https://en.wikipedia.org/wiki/Frost_Like_Ashes",
+          "image": null,
+          "albums": [
+            {
+              "title": "Tophet",
+              "year": 2005,
+              "genre": "unblack metal",
+              "spotify": "https://open.spotify.com/album/5mPjniPPeE3FSCS6W2TfkT",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Fellowship of Suffering (EP)",
+              "year": 2021,
+              "genre": "unblack metal",
+              "spotify": "https://open.spotify.com/album/7xASlyDxfc2AID0ld9nWpu",
+              "bandcamp": "https://visionofgodrecords.bandcamp.com/album/fellowship-of-suffering",
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Sanctifica",
+          "country": "Sweden",
+          "active": "1996–2002",
+          "tag": "unblack metal",
+          "description": "Melodic Swedish black metal of grief and purity; the second album turned avant-garde death metal.",
+          "wiki": "https://en.wikipedia.org/wiki/Sanctifica",
+          "image": null,
+          "albums": [
+            {
+              "title": "Spirit of Purity",
+              "year": 2000,
+              "genre": "melodic unblack metal",
+              "spotify": "https://open.spotify.com/album/1UTeDKp9jGjhhu6DfJJEh5",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Negative B",
+              "year": 2002,
+              "genre": "avant-garde death metal",
+              "spotify": "https://open.spotify.com/album/3pfPLjo9htC6vEktZ6tW7f",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Elgibbor",
+          "country": "Poland",
+          "active": "1999–2018, 2020–present",
+          "tag": "unblack metal",
+          "description": "Polish unblack metal project turned full band, prolific and relentless in its war on Satan.",
+          "wiki": "https://en.wikipedia.org/wiki/Elgibbor",
+          "image": null,
+          "albums": [
+            {
+              "title": "The Roots of Blood",
+              "year": 2016,
+              "genre": "unblack metal",
+              "spotify": "https://open.spotify.com/album/1LNBp5CPr2grVUXFliJ8Bv",
+              "bandcamp": "https://visionofgodrecords.bandcamp.com/album/the-roots-of-blood-remastered-black-unblack-metal",
+              "youtube": null
+            },
+            {
+              "title": "Resist Him",
+              "year": 2017,
+              "genre": "unblack metal",
+              "spotify": "https://open.spotify.com/album/6kXrYL73tqWfJTuPHWgbYd",
+              "bandcamp": "https://elgibbor.bandcamp.com/album/resist-him",
+              "youtube": null
+            },
+            {
+              "title": "Corruptus Vindicta",
+              "year": 2021,
+              "genre": "unblack metal",
+              "spotify": "https://open.spotify.com/album/3zT40YyV0ftxwEwK1Mwbru",
+              "bandcamp": "https://visionofgodrecords.bandcamp.com/album/corruptus-vindicta-black-unblack-metal",
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Vardøger",
+          "country": "Norway",
+          "active": "1995–2006, 2010–2018",
+          "tag": "unblack metal",
+          "description": "Trondheim band that moved from melodic black metal toward progressive death metal, Christian throughout.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "Whitefrozen (EP)",
+              "year": 2003,
+              "genre": "melodic unblack metal",
+              "spotify": "https://open.spotify.com/album/7hbfX39KaNNeTXdhS85ei7",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Ghost Notes",
+              "year": 2015,
+              "genre": "melodic/progressive death metal",
+              "spotify": "https://open.spotify.com/album/79HKBOniRBoNiqAyCfIub8",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Grave Declaration",
+          "country": "Norway",
+          "active": "2006–present",
+          "tag": "unblack metal",
+          "description": "Oslo symphonic black/death metal with Christian lyrics and a dramatic, sweeping sound.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "When Dying Souls Scream Praise",
+              "year": 2013,
+              "genre": "symphonic black/death metal",
+              "spotify": "https://open.spotify.com/album/4IbJNXiI8RdlWwoJcgN3wL",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Kekal",
+          "country": "Indonesia",
+          "active": "1995–present",
+          "tag": "unblack metal",
+          "description": "Jakarta pioneers whose early records mixed black, death and doom; later work drifted into avant-garde and electronic territory.",
+          "wiki": "https://en.wikipedia.org/wiki/Kekal",
+          "image": {
+            "src": "images/sacred-extremity/kekal-germany-2004.jpg",
+            "alt": "Kekal performing in Germany, 2004",
+            "width": 640,
+            "height": 480,
+            "caption": "Kekal live in Germany, 2004.",
+            "credit": "Free band live shot",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "commons": "https://commons.wikimedia.org/wiki/File:Kekal2004germany.jpg"
+          },
+          "albums": [
+            {
+              "title": "Beyond the Glimpse of Dreams",
+              "year": 1998,
+              "genre": "unblack metal",
+              "spotify": null,
+              "bandcamp": "https://kekal.bandcamp.com/album/beyond-the-glimpse-of-dreams",
+              "youtube": null
+            },
+            {
+              "title": "The Painful Experience",
+              "year": 2001,
+              "genre": "avant-garde extreme metal",
+              "spotify": "https://open.spotify.com/album/2DL7KyldINnlAhKBCWikZd",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "1000 Thoughts of Violence",
+              "year": 2003,
+              "genre": "avant-garde extreme metal",
+              "spotify": "https://open.spotify.com/album/2NsJKVICXB4UucNYLnuK0W",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Bealiah",
+          "country": "Indonesia",
+          "active": "1995–2001",
+          "tag": "unblack metal",
+          "description": "Indonesian Christian black metal from the same Jakarta scene as Kekal.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "Anthology of the Undead",
+              "year": 2008,
+              "genre": "unblack metal",
+              "spotify": "https://open.spotify.com/album/40NEOcw1gWifT5jJWo3y5I",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Arvinger",
+          "country": "Norway",
+          "active": "2001–present",
+          "tag": "unblack metal",
+          "description": "Norwegian black, folk and Viking metal with Christian lyrics.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "Helgards fall",
+              "year": 2003,
+              "genre": "black/folk/Viking metal",
+              "spotify": "https://open.spotify.com/album/2v8DZisylSPLIissWnkKUN",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Rast (EP)",
+              "year": 2017,
+              "genre": "black/folk metal",
+              "spotify": "https://open.spotify.com/album/547n3xe7Ic7AN62dOF7B1r",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Frosthardr",
+          "country": "Norway",
+          "active": "1997–present",
+          "tag": "unblack metal",
+          "description": "Raw Norwegian black metal with punk edges and Christian lyrics.",
+          "wiki": "https://en.wikipedia.org/wiki/Frosthardr",
+          "image": {
+            "src": "images/sacred-extremity/frosthardr-live-2005.jpg",
+            "alt": "Frosthardr live in 2005",
+            "width": 1280,
+            "height": 790,
+            "caption": "Frosthardr live, 2005.",
+            "credit": "Azure Shrieker",
+            "license": "Public domain",
+            "license_url": "",
+            "commons": "https://commons.wikimedia.org/wiki/File:Frosthardr_live_in_2005.jpg"
+          },
+          "albums": [
+            {
+              "title": "Frosthardr",
+              "year": 2018,
+              "genre": "raw unblack metal",
+              "spotify": "https://open.spotify.com/album/4bftOgZR74V71oKrd5C6Mp",
+              "bandcamp": "https://nordicmission.bandcamp.com/album/frosthardr",
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Vaakevandring",
+          "country": "Norway",
+          "active": "1999–2007, 2026–present",
+          "tag": "unblack metal",
+          "description": "Symphonic Norwegian black metal with folk touches; back in 2026 after nearly two decades away, with a debut album due in 2027.",
+          "wiki": "https://en.wikipedia.org/wiki/Vaakevandring",
+          "image": null,
+          "albums": [
+            {
+              "title": "Some Day (single)",
+              "year": 2026,
+              "genre": "symphonic unblack metal",
+              "spotify": "https://open.spotify.com/album/1YZszsfoCJzvycg4w7gnFm",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Lengsel",
+          "country": "Norway",
+          "active": "1995–2000, 2006–2007, 2011",
+          "tag": "unblack metal",
+          "description": "Progressive Norwegian black metal about longing, sorrow and faith.",
+          "wiki": "https://en.wikipedia.org/wiki/Lengsel",
+          "image": null,
+          "albums": [
+            {
+              "title": "Solace",
+              "year": 2000,
+              "genre": "progressive unblack metal",
+              "spotify": "https://open.spotify.com/album/3OlPjQTW7YeAZvSYTARiZH",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "The Kiss, the Hope",
+              "year": 2006,
+              "genre": "post-black metal",
+              "spotify": "https://open.spotify.com/album/0AsujcFmSCwsdTUKYo3LCp",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Skald in Veum",
+          "country": "Sweden",
+          "active": "2013–present",
+          "tag": "unblack metal",
+          "description": "Swedish Christian black metal, stark and wintry.",
+          "wiki": "https://en.wikipedia.org/wiki/Skald_in_Veum",
+          "image": null,
+          "albums": [
+            {
+              "title": "1260 Days (EP)",
+              "year": 2015,
+              "genre": "unblack metal",
+              "spotify": "https://open.spotify.com/album/3t5rBIl9b6JtElkjZFlU2S",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Stridslysten",
+              "year": 2019,
+              "genre": "unblack metal",
+              "spotify": "https://open.spotify.com/album/4BakVebYCd8aPq8yEujSD1",
+              "bandcamp": "https://skaldinveum.bandcamp.com/album/stridslysten",
+              "youtube": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "christian-death-metal",
+      "name": "Christian Death Metal",
+      "blurb": "Death metal with Christian themes, from Melbourne's early-90s pioneers to modern slam.",
+      "bands": [
+        {
+          "name": "Mortification",
+          "country": "Australia",
+          "active": "1990–2016, 2026–present",
+          "tag": "Christian death metal",
+          "description": "Melbourne's Christian death/thrash pioneers, led by Steve Rowe.",
+          "wiki": "https://en.wikipedia.org/wiki/Mortification_(band)",
+          "image": null,
+          "albums": [
+            {
+              "title": "Mortification",
+              "year": 1991,
+              "genre": "Christian death/thrash metal",
+              "spotify": "https://open.spotify.com/album/5M8MIeu4KEEQx6cWMlMNcs",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Scrolls of the Megilloth",
+              "year": 1992,
+              "genre": "Christian death metal",
+              "spotify": "https://open.spotify.com/album/2OhyLhw1HJENzzflzzxStQ",
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=C3TibfE0boQ"
+            },
+            {
+              "title": "Post Momentary Affliction",
+              "year": 1993,
+              "genre": "Christian death metal",
+              "spotify": "https://open.spotify.com/album/2qaDK2x1BS2POaAaSDtZtU",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Living Sacrifice",
+          "country": "USA",
+          "active": "1989–2003, 2008–present",
+          "tag": "Christian death metal",
+          "description": "Little Rock band whose early records are crushing Christian death/thrash; later albums moved to groove metal.",
+          "wiki": "https://en.wikipedia.org/wiki/Living_Sacrifice",
+          "image": null,
+          "albums": [
+            {
+              "title": "Inhabit",
+              "year": 1994,
+              "genre": "Christian death/thrash metal",
+              "spotify": "https://open.spotify.com/album/4fUFCAQ2baAR7qPHcCCyfb",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Reborn",
+              "year": 1997,
+              "genre": "Christian groove metal",
+              "spotify": "https://open.spotify.com/album/1zurptTDGRZeC9BU6KlMIM",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Extol",
+          "country": "Norway",
+          "active": "1993–2007, 2012–2015, 2023–present",
+          "tag": "Christian death metal",
+          "description": "Norwegian technical death metal that grew into progressive extremity, precise and fierce.",
+          "wiki": "https://en.wikipedia.org/wiki/Extol",
+          "image": null,
+          "albums": [
+            {
+              "title": "Burial",
+              "year": 1998,
+              "genre": "technical death metal",
+              "spotify": "https://open.spotify.com/album/010W0XjUKcrRMHwnbsoIIf",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Undeceived",
+              "year": 2000,
+              "genre": "technical death metal",
+              "spotify": "https://open.spotify.com/album/2LLy2p10FNx6JdAi45mDHV",
+              "bandcamp": "https://endtimeproductions.bandcamp.com/album/undeceived",
+              "youtube": null
+            },
+            {
+              "title": "Synergy",
+              "year": 2003,
+              "genre": "progressive death/thrash metal",
+              "spotify": "https://open.spotify.com/album/2GvBH1KyPl9OVMBgfWdIg3",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Aura of Decay",
+              "year": 2026,
+              "genre": "progressive/technical death metal",
+              "spotify": "https://open.spotify.com/album/7DZluT9OJKwoQVzcwTA3vx",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Vomitorial Corpulence",
+          "country": "Australia",
+          "active": "1992–present",
+          "tag": "Christian death metal",
+          "description": "Melbourne Christian death metal and goregrind, as sickening as the name promises.",
+          "wiki": "https://en.wikipedia.org/wiki/Vomitorial_Corpulence",
+          "image": null,
+          "albums": [
+            {
+              "title": "Martyrdomical Symphonanthem",
+              "year": 2026,
+              "genre": "Christian death metal/goregrind",
+              "spotify": "https://open.spotify.com/album/6Xk1l76t4y4zrswHEuDAnU",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Paramaecium",
+          "country": "Australia",
+          "active": "1991–2006",
+          "tag": "Christian death metal",
+          "description": "Melbourne doom/death metal soaked in sorrow and Scripture.",
+          "wiki": "https://en.wikipedia.org/wiki/Paramaecium",
+          "image": null,
+          "albums": [
+            {
+              "title": "Exhumed of the Earth",
+              "year": 1993,
+              "genre": "Christian doom/death metal",
+              "spotify": "https://open.spotify.com/album/211jpltjNpUp8HukVtAEo5",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Within the Ancient Forest",
+              "year": 1996,
+              "genre": "Christian doom/death metal",
+              "spotify": "https://open.spotify.com/album/4KhfFKex65RUvtAdygWF1z",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "A Time to Mourn",
+              "year": 1999,
+              "genre": "Christian doom/death metal",
+              "spotify": "https://open.spotify.com/album/6RU1krtSAn5O0U8ePWiPOA",
+              "bandcamp": "https://guidelinerecords.bandcamp.com/album/a-time-to-mourn",
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Opprobrium",
+          "country": "USA",
+          "active": "1986–present",
+          "tag": "Christian death metal",
+          "description": "Louisiana death/thrash veterans, formerly Incubus, with Christian themes.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "Discerning Forces",
+              "year": 2000,
+              "genre": "Christian death/thrash metal",
+              "spotify": "https://open.spotify.com/album/3nJCxMln9xbmkbvDcP7kfh",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "The Fallen Entities",
+              "year": 2019,
+              "genre": "Christian death/thrash metal",
+              "spotify": "https://open.spotify.com/album/7niqzuQLtIfT6HO8nQHlsU",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Crimson Thorn",
+          "country": "USA",
+          "active": "1991–present",
+          "tag": "Christian death metal",
+          "description": "Minneapolis Christian death metal that started in thrash.",
+          "wiki": "https://en.wikipedia.org/wiki/Crimson_Thorn",
+          "image": null,
+          "albums": [
+            {
+              "title": "Unearthed",
+              "year": 1994,
+              "genre": "Christian death metal",
+              "spotify": "https://open.spotify.com/album/5WRG3nHSorrnLnj2JbHPdI",
+              "bandcamp": "https://crimsonthornrr.bandcamp.com/album/unearthed-fully-remixed-remastered",
+              "youtube": null
+            },
+            {
+              "title": "Dissection",
+              "year": 1997,
+              "genre": "Christian death metal",
+              "spotify": "https://open.spotify.com/album/0KZJr5XgqRzANm1ietJMYF",
+              "bandcamp": "https://crimsonthornrr.bandcamp.com/album/dissection",
+              "youtube": null
+            },
+            {
+              "title": "Purification",
+              "year": 2002,
+              "genre": "Christian death metal",
+              "spotify": "https://open.spotify.com/album/7e9k9V2P3yuMFOKj85KhRY",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Sympathy",
+          "country": "Canada",
+          "active": "1991–present",
+          "tag": "Christian death metal",
+          "description": "Saskatchewan technical death metal with symphonic touches and Christian themes.",
+          "wiki": "https://en.wikipedia.org/wiki/Sympathy_(band)",
+          "image": null,
+          "albums": [
+            {
+              "title": "Invocation",
+              "year": 2002,
+              "genre": "technical Christian death metal",
+              "spotify": null,
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Anagogic Tyranny",
+              "year": 2008,
+              "genre": "technical Christian death metal",
+              "spotify": null,
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Birth of the Apocalypse",
+              "year": 2022,
+              "genre": "technical Christian death metal",
+              "spotify": null,
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Embodyment",
+          "country": "USA",
+          "active": "1993–2004",
+          "tag": "Christian death metal",
+          "description": "Texas band whose debut is early Christian death metal and a deathcore blueprint.",
+          "wiki": "https://en.wikipedia.org/wiki/Embodyment",
+          "image": null,
+          "albums": [
+            {
+              "title": "Embrace the Eternal",
+              "year": 1998,
+              "genre": "Christian death metal",
+              "spotify": "https://open.spotify.com/album/3X89Ma4O4hsVFOfJ8OPi1I",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "The Narrow Scope of Things",
+              "year": 2000,
+              "genre": "Christian deathcore",
+              "spotify": "https://open.spotify.com/album/3u2IJ4PL8mkqisha8iyCnD",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Broken Flesh",
+          "country": "USA",
+          "active": "2004–2024",
+          "tag": "Christian death metal",
+          "description": "Oklahoma City brutal death metal and deathcore with Christian lyrics.",
+          "wiki": "https://en.wikipedia.org/wiki/Broken_Flesh",
+          "image": null,
+          "albums": [
+            {
+              "title": "Warbound",
+              "year": 2013,
+              "genre": "brutal Christian death metal",
+              "spotify": "https://open.spotify.com/album/5lG2UjRCHG1AzMGbu6ECfG",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Broken Flesh",
+              "year": 2015,
+              "genre": "brutal Christian death metal",
+              "spotify": "https://open.spotify.com/album/7HpAUUXLv7bn3HR0WlvKB6",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Beheaded in Vain",
+              "year": 2022,
+              "genre": "brutal Christian death metal",
+              "spotify": "https://open.spotify.com/album/1c9bjlYDdU0O5nsW2WZpIs",
+              "bandcamp": "https://brokenfleshrr.bandcamp.com/album/beheaded-in-vain",
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Feast Eternal",
+          "country": "USA",
+          "active": "1992–2000, 2006–present",
+          "tag": "Christian death metal",
+          "description": "Michigan Christian death metal about redemption.",
+          "wiki": "https://en.wikipedia.org/wiki/Feast_Eternal",
+          "image": {
+            "src": "images/sacred-extremity/feast-eternal.jpg",
+            "alt": "Feast Eternal",
+            "width": 1280,
+            "height": 914,
+            "caption": "Feast Eternal.",
+            "credit": "Tligtm",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "commons": "https://commons.wikimedia.org/wiki/File:Feast_Eternal.jpg"
+          },
+          "albums": [
+            {
+              "title": "Prisons of Flesh",
+              "year": 1999,
+              "genre": "Christian death metal",
+              "spotify": null,
+              "bandcamp": "https://feasteternal.bandcamp.com/album/prisons-of-flesh",
+              "youtube": null
+            },
+            {
+              "title": "With Fire",
+              "year": 2007,
+              "genre": "Christian death metal",
+              "spotify": null,
+              "bandcamp": "https://feasteternal.bandcamp.com/album/with-fire-2",
+              "youtube": null
+            },
+            {
+              "title": "Forward Through Blood (EP)",
+              "year": 2013,
+              "genre": "Christian death metal",
+              "spotify": "https://open.spotify.com/album/64or5zvAKqkdLtsKn0Fzcr",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Becoming the Archetype",
+          "country": "USA",
+          "active": "2004–2013, 2022–present",
+          "tag": "Christian death metal",
+          "description": "Atlanta progressive and melodic death metal with Christian and sci-fi themes.",
+          "wiki": "https://en.wikipedia.org/wiki/Becoming_the_Archetype",
+          "image": null,
+          "albums": [
+            {
+              "title": "Terminate Damnation",
+              "year": 2005,
+              "genre": "progressive/melodic death metal",
+              "spotify": "https://open.spotify.com/album/2OYsKQfJtpPjbUxJnaR2KJ",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "The Physics of Fire",
+              "year": 2007,
+              "genre": "progressive/melodic death metal",
+              "spotify": "https://open.spotify.com/album/2e7BRDU2BsPS8vEHgrx0dj",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Dichotomy",
+              "year": 2008,
+              "genre": "progressive/melodic death metal",
+              "spotify": "https://open.spotify.com/album/4VH35flPwTNVH2qIlWkIK2",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Immortal Souls",
+          "country": "Finland",
+          "active": "1991–present",
+          "tag": "Christian death metal",
+          "description": "Finnish melodic death metal of winter, snow and sorrow.",
+          "wiki": "https://en.wikipedia.org/wiki/Immortal_Souls",
+          "image": {
+            "src": "images/sacred-extremity/immortal-souls.jpg",
+            "alt": "Immortal Souls",
+            "width": 641,
+            "height": 412,
+            "caption": "Immortal Souls.",
+            "credit": "",
+            "license": "CC BY 2.5",
+            "license_url": "https://creativecommons.org/licenses/by/2.5/",
+            "commons": "https://commons.wikimedia.org/wiki/File:Immortal_souls.jpg"
+          },
+          "albums": [
+            {
+              "title": "Under the Northern Sky",
+              "year": 2001,
+              "genre": "melodic Christian death metal",
+              "spotify": "https://open.spotify.com/album/2yvYtbt2f00r8TnZJXNZ67",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Ice upon the Night",
+              "year": 2003,
+              "genre": "melodic Christian death metal",
+              "spotify": "https://open.spotify.com/album/4kJg4gRmZj4xRg2DoxSEC5",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Wintereich",
+              "year": 2007,
+              "genre": "melodic Christian death metal",
+              "spotify": "https://open.spotify.com/album/1zd5HvEebtE0dYKnJPpE0Z",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Pantokrator",
+          "country": "Sweden",
+          "active": "1996–present",
+          "tag": "Christian death metal",
+          "description": "Swedish progressive death metal on biblical mysteries.",
+          "wiki": "https://en.wikipedia.org/wiki/Pantokrator_(band)",
+          "image": null,
+          "albums": [
+            {
+              "title": "Blod",
+              "year": 2003,
+              "genre": "progressive Christian death metal",
+              "spotify": "https://open.spotify.com/album/0EFOxjOjvyekOgOEH3ikBh",
+              "bandcamp": "https://officialpantokrator.bandcamp.com/album/blod",
+              "youtube": null
+            },
+            {
+              "title": "Incarnate",
+              "year": 2014,
+              "genre": "progressive Christian death metal",
+              "spotify": "https://open.spotify.com/album/4D6c301BJAUQxOHV5Q4a5o",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Marching Out of Babylon",
+              "year": 2021,
+              "genre": "progressive Christian death metal",
+              "spotify": "https://open.spotify.com/album/2S8LfjWVYhuKVuYVJSoCus",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Abated Mass of Flesh",
+          "country": "USA",
+          "active": "2011–present",
+          "tag": "Christian death metal",
+          "description": "Tennessee slam and brutal death metal with Christian themes.",
+          "wiki": "https://en.wikipedia.org/wiki/Abated_Mass_of_Flesh",
+          "image": {
+            "src": "images/sacred-extremity/abated-mass-of-flesh-2019.jpg",
+            "alt": "Abated Mass of Flesh performing in 2019",
+            "width": 1280,
+            "height": 960,
+            "caption": "Abated Mass of Flesh live, 2019.",
+            "credit": "Metalworker14",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "commons": "https://commons.wikimedia.org/wiki/File:Abated_Mass_of_Flesh_2019.jpg"
+          },
+          "albums": [
+            {
+              "title": "The Existence of Human Suffering",
+              "year": 2022,
+              "genre": "slam/brutal Christian death metal",
+              "spotify": "https://open.spotify.com/album/3ws5AKbmhaso2J4GvvF0G8",
+              "bandcamp": "https://abatedmassofflesh.bandcamp.com/album/the-existence-of-human-suffering",
+              "youtube": null
+            },
+            {
+              "title": "Eternal Harvest",
+              "year": 2017,
+              "genre": "slam/brutal Christian death metal",
+              "spotify": "https://open.spotify.com/album/3hlUXD1uATTRkWY5ZaHtKW",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Doomed Inception (EP)",
+              "year": 2024,
+              "genre": "slam/brutal Christian death metal",
+              "spotify": "https://open.spotify.com/album/7nEiROv15S9nUbp8HfhESj",
+              "bandcamp": "https://abatedmassofflesh.bandcamp.com/album/doomed-inception",
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Deuteronomium",
+          "country": "Finland",
+          "active": "1993–present",
+          "tag": "Christian death metal",
+          "description": "Finnish melodic death metal with Christian lyrics, from the same scene as Immortal Souls.",
+          "wiki": "https://en.wikipedia.org/wiki/Deuteronomium",
+          "image": null,
+          "albums": [
+            {
+              "title": "Street Corner Queen",
+              "year": 1998,
+              "genre": "melodic Christian death metal",
+              "spotify": "https://open.spotify.com/album/4qrbpkHhnBXmxb6QZtc1ip",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Here to Stay",
+              "year": 1999,
+              "genre": "melodic Christian death metal",
+              "spotify": "https://open.spotify.com/album/09TS3UAxudIyH1dSKQPf4k",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "From the Midst of the Battle",
+              "year": 2008,
+              "genre": "melodic Christian death metal",
+              "spotify": "https://open.spotify.com/album/0p3OZTBRkHSq7HdZNcqAKx",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Antidemon",
+          "country": "Brazil",
+          "active": "1994–present",
+          "tag": "Christian death metal",
+          "description": "Brazilian Christian death metal and grindcore aimed at demons and idolatry.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "Demonicídio",
+              "year": 1999,
+              "genre": "Christian death metal/grindcore",
+              "spotify": "https://open.spotify.com/album/1QhZBiZ2UlLcQyKH5ybH3A",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Satanichaos",
+              "year": 2009,
+              "genre": "Christian death metal/grindcore",
+              "spotify": "https://open.spotify.com/album/09G4o4iN1faQ7lmVVVH6SG",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Convergence",
+              "year": 2024,
+              "genre": "Christian death metal/grindcore",
+              "spotify": "https://open.spotify.com/album/6NMr4ZBgme5uONgSFiBuKI",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Mangled Carpenter",
+          "country": "USA",
+          "active": "2005–present",
+          "tag": "Christian death metal",
+          "description": "American Christian death metal and grindcore with a dark sense of humor.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "Under the Shadow",
+              "year": 2021,
+              "genre": "Christian death metal/grindcore",
+              "spotify": "https://open.spotify.com/album/1NLCk316KCYUpWpov2uDf9",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Vengeance Rising",
+          "country": "USA",
+          "active": "1988–1992, 2017",
+          "tag": "Christian death metal",
+          "description": "Los Angeles Christian thrash with death metal bite, led by Roger Martinez.",
+          "wiki": "https://en.wikipedia.org/wiki/Vengeance_Rising",
+          "image": null,
+          "albums": [
+            {
+              "title": "Human Sacrifice",
+              "year": 1988,
+              "genre": "Christian thrash/death metal",
+              "spotify": "https://open.spotify.com/album/4vnM9DEz6F34bjrIXQmurZ",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Once Dead",
+              "year": 1990,
+              "genre": "Christian thrash/death metal",
+              "spotify": "https://open.spotify.com/album/37OdsBJYysq52PGuR58box",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Destruction Comes",
+              "year": 1991,
+              "genre": "Christian thrash metal",
+              "spotify": "https://open.spotify.com/album/7KiiqpqVWRSWtnfY5JGfLd",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eastern-paths",
+      "name": "Eastern Paths",
+      "blurb": "Extreme metal shaped by Hindu, Vedic, tantric and Buddhist traditions.",
+      "bands": [
+        {
+          "name": "Rudra",
+          "country": "Singapore",
+          "active": "1992–present",
+          "tag": "Vedic / Hindu",
+          "description": "The band that coined Vedic metal: blackened death metal woven with Carnatic music and Sanskrit mantras.",
+          "wiki": "https://en.wikipedia.org/wiki/Rudra_(band)",
+          "image": null,
+          "albums": [
+            {
+              "title": "Brahmavidya: Primordial I",
+              "year": 2005,
+              "genre": "Vedic black/death metal",
+              "spotify": "https://open.spotify.com/album/2sAgSLYDtlYZ4iz4j220Q1",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Enemy of Duality",
+              "year": 2016,
+              "genre": "Vedic black/death metal",
+              "spotify": "https://open.spotify.com/album/27F5TTe8xWU5Iw7u8fYvDe",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Eight Mahavidyas",
+              "year": 2022,
+              "genre": "Vedic black/death metal",
+              "spotify": "https://open.spotify.com/album/1QeTbgy115vawq5xLT1yjC",
+              "bandcamp": "https://awakeningrecordscn.bandcamp.com/album/eight-mahavidyas",
+              "youtube": null
+            },
+            {
+              "title": "Antithesis",
+              "year": 2025,
+              "genre": "Vedic black/death metal",
+              "spotify": "https://open.spotify.com/album/3lnMscZP22C4fv1Hy6W6IB",
+              "bandcamp": "https://awakeningrecordscn.bandcamp.com/album/antithesis",
+              "youtube": "https://www.youtube.com/watch?v=d30J3g_DWu0"
+            }
+          ]
+        },
+        {
+          "name": "Cult of Fire",
+          "country": "Czechia",
+          "active": "2010–present",
+          "tag": "Hindu / Vedic rituals, Buddhism",
+          "description": "Prague epic black metal steeped in Hindu ritual, Vedic fire ceremonies and Buddhist imagery.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "Triumvirát",
+              "year": 2012,
+              "genre": "epic black metal",
+              "spotify": "https://open.spotify.com/album/0VD0BCVxN1m3W0IZOhpOtu",
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=DLc30p5NOmg"
+            },
+            {
+              "title": "Moksha",
+              "year": 2020,
+              "genre": "epic black metal",
+              "spotify": "https://open.spotify.com/album/0vsmWalqhWikPeK5xmwCXE",
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=MHQ-btV6h60"
+            },
+            {
+              "title": "Nirvana",
+              "year": 2020,
+              "genre": "epic black metal",
+              "spotify": "https://open.spotify.com/album/0vAcZegkIfnSfdTevga1k0",
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=2OTsi_0zttU"
+            },
+            {
+              "title": "The One, Who Is Made of Smoke",
+              "year": 2025,
+              "genre": "epic black metal",
+              "spotify": "https://open.spotify.com/album/2AzNfQjO8Cj6T7eW5mhHS1",
+              "bandcamp": "https://cultoffire.bandcamp.com/album/the-one-who-is-made-of-smoke",
+              "youtube": "https://www.youtube.com/watch?v=RLDYLozqsOE"
+            }
+          ]
+        },
+        {
+          "name": "Kartikeya",
+          "country": "Russia",
+          "active": "2005–2022, 2023–present",
+          "tag": "Hindu",
+          "description": "Moscow death/black metal with Indian folk color, named for the Hindu god of war.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "The Battle Begins",
+              "year": 2007,
+              "genre": "death/black metal with folk influences",
+              "spotify": "https://open.spotify.com/album/7DFJCPpQbdcf8Ngtc16WiH",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Mahayuga",
+              "year": 2011,
+              "genre": "death/black metal with folk influences",
+              "spotify": "https://open.spotify.com/album/1rEFOYKMzWQPrOE3l2VrjF",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Samudra",
+              "year": 2017,
+              "genre": "groove/death metal with folk influences",
+              "spotify": "https://open.spotify.com/album/3nrpLBIKT1zKNlsGFv2w0x",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Dharma",
+          "country": "Taiwan",
+          "active": "2018–present",
+          "tag": "Buddhist",
+          "description": "Taipei death metal that chants real Buddhist mantras and sutras, often with nuns on stage.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "Treasury of the True Dharma Eye",
+              "year": 2022,
+              "genre": "Buddhist death metal",
+              "spotify": "https://open.spotify.com/album/1l5THHNJX8pPuyIg64PM0z",
+              "bandcamp": "https://dharmatw.bandcamp.com/album/treasury-of-the-true-dharma-eye",
+              "youtube": null
+            },
+            {
+              "title": "Three Thousand Realms in a Single Thought Moment",
+              "year": 2022,
+              "genre": "Buddhist death metal",
+              "spotify": "https://open.spotify.com/album/13TCD8tkSYidi2FZK5dpJG",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Bhaisajyaguru (EP)",
+              "year": 2021,
+              "genre": "Buddhist death metal",
+              "spotify": "https://open.spotify.com/album/4c6seK1JQ4Xcc9StoXQ0d9",
+              "bandcamp": null,
+              "youtube": "https://www.youtube.com/watch?v=Mow8jGel7sA"
+            }
+          ]
+        },
+        {
+          "name": "Demonic Resurrection",
+          "country": "India",
+          "active": "2000–present",
+          "tag": "Hindu mythology",
+          "description": "Mumbai progressive death/black metal whose later work draws on Hindu mythology, as on the Dashavatar concept album.",
+          "wiki": "https://en.wikipedia.org/wiki/Demonic_Resurrection",
+          "image": {
+            "src": "images/sacred-extremity/demonic-resurrection.jpg",
+            "alt": "Demonic Resurrection",
+            "width": 640,
+            "height": 480,
+            "caption": "Demonic Resurrection.",
+            "credit": "Anurag.bonecrusher3",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "commons": "https://commons.wikimedia.org/wiki/File:Demonic_Resurrection.jpg"
+          },
+          "albums": [
+            {
+              "title": "The Demon King",
+              "year": 2014,
+              "genre": "progressive death/black metal",
+              "spotify": "https://open.spotify.com/album/63grQqBkuFz7YeZq81bhD2",
+              "bandcamp": "https://demonicresurrection.bandcamp.com/album/the-demon-king",
+              "youtube": null
+            },
+            {
+              "title": "Dashavatar",
+              "year": 2017,
+              "genre": "progressive death/black metal",
+              "spotify": "https://open.spotify.com/album/0RM4EN10mmhUzVCJQw9mgt",
+              "bandcamp": "https://demonicresurrection.bandcamp.com/album/dashavatar",
+              "youtube": "https://www.youtube.com/playlist?list=PLEBPoiWEEtN6ZxN4h7b4yWzt55tR-rbIq"
+            }
+          ]
+        },
+        {
+          "name": "Dying Out Flame",
+          "country": "Nepal",
+          "active": "2011–?",
+          "tag": "Vedic / Hindu",
+          "description": "Kathmandu technical death metal built on Vedic literature, Hindu mythology and non-dualist philosophy.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "Shiva Rudrastakam",
+              "year": 2014,
+              "genre": "technical death metal",
+              "spotify": null,
+              "bandcamp": "https://xtreemmusic.bandcamp.com/album/shiva-rudrastakam",
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Sadhaka",
+          "country": "USA",
+          "active": "2012–present",
+          "tag": "Vajrayana Buddhist",
+          "description": "Pacific Northwest atmospheric black metal devoted to Vajrayana Buddhism.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "Terma",
+              "year": 2013,
+              "genre": "atmospheric black metal",
+              "spotify": null,
+              "bandcamp": "https://pestproductions.bandcamp.com/album/terma",
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Shūnyatā",
+          "country": "USA",
+          "active": "2017–present",
+          "tag": "Buddhist",
+          "description": "Massachusetts melodic black metal named for the Buddhist idea of emptiness.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "The Dark Age",
+              "year": 2023,
+              "genre": "melodic black metal",
+              "spotify": "https://open.spotify.com/album/6xSyDeC2O7VdMqLus5KWVY",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Ritual Day",
+          "country": "China",
+          "active": "2000–present",
+          "tag": "Buddhist",
+          "description": "Beijing black/death metal steeped in Buddhist imagery, including the wrathful deity Yamantaka.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "Devila Grantha",
+              "year": 2017,
+              "genre": "black/death metal",
+              "spotify": null,
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Unholy Year",
+              "year": 2021,
+              "genre": "black/death metal",
+              "spotify": "https://open.spotify.com/album/7AWzzIOImu1G5VGEX0Um7S",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "The Firstborn",
+          "country": "Portugal",
+          "active": "1999–?",
+          "tag": "Buddhist",
+          "description": "Portuguese avant-garde black metal shaped by Buddhist thought.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "The Unclenching of Fists",
+              "year": 2005,
+              "genre": "avant-garde black metal",
+              "spotify": null,
+              "bandcamp": "https://thefirstborn.bandcamp.com/album/the-unclenching-of-fists",
+              "youtube": null
+            },
+            {
+              "title": "The Noble Search",
+              "year": 2008,
+              "genre": "avant-garde black metal",
+              "spotify": null,
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "Lions Among Men",
+              "year": 2012,
+              "genre": "avant-garde black metal",
+              "spotify": "https://open.spotify.com/album/2V189vmLrh18srMehxuObb",
+              "bandcamp": "https://thefirstborn.bandcamp.com/album/lions-among-men",
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Bodhisattva",
+          "country": "Canada",
+          "active": "2019",
+          "tag": "Buddhist",
+          "description": "Short-lived Newfoundland Buddhist black metal band with one EP.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "Nara atita kutra tatra avavarsati (EP)",
+              "year": 2019,
+              "genre": "Buddhist black metal",
+              "spotify": null,
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Samhara",
+          "country": "Sweden",
+          "active": "2011–present",
+          "tag": "Tantric / Vedic",
+          "description": "Swedish black metal built on tantric and Vedic mysticism.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "Deathkult Sutra",
+              "year": 2015,
+              "genre": "black metal",
+              "spotify": null,
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Kaula",
+          "country": "Italy",
+          "active": "2009–?",
+          "tag": "Hindu",
+          "description": "Italian experimental black metal built on the Avadhuta Gita, a Hindu non-dualist scripture.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "Avadhuta Gita Chapter 1",
+              "year": 2011,
+              "genre": "experimental black metal",
+              "spotify": null,
+              "bandcamp": "https://doomentiarecords.bandcamp.com/album/avadhuta-gita-chapter-i",
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Bhavachakra",
+          "country": "USA",
+          "active": "2016–?",
+          "tag": "Vedic / Hindu / Buddhist philosophy",
+          "description": "American progressive black metal named for the Buddhist wheel of becoming, drawing on Vedic, Hindu and Buddhist philosophy.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "Bhavachakra",
+              "year": 2016,
+              "genre": "progressive black metal",
+              "spotify": null,
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Vānar",
+          "country": "India",
+          "active": "?",
+          "tag": "Vedic / Hindu",
+          "description": "Indian black metal rooted in Vedic mythology and Hinduism.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "Primal Debt",
+              "year": 2021,
+              "genre": "black metal",
+              "spotify": null,
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "गौतम बुद्ध",
+          "country": "India",
+          "active": "?",
+          "tag": "Buddhist",
+          "description": "Indian black metal project named for Gautama Buddha, built around rebirth.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "पुनर्जन्म भाग १ (Rebirth Part 1)",
+              "year": 2021,
+              "genre": "black metal",
+              "spotify": "https://open.spotify.com/album/4bUd0JOmcdq1DMb06aa9oB",
+              "bandcamp": null,
+              "youtube": null
+            },
+            {
+              "title": "पुनर्जन्म भाग २ (Rebirth Part 2)",
+              "year": 2023,
+              "genre": "black metal",
+              "spotify": "https://open.spotify.com/album/1GsbX0QLG6bEpbpDnAdT8S",
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Senanga Privuta",
+          "country": "Myanmar",
+          "active": "2016–present",
+          "tag": "Buddhist",
+          "description": "Myanmar brutal death metal with Buddhist themes.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "Karma of Cannibalism (EP)",
+              "year": 2022,
+              "genre": "brutal death metal",
+              "spotify": null,
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        },
+        {
+          "name": "Ashram",
+          "country": "Peru",
+          "active": "2019–present",
+          "tag": "Hindu / Jain",
+          "description": "Lima blackened death metal drawing on Hinduism and Jainism.",
+          "wiki": null,
+          "image": null,
+          "albums": [
+            {
+              "title": "Muerte de la conciencia (EP)",
+              "year": 2023,
+              "genre": "blackened death metal",
+              "spotify": null,
+              "bandcamp": null,
+              "youtube": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "new_releases": [
+    {
+      "band": "Dichotomy",
+      "album": "Lucifer Owns the Fence",
+      "date": "2026-07-03",
+      "genre": "brutal death metal",
+      "tag": "Christian death metal",
+      "country": "USA",
+      "spotify": "https://open.spotify.com/album/7movuKR9O1NQPtzvZIgADG",
+      "bandcamp": null,
+      "youtube": null
+    },
+    {
+      "band": "Warmetal Mysticism",
+      "album": "Vanity of Vanities",
+      "date": "2026-07-12",
+      "genre": "black/death/war metal",
+      "tag": "unblack metal",
+      "country": "Norway",
+      "spotify": null,
+      "bandcamp": null,
+      "youtube": null
+    },
+    {
+      "band": "Shed my Skin",
+      "album": "Damnation Destroyed",
+      "date": "2026-07-14",
+      "genre": "melodic/symphonic death metal",
+      "tag": "Christian death metal",
+      "country": "Canada",
+      "spotify": null,
+      "bandcamp": null,
+      "youtube": null
+    },
+    {
+      "band": "Argoroth",
+      "album": "Perfect and Entire",
+      "date": "2026-07-15",
+      "genre": "black/death metal",
+      "tag": "unblack metal",
+      "country": "Norway",
+      "spotify": null,
+      "bandcamp": null,
+      "youtube": null
+    },
+    {
+      "band": "Warmetal Mysticism",
+      "album": "Broken Down",
+      "date": "2026-08-14",
+      "genre": "black/death/war metal",
+      "tag": "unblack metal",
+      "country": "Norway",
+      "spotify": null,
+      "bandcamp": null,
+      "youtube": null
+    },
+    {
+      "band": "Christorment",
+      "album": "Entombed in Shadows (EP)",
+      "date": "2026-08-28",
+      "genre": "brutal death metal/slam",
+      "tag": "Christian death metal",
+      "country": "USA",
+      "spotify": "https://open.spotify.com/album/3DXQKYsdWJKuSBg7rBYgD2",
+      "bandcamp": null,
+      "youtube": null
+    },
+    {
+      "band": "Christ's Sword",
+      "album": "Steel Winds of War",
+      "date": "2026-09-09",
+      "genre": "black/death metal",
+      "tag": "unblack metal",
+      "country": "USA",
+      "spotify": null,
+      "bandcamp": null,
+      "youtube": null
+    },
+    {
+      "band": "Warmetal Mysticism",
+      "album": "Meditate Day and Night",
+      "date": "2026-10-08",
+      "genre": "black/death/war metal",
+      "tag": "unblack metal",
+      "country": "Norway",
+      "spotify": null,
+      "bandcamp": null,
+      "youtube": null
+    },
+    {
+      "band": "Craig Bannerman",
+      "album": "30 Silver",
+      "date": "2026-10-12",
+      "genre": "unblack metal",
+      "tag": "unblack metal",
+      "country": "Australia",
+      "spotify": "https://open.spotify.com/album/5yZWVvtkx4XTMThOAN2UVy",
+      "bandcamp": null,
+      "youtube": null
+    },
+    {
+      "band": "Vomitorial Corpulence",
+      "album": "Martyrdomical Symphonanthem",
+      "date": "2026-10-30",
+      "genre": "death metal/goregrind",
+      "tag": "Christian death metal",
+      "country": "Australia",
+      "spotify": "https://open.spotify.com/album/6Xk1l76t4y4zrswHEuDAnU",
+      "bandcamp": null,
+      "youtube": null
+    },
+    {
+      "band": "Extol",
+      "album": "Aura of Decay",
+      "date": "2026-11-06",
+      "genre": "progressive/technical death metal",
+      "tag": "Christian death metal",
+      "country": "Norway",
+      "spotify": "https://open.spotify.com/album/7DZluT9OJKwoQVzcwTA3vx",
+      "bandcamp": null,
+      "youtube": null
+    },
+    {
+      "band": "Mystical Death",
+      "album": "Across",
+      "date": "2026-11-06",
+      "genre": "progressive/technical death metal",
+      "tag": "Christian death metal",
+      "country": "Netherlands",
+      "spotify": "https://open.spotify.com/album/3XEN6P3MHeRV0GfMfkwAdA",
+      "bandcamp": null,
+      "youtube": null
+    },
+    {
+      "band": "Frost Like Ashes",
+      "album": "A Melody Black",
+      "date": "2027-01-15",
+      "genre": "black metal",
+      "tag": "unblack metal",
+      "country": "USA",
+      "spotify": null,
+      "bandcamp": null,
+      "youtube": null,
+      "status": "upcoming"
+    },
+    {
+      "band": "Vaakevandring",
+      "album": "Amen",
+      "date": "2027-02-19",
+      "genre": "symphonic black metal",
+      "tag": "unblack metal",
+      "country": "Norway",
+      "spotify": null,
+      "bandcamp": "https://nordicmission.bandcamp.com/album/amen",
+      "youtube": null,
+      "status": "upcoming"
+    }
+  ]
+}
