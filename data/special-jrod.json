@@ -1,4 +1,58 @@
 {
+  "2027-01-01": {
+    "releases": [
+      {
+        "band": "Armed Conflict",
+        "album": "The Don From Gutter (EP)",
+        "date": "12/30",
+        "genre": "deathcore / hardcore",
+        "country": "China",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": null
+      },
+      {
+        "band": "KazyDF",
+        "album": "Greatest Shits",
+        "date": "12/31",
+        "genre": "death metal / deathcore",
+        "country": "Australia",
+        "spotify": null,
+        "youtube": "https://www.youtube.com/watch?v=yksIOwkCII4",
+        "bandcamp": "https://kazydf.bandcamp.com/album/greatest-shits"
+      },
+      {
+        "band": "-Love-",
+        "album": "F.U.N",
+        "date": "12/28",
+        "genre": "black metal / deathcore / grindcore",
+        "country": "Spain",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": "https://love-evolmusic.bandcamp.com/album/f-u-n"
+      },
+      {
+        "band": "Pope Catapult",
+        "album": "Pope Catapult (EP)",
+        "date": "01/01",
+        "genre": "deathcore",
+        "country": "USA",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": "https://popecatapult.bandcamp.com/album/pope-catapult"
+      },
+      {
+        "band": "Wocket Launcher",
+        "album": "The Beasts Beyond the Beds & Baths",
+        "date": "12/28",
+        "genre": "melodic deathcore",
+        "country": "USA",
+        "spotify": "https://open.spotify.com/album/1CVbgDLCfcFTZopeXbkqDO",
+        "youtube": "https://www.youtube.com/watch?v=RATbO3K6GGY",
+        "bandcamp": "https://wocketlauncher.bandcamp.com/album/the-beasts-beyond-the-beds-baths"
+      }
+    ]
+  },
   "2026-12-18": {
     "releases": [
       {
