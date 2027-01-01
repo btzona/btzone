@@ -1,4 +1,108 @@
 {
+  "2027-01-01": {
+    "releases": [
+      {
+        "band": "Admiral Browning",
+        "album": "Six Days in Atlantis",
+        "date": "12/28",
+        "genre": "stoner metal",
+        "country": "USA",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": null
+      },
+      {
+        "band": "Church of Cthulhu",
+        "album": "Deconstructing the Continuum (EP)",
+        "date": "12/31",
+        "genre": "sludge / doom / drone metal",
+        "country": "Romania",
+        "spotify": "https://open.spotify.com/album/2jVeqhh44QXlpq1usPveh7",
+        "youtube": null,
+        "bandcamp": "https://churchofcthulhu.bandcamp.com/album/deconstructing-the-continuum"
+      },
+      {
+        "band": "Criptodonte",
+        "album": "Demiurgo (EP)",
+        "date": "12/28",
+        "genre": "sludge / doom / stoner metal",
+        "country": "Argentina",
+        "spotify": null,
+        "youtube": "https://www.youtube.com/watch?v=TSJl_9wdN8k",
+        "bandcamp": "https://criptodonte.bandcamp.com/album/demiurgo"
+      },
+      {
+        "band": "Linha Morta",
+        "album": "A Beleza do Medo",
+        "date": "12/29",
+        "genre": "atmospheric black metal / doom / stoner doom",
+        "country": "Brazil",
+        "spotify": null,
+        "youtube": "https://www.youtube.com/watch?v=Wd44wagjo68",
+        "bandcamp": "https://linhamortaa.bandcamp.com/album/a-beleza-do-medo"
+      },
+      {
+        "band": "Montsanto",
+        "album": "Nekrós",
+        "date": "01/01",
+        "genre": "doom / sludge metal",
+        "country": "Mexico",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": "https://montsanto.bandcamp.com/album/nekr-s"
+      },
+      {
+        "band": "Philthy Phil",
+        "album": "Miscellaneous Intent",
+        "date": "12/31",
+        "genre": "doom / stoner metal / rock",
+        "country": "USA",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": null
+      },
+      {
+        "band": "Psychic Shiv",
+        "album": "Grieve (Demo)",
+        "date": "12/27",
+        "genre": "doom / stoner metal",
+        "country": "USA",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": null
+      },
+      {
+        "band": "RESINWITCH",
+        "album": "Death Anxiety",
+        "date": "12/28",
+        "genre": "crust / doom / sludge",
+        "country": "USA",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": "https://nielsgore.bandcamp.com/album/death-anxiety"
+      },
+      {
+        "band": "Shatner Hair",
+        "album": "The Weight of Unseen Stone",
+        "date": "12/30",
+        "genre": "sludge / groove metal",
+        "country": "Ireland",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": "https://shatnerhair.bandcamp.com/album/the-weight-of-unseen-stone"
+      },
+      {
+        "band": "Soulers",
+        "album": "Desperation VI",
+        "date": "12/30",
+        "genre": "drone / doom / stoner metal",
+        "country": "Canada",
+        "spotify": null,
+        "youtube": null,
+        "bandcamp": "https://soulers.bandcamp.com/album/desperation-vi"
+      }
+    ]
+  },
   "2026-12-25": {
     "releases": [
       {
